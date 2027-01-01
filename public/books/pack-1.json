@@ -1,0 +1,110 @@
+{
+  "packId": "books-pack-1",
+  "title": "Boʻsh vaqt uchun qisqa oʻqishlar (Toʻliq matn)",
+  "books": [
+    {
+      "id": "ft-uz-samarqand-yulduzlari",
+      "title": "Samarqand rasadxonasi haqida qisqa ocherk",
+      "author": "Oʻquv qoʻllanma",
+      "lang": "uz",
+      "grade": "6-sinf",
+      "genre": "Tarix",
+      "tags": ["tarix", "astronomiya", "samarqand", "meros"],
+      "estMinutes": 5,
+      "sourceType": "full_text",
+      "description": "Mirzo Ulugʻbek rasadxonasi va uning ilmiy ahamiyati haqida qisqa maʼrifiy matn.",
+      "content": "XV asrning birinchi yarmida Samarqandda barpo etilgan Ulugʻbek rasadxonasi oʻsha davr ilm-fanining eng yirik markazlaridan biri boʻlgan. Olimlar bu yerda yulduzlarning aniq oʻrnini kuzatish, quyosh yilining davomiyligini hisoblash va murakkab jadvallarni tuzish bilan shugʻullanganlar.\n\nRasadxonaning asosiy qismi ulkan sekstant boʻlib, uning yer ostida saqlanib qolgan qismi bugungi kunda ham mehmonlarni hayratda qoldiradi. Ushbu asbob yordamida quyoshning osmonda eng baland koʻtarilgan nuqtasi katta aniqlik bilan oʻlchangan.\n\nMirzo Ulugʻbek rahbarligida tuzilgan «Ziji jadidi Koʻragoniy» asarida mingdan ortiq yulduzning koordinatalari keltirilgan. Bu jadval koʻplab mamlakatlar olimlari uchun asrlar davomida muhim manba boʻlib xizmat qilgan.\n\nBugungi kunda Samarqandga borgan har bir oʻquvchi rasadxona muzeyida qadimgi oʻlchov asboblarining nusxalarini koʻrishi mumkin. Bu joy ilmga chanqoqlik, sabr va aniqlik insoniyatni qay darajaga olib chiqishini yaqqol koʻrsatadi.\n\nBoʻsh vaqtda oʻzingizga savol berib koʻring: nega qadimgi olimlar koʻz bilan kuzatib ham shunchalik aniq natijaga erisha olgan? Javob oddiy: ular kuzatuvni yillar davomida muntazam takrorlab, har bir raqamni bir necha bor tekshirganlar."
+    },
+    {
+      "id": "ft-uz-vaqt-boshqarish",
+      "title": "Kichik odatlar kuchi",
+      "author": "Oʻquv qoʻllanma",
+      "lang": "uz",
+      "grade": "8-sinf",
+      "genre": "Ilmiy-ommabop",
+      "tags": ["odat", "oʻqish", "vaqt", "rivojlanish"],
+      "estMinutes": 5,
+      "sourceType": "full_text",
+      "description": "Har kuni 15 daqiqa mutolaa qilish nima uchun katta natija berishi haqida qisqa maqola.",
+      "content": "Koʻpchilik oʻquvchilar bir kunda yuzlab sahifa oʻqishga yoki oʻnlab yangi soʻz yodlashga qaror qiladi. Biroq ikki-uch kundan keyin charchoq yuzaga kelib, reja toʻxtab qoladi.\n\nTadqiqotlar shuni koʻrsatadiki, miya katta, lekin tartibsiz yuklamadan koʻra, kichik va har kungi mashqni ancha yaxshi qabul qiladi. Har kuni bor-yoʻgʻi 15 daqiqa oʻqigan oʻquvchi bir yil ichida oʻrtacha oʻnlab qisqa kitoblarni tugatishi mumkin.\n\nBuning uchun uchta sodda qoida yordam beradi: birinchidan, oʻqish uchun kunning aniq bir paytini tanlang — masalan, uxlashdan oldin yoki tushlikdan keyin. Ikkinchidan, telefonda chalgʻituvchi bildirishnomalarni oʻchirib qoʻying. Uchinchidan, yoqqan bitta jumlani daftar yoki qaydlar boʻlimiga yozib oling.\n\nYozib olingan jumlalar keyinchalik insho yozishda, suhbatda va dunyoqarashni kengaytirishda katta yordam beradi. Eng muhimi — oʻqishni majburiyat emas, balki boʻsh vaqtdagi qiziqarli kashfiyot deb bilishdir."
+    },
+    {
+      "id": "ft-uz-qishloq-chirogi",
+      "title": "Kechki chiroq va ikki doʻst",
+      "author": "Oʻquv hikoyasi",
+      "lang": "uz",
+      "grade": "4-sinf",
+      "genre": "Qisqa hikoyalar",
+      "tags": ["doʻstlik", "hikoya", "yaxshilik"],
+      "estMinutes": 5,
+      "sourceType": "full_text",
+      "description": "Kichik yordam katta natijaga olib kelishi haqida tarbiyaviy qisqa hikoya.",
+      "content": "Kuz oqshomida mahallada kuchli shamol esdi. Yoʻl chetidagi eski fonarlar birin-ketin oʻchib qoldi. Kichik Jasur maktabdan qaytayotganda sumkasidagi daftarlari nam boʻlmasligi uchun shoshilardi.\n\nU koʻprik yaqinida qoʻlida ogʻir savat ushlab turgan sinfdoshi Azizani koʻrib qoldi. Azizaning qoʻlidagi kichkina chiroqning batareyasi tugab qolgan edi.\n\nJasur sumkasidan oʻzining choʻntak chirogʻini chiqarib yoqdi va savatning bir tutqichidan ushladi. «Birga ketsak, yorugʻroq ham, osonroq ham boʻladi», — dedi u tabassum bilan.\n\nUlar yoʻl davomida ertangi dars haqida gaplashib ketishdi. Qorongʻi koʻcha bir zumda qisqa va xavfsiz boʻlib tuyuldi. Uyiga yetgach, Aziza minnatdorchilik bildirdi va ertasi kuni maktabga yangi batareya olib keldi.\n\nShundan beri ular ikkalasi ham yordam berish insonning oʻz kunini ham yoritishini yaxshi tushunishadi."
+    },
+    {
+      "id": "ft-en-compass-history",
+      "title": "How the Magnetic Compass Changed Travel",
+      "author": "Study Reader",
+      "lang": "en",
+      "grade": "7-sinf",
+      "genre": "Tarix",
+      "tags": ["history", "science", "travel", "english"],
+      "estMinutes": 5,
+      "sourceType": "full_text",
+      "description": "Short English reading text about early navigation with vocabulary-friendly sentences.",
+      "content": "Before the magnetic compass was invented, travelers depended on the sun, the stars, and familiar hills to find their way. On cloudy nights or across wide oceans, navigation became slow and dangerous.\n\nEarly Chinese scholars noticed that a piece of magnetic stone, called lodestone, always pointed in the same direction when floating on water. Over time, sailors improved this discovery by placing a magnetized needle above a marked circle.\n\nWith a reliable compass, ships could leave the coastline and explore new routes. Traders carried silk, spices, paper, and books between distant cities across both land and sea.\n\nToday, smartphones use digital sensors and satellite maps, yet every modern map still relies on the simple idea of north, south, east, and west. Understanding how old inventions work helps us appreciate the tools in our pockets today."
+    },
+    {
+      "id": "ft-en-morning-notebook",
+      "title": "The Five-Minute Notebook Habit",
+      "author": "Study Reader",
+      "lang": "en",
+      "grade": "9-sinf",
+      "genre": "Ilmiy-ommabop",
+      "tags": ["reading", "habits", "learning", "english"],
+      "estMinutes": 10,
+      "sourceType": "full_text",
+      "description": "A concise English essay about keeping short notes while reading.",
+      "content": "Many students read a chapter from start to finish and then wonder why they remember only a few details the next week. Passive reading lets ideas pass quickly through the mind without leaving a strong trace.\n\nA simple solution is to pause for thirty seconds after finishing a page and write one sentence in your own words. You do not need long summaries. A single sharp observation or a favorite quote is enough.\n\nWhen you collect these short notes over a month, you create a personal map of what matters to you. Reviewing your quotes before an exam or essay takes only a few minutes and brings back the whole story.\n\nTry reading one short article today and saving one useful line. Small reflections turn ordinary reading into lasting knowledge."
+    },
+    {
+      "id": "ft-ru-kak-rabotaet-internet",
+      "title": "Как сообщение путешествует по интернету",
+      "author": "Учебный очерк",
+      "lang": "ru",
+      "grade": "8-sinf",
+      "genre": "Texnika",
+      "tags": ["texnika", "internet", "russian", "it"],
+      "estMinutes": 5,
+      "sourceType": "full_text",
+      "description": "Короткий научно-популярный текст на русском языке о передаче данных.",
+      "content": "Когда вы отправляете другу короткое сообщение или фотографию, текст не летит по одному длинному проводу целиком. Сначала устройство делит его на маленькие части — пакеты данных.\n\nКаждый пакет получает адрес отправителя и адрес получателя, словно обычное письмо в конверте. Затем маршрутизаторы выбирают самый быстрый свободный путь через кабели, вышки связи и серверы.\n\nУдивительно, что разные пакеты одного сообщения могут прийти разными дорогами. Однако на телефоне вашего друга они мгновенно собираются в правильном порядке.\n\nВесь этот путь занимает доли секунды. Благодаря простым и надёжным правилам обмена данными люди могут учиться, читать книги и общаться из любого уголка мира."
+    },
+    {
+      "id": "ft-uz-quyosh-va-barg",
+      "title": "Yashil bargning kichik fabrikasi",
+      "author": "Oʻquv qoʻllanma",
+      "lang": "uz",
+      "grade": "5-sinf",
+      "genre": "Ilmiy-ommabop",
+      "tags": ["biologiya", "tabiat", "ilmiy"],
+      "estMinutes": 15,
+      "sourceType": "full_text",
+      "description": "Fotosintez jarayoni haqida sodda va tushunarli ilmiy-ommabop matn.",
+      "content": "Har bir daraxt bargi oddiy koʻringani bilan, aslida quyosh energiyasidan foydalanadigan haqiqiy kichik laboratoriyadir. Uning ichidagi yashil modda — xlorofill quyosh nurini oʻziga singdiradi.\n\nIldizlar tuproqdan suvni yuqoriga koʻtaradi, bargning mayda teshikchalari esa havodan karbonat angidrid gazini qabul qiladi. Quyosh nuri taʼsirida suv va gaz oʻzaro birikib, oʻsimlik uchun ozuqa — glyukoza hosil qiladi.\n\nEng muhim natija shundaki, bu jarayonda havoga kislorod ajralib chiqadi. Demak, bogʻlardagi va koʻchalardagi daraxtlar biz nafas olayotgan toza havoning asosiy manbaidir.\n\nShuning uchun bitta nihol ekish va uni parvarish qilish ham tabiatga, ham kelajak avlodga qoʻshilgan eng goʻzal hissadir.\n\nKeyingi safar maktab hovlisidagi daraxt ostidan oʻtayotganingizda barglarga diqqat bilan qarang: har birida hayotni qoʻllab-quvvatlaydigan ajoyib jarayon kechmoqda."
+    },
+    {
+      "id": "ft-en-quiet-library",
+      "title": "The Small Desk by the Window",
+      "author": "Study Story",
+      "lang": "en",
+      "grade": "6-sinf",
+      "genre": "Qisqa hikoyalar",
+      "tags": ["story", "school", "english", "reading"],
+      "estMinutes": 15,
+      "sourceType": "full_text",
+      "description": "A short, peaceful story about discovering a love for reading in the school library.",
+      "content": "Every Tuesday afternoon, Nodira stopped by the quiet corner of her school library. There was a wooden desk right beside the tall window, where sunlight fell neatly across the floor.\n\nAt first, she came only to finish her math homework before the bus arrived. One rainy day, however, her homework was done early, and she noticed a thin blue book resting on the lowest shelf.\n\nIt was a collection of short travel essays written by young explorers. Within five minutes, the sound of the rain outside disappeared, replaced by snowy mountains, narrow bridges, and glowing harbors.\n\nFrom that afternoon on, Nodira arrived fifteen minutes early every week. She realized that even a short break in a busy schedule can open a window to the entire world."
+    }
+  ]
+}

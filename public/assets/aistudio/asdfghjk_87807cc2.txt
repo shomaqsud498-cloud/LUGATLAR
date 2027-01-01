@@ -1,0 +1,18 @@
+Create a clean, useful Uzbek web app (PWA-ready) called "Lug'at Kartalari" for memorizing English and Russian vocabulary and self-testing:
+
+1. Language & Decks:
+   - Support two main tracks: "Inglizcha -> O'zbekcha" and "Ruscha -> O'zbekcha", plus custom decks (e.g., Maktab, Sayohat, Texnika).
+   - Include 15-20 starter words per language with example sentences and optional Web Speech API pronunciation (en-US / ru-RU) with a safe fallback if unsupported.
+   - Allow adding, editing, deleting, and searching words (word, translation, part of speech, example).
+
+2. Flashcard Mode:
+   - 3D flip cards (spacebar or tap to flip), keyboard shortcuts (Left/Right arrows, 1/2/3 confidence), and "Qiyin so'zlar" filter.
+   - Track review status (Yangi, O'rganilmoqda, Yodlandi).
+
+3. Self-Test Mode:
+   - Multiple-choice quiz, typed-answer check (lenient with accents/casing), and a short "Xato so'zlar" retry round at the end.
+   - Show accuracy %, streak, and daily review goal.
+
+4. Persistence & UI:
+   - Save decks, progress, and settings in localStorage, with JSON export/import and reset option.
+   - Responsive mobile-friendly buttons, light/dark theme, and all UI text in natural Uzbek.

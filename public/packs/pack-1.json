@@ -1,0 +1,22 @@
+{
+  "packId": "pack-1",
+  "title": "Asosiy maktab va kundalik toʻplam (A1–A2)",
+  "sourceType": "verified",
+  "words": [
+    { "language": "en", "deck": "Maktab", "word": "Classroom", "translation": "Sinfxona", "translations": { "uz": "Sinfxona", "ru": "Классная комната" }, "partOfSpeech": "Ot", "level": "A1", "example": "Our classroom is on the second floor." },
+    { "language": "en", "deck": "Maktab", "word": "Answer", "translation": "Javob, javob bermoq", "translations": { "uz": "Javob, javob bermoq", "ru": "Ответ, отвечать" }, "partOfSpeech": "Ot", "level": "A1", "example": "Please check your answer before moving on." },
+    { "language": "en", "deck": "Maktab", "word": "Grammar", "translation": "Grammatika", "translations": { "uz": "Grammatika", "ru": "Грамматика" }, "partOfSpeech": "Ot", "level": "A2", "example": "Reading stories helps improve grammar naturally." },
+    { "language": "en", "deck": "Kundalik", "word": "Morning", "translation": "Ertalab, tong", "translations": { "uz": "Ertalab, tong", "ru": "Утро" }, "partOfSpeech": "Ot", "level": "A1", "example": "Good morning! Ready to review today's words?" },
+    { "language": "en", "deck": "Kundalik", "word": "Honest", "translation": "Halol, rostgoʻy", "translations": { "uz": "Halol, rostgoʻy", "ru": "Честный" }, "partOfSpeech": "Sifat", "level": "A2", "example": "An honest friend always tells the truth." },
+    { "language": "ru", "deck": "Maktab", "word": "Тетрадь", "translation": "Daftar", "translations": { "uz": "Daftar", "en": "Notebook" }, "partOfSpeech": "Ot", "level": "A1", "example": "Запишите новые слова в тетрадь." },
+    { "language": "ru", "deck": "Maktab", "word": "Вопрос", "translation": "Savol", "translations": { "uz": "Savol", "en": "Question" }, "partOfSpeech": "Ot", "level": "A1", "example": "У меня есть короткий вопрос по теме." },
+    { "language": "ru", "deck": "Maktab", "word": "Правило", "translation": "Qoida", "translations": { "uz": "Qoida", "en": "Rule" }, "partOfSpeech": "Ot", "level": "A2", "example": "Повторите это грамматическое правило." },
+    { "language": "ru", "deck": "Kundalik", "word": "Утро", "translation": "Ertalab, tong", "translations": { "uz": "Ertalab, tong", "en": "Morning" }, "partOfSpeech": "Ot", "level": "A1", "example": "Каждое утро я учу десять слов." },
+    { "language": "ru", "deck": "Kundalik", "word": "Честный", "translation": "Halol, rostgoʻy", "translations": { "uz": "Halol, rostgoʻy", "en": "Honest" }, "partOfSpeech": "Sifat", "level": "A2", "example": "Честный ответ всегда важнее." },
+    { "language": "uz", "deck": "Kundalik", "word": "Salom", "translation": "Hello / Привет", "translations": { "en": "Hello", "ru": "Привет" }, "partOfSpeech": "Ibora", "level": "A1", "example": "Salom, doʻstim! Bugun darsga tayyormisan?" },
+    { "language": "uz", "deck": "Maktab", "word": "Daftar", "translation": "Notebook / Тетрадь", "translations": { "en": "Notebook", "ru": "Тетрадь" }, "partOfSpeech": "Ot", "level": "1-sinf", "example": "Yangi soʻzlarni daftarga yozib oldim." },
+    { "language": "uz", "deck": "Maktab", "word": "Kutubxona", "translation": "Library / Библиотека", "translations": { "en": "Library", "ru": "Библиотека" }, "partOfSpeech": "Ot", "level": "5-sinf", "example": "Maktab kutubxonasi juda tinch va qulay." },
+    { "language": "uz", "deck": "Kundalik", "word": "Ishonchli", "translation": "Reliable / Надёжный", "translations": { "en": "Reliable", "ru": "Надёжный" }, "partOfSpeech": "Sifat", "level": "B1", "example": "Ishonchli doʻst qiyin paytda yordam beradi." },
+    { "language": "uz", "deck": "Kundalik", "word": "Uchrashuv", "translation": "Meeting / Встреча", "translations": { "en": "Meeting", "ru": "Встреча" }, "partOfSpeech": "Ot", "level": "A2", "example": "Ertaga soat uchda muhim uchrashuv bor." }
+  ]
+}

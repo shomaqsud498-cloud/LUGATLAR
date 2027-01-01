@@ -1,0 +1,17 @@
+Upgrade the "Lug'at Kartalari" app with fast bulk word import (JSON/CSV) and an error analysis dashboard:
+
+1. Fast JSON & CSV Import:
+   - Add an "Import (JSON / CSV)" modal supporting both file upload (.json, .csv) and raw text paste.
+   - Support CSV columns: language (en/ru), deck, word, translation, partOfSpeech, example (with quoted commas and UTF-8 / Cyrillic support).
+   - Validate rows before saving: show a preview table, skip or flag invalid/empty rows, offer "Dublikatlarni o'tkazib yuborish" vs "Yangilash", and provide a 1-click "Namuna shablonni yuklab olish" button for both JSON and CSV.
+   - Include a few preset starter packs (e.g., "Inglizcha A1-A2", "Ruscha Kundalik") for instant 1-click loading.
+
+2. Error Analysis & Mistake Review:
+   - Log every quiz/typing mistake with: word, language, user answer, expected answer, timestamp, and mistake type (typo/spelling, wrong translation, accent/case mismatch).
+   - Add a "Xatolar tahlili" tab showing:
+     * Top 5 most-missed words and error rate % by language/deck.
+     * Pattern insights (e.g., frequent letter swaps, Russian stress/soft-sign differences, capitalization).
+   - Add a "Xatolarni mashq qilish" button that launches a focused flashcard/test session ONLY on missed words and clears them once answered correctly twice in a row.
+
+3. Data Safety:
+   - Keep localStorage persistence, export (JSON/CSV), and Uzbek UI copy consistent without breaking existing decks or streak stats.

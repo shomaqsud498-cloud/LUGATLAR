@@ -1,0 +1,13 @@
+Populate and wire ALL 200+ books into the "Kutubxona (E-Kitoblar)" section of the Uzbek educational app, connected to grades 1-11 and the 3 languages (O'zbekcha, Inglizcha, Ruscha):
+
+1. Full 200+ Book Catalog Architecture:
+   - Create a modular catalog dataset covering 200+ books across grades 1-11 (at least 15-25 items per tier/category) and 3 languages (O'zbekcha, Inglizcha, Ruscha), using chunked JSON/CSV files (e.g., public/books/catalog-part-1.json .. catalog-part-4.json) loaded into IndexedDB on first run.
+   - Include fields for every book: id, title, author, grade (1-11), language (uz/en/ru), genre, estimatedMinutes, summary, chapters/excerpt, sourceType ("verified" | "imported" | "starter-catalog"), and coverTheme.
+   - Clearly label starter/placeholder entries as "Katalog/Namuna" and allow 1-click full-text import (.txt, .md, .json) for any book.
+
+2. Reader & Grade Linking:
+   - Link every book to its matching grade (1-11) so selecting a grade filters recommended books immediately.
+   - Support reading progress %, bookmarks, highlights/notes, search by title/author/genre, and offline caching in IndexedDB.
+
+3. Build & Performance:
+   - Keep UI in natural Uzbek, use pagination/virtualized rendering so 200+ books never lag, and keep JSON/CSV export & import working.

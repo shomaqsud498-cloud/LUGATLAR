@@ -1,0 +1,193 @@
+{
+  "packId": "grade1-readers",
+  "title": "1-sinf oʻqish matnlari (UZ / EN / RU)",
+  "books": [
+    {
+      "id": "g1-uz-quyosh-va-mushukcha",
+      "title": "Quyosh va kichik mushukcha",
+      "author": "1-sinf oʻqish toʻplami",
+      "grade": "1-sinf",
+      "gradeNum": 1,
+      "language": "uz",
+      "genre": "Qisqa hikoyalar",
+      "estimatedMinutes": 3,
+      "sourceType": "verified",
+      "coverTheme": "amber",
+      "readingMode": "early-reader",
+      "tags": ["1-sinf", "boʻgʻin", "ilk oʻqish", "ovozli"],
+      "summary": "1-sinf oʻquvchilari uchun katta shriftli, boʻgʻinlab oʻqishga qulay qisqa hikoya (ovozli oʻqish va tushunish savollari bilan).",
+      "chapters": ["1-qism: Tonggi quyosh", "Savollar: Matnni tushundikmi?"],
+      "content": "Tong otdi. Issiq quyosh chiqdi.\nKichik oq mushukcha hovliga yugurdi.\nU yumshoq oʻt ustida oʻynadi.\nOnasi unga iliq sut berdi.\nMushukcha xursand boʻldi va uxlab qoldi.",
+      "syllableText": "Tong ot-di. Is-siq qu-yosh chiq-di.\nKi-chik oq mu-shuk-cha hov-li-ga yu-gur-di.\nU yum-shoq oʻt us-ti-da oʻy-na-di.\nO-na-si un-ga i-liq sut ber-di.\nMu-shuk-cha xur-sand boʻl-di va ux-lab qol-di.",
+      "glossary": {
+        "tong": "kun boshlanadigan ertalabki payt",
+        "otdi": "boshlandi, yorishdi",
+        "issiq": "harorati baland, iliqdan kuchliroq",
+        "quyosh": "kunduzi yorugʻlik va issiqlik beradigan yulduz",
+        "chiqdi": "osmonga koʻtarildi, koʻrindi",
+        "kichik": "katta boʻlmagan, jajji",
+        "oq": "qor kabi och rang",
+        "mushukcha": "mushukning kichkina bolasi",
+        "hovliga": "uy atrofidagi ochiq maydonga",
+        "yugurdi": "tez qadam tashlab chopdi",
+        "yumshoq": "qattiq boʻlmagan, muloyim",
+        "oʻt": "yerda oʻsadigan yashil oʻsimlik",
+        "ustida": "yuqori qismida",
+        "oʻynadi": "quvonib harakat qildi",
+        "onasi": "mushukchaning onasi",
+        "unga": "mushukchaga",
+        "iliq": "sal issiq, yoqimli",
+        "sut": "oq rangli foydali ichimlik",
+        "berdi": "qoʻliga yoki oldiga qoʻydi",
+        "xursand": "quvnoq, shod",
+        "boʻldi": "his qildi, holatga keldi",
+        "va": "bogʻlovchi soʻz (ham)",
+        "uxlab": "koʻzini yumib dam olib",
+        "qoldi": "shunday holatda davom etdi"
+      },
+      "comprehension": [
+        {
+          "question": "Mushukcha qaysi rangda edi?",
+          "options": ["Qora", "Oq", "Sariq"],
+          "correctIndex": 1
+        },
+        {
+          "question": "Onasi mushukchaga nima berdi?",
+          "options": ["Suv", "Non", "Iliq sut"],
+          "correctIndex": 2
+        },
+        {
+          "question": "Matn oxirida mushukcha nima qildi?",
+          "options": ["Uxlab qoldi", "Maktabga ketdi", "Kitob oʻqidi"],
+          "correctIndex": 0
+        }
+      ]
+    },
+    {
+      "id": "g1-en-red-ball",
+      "title": "Tom and the Red Ball",
+      "author": "Grade 1 Reading Pack",
+      "grade": "1-sinf",
+      "gradeNum": 1,
+      "language": "en",
+      "genre": "Qisqa hikoyalar",
+      "estimatedMinutes": 3,
+      "sourceType": "verified",
+      "coverTheme": "cobalt",
+      "readingMode": "early-reader",
+      "tags": ["1-sinf", "english", "ilk oʻqish", "ovozli"],
+      "summary": "1-sinf uchun inglizcha qisqa, katta shriftli matn: soʻzni bosib tarjimasini koʻring, ovozli tinglang va 3 ta savolga javob bering.",
+      "chapters": ["Part 1: In the Park", "Quiz: Check Understanding"],
+      "content": "Tom has a big red ball.\nHe goes to the sunny park.\nHis dog Max runs very fast.\nThey play on the green grass.\nTom smiles and says, Good job!",
+      "syllableText": "Tom has a big red ball.\nHe goes to the sun-ny park.\nHis dog Max runs ve-ry fast.\nThey play on the green grass.\nTom smiles and says, Good job!",
+      "glossary": {
+        "tom": "bola ismi (Tom)",
+        "has": "bor, ega",
+        "a": "bitta (artikl)",
+        "big": "katta",
+        "red": "qizil",
+        "ball": "toʻp / koptok",
+        "he": "u (oʻgʻil bola)",
+        "goes": "boradi",
+        "to": "tomon / ga",
+        "the": "aniq artikl",
+        "sunny": "quyoshli",
+        "park": "bogʻ / istirohat bogʻi",
+        "his": "uning",
+        "dog": "kuchuk / it",
+        "max": "kuchukning ismi (Maks)",
+        "runs": "yuguradi",
+        "very": "juda",
+        "fast": "tez",
+        "they": "ular",
+        "play": "oʻynaydilar",
+        "on": "ustida",
+        "green": "yashil",
+        "grass": "oʻt / maysa",
+        "smiles": "jilmayadi",
+        "and": "va",
+        "says": "deydi",
+        "good": "yaxshi",
+        "job": "ish (Good job — barakalla!)"
+      },
+      "comprehension": [
+        {
+          "question": "Toʻpning rangi qanday?",
+          "options": ["Koʻk", "Qizil", "Yashil"],
+          "correctIndex": 1
+        },
+        {
+          "question": "Kuchukning ismi nima?",
+          "options": ["Max", "Tom", "Ben"],
+          "correctIndex": 0
+        },
+        {
+          "question": "Ular qayerda oʻynashdi?",
+          "options": ["Sinfda", "Uyda", "Yashil maysada (bogʻda)"],
+          "correctIndex": 2
+        }
+      ]
+    },
+    {
+      "id": "g1-ru-masha-i-yabloko",
+      "title": "Маша и сладкое яблоко",
+      "author": "Сборник 1-го класса",
+      "grade": "1-sinf",
+      "gradeNum": 1,
+      "language": "ru",
+      "genre": "Qisqa hikoyalar",
+      "estimatedMinutes": 3,
+      "sourceType": "verified",
+      "coverTheme": "emerald",
+      "readingMode": "early-reader",
+      "tags": ["1-sinf", "russian", "boʻgʻin", "ilk oʻqish", "ovozli"],
+      "summary": "1-sinf uchun ruscha sodda va boʻgʻinlab oʻqishga qulay matn: soʻz tarjimasi, ovozli oʻqish va tushunish savollari bilan.",
+      "chapters": ["Часть 1: В саду", "Вопросы к тексту"],
+      "content": "Маша гуляла в тихом саду.\nОна нашла одно красное яблоко.\nДевочка помыла его чистой водой.\nПотом Маша поделилась с братом.\nОба улыбнулись и сказали: спасибо!",
+      "syllableText": "Ма-ша гу-ля-ла в ти-хом са-ду.\nО-на на-шла од-но крас-но-е яб-ло-ко.\nДе-воч-ка по-мы-ла е-го чис-той во-дой.\nПо-том Ма-ша по-де-ли-лась с бра-том.\nО-ба у-лыб-ну-лись и ска-за-ли: спа-си-бо!",
+      "glossary": {
+        "маша": "qiz bola ismi (Masha)",
+        "гуляла": "sayr qildi",
+        "в": "ichida / da",
+        "тихом": "tinch, sokin",
+        "саду": "bogʻda",
+        "она": "u (qiz bola)",
+        "нашла": "topdi",
+        "одно": "bitta",
+        "красное": "qizil",
+        "яблоко": "olma",
+        "девочка": "qizcha",
+        "помыла": "yuvdi",
+        "его": "uni",
+        "чистой": "toza",
+        "водой": "suv bilan",
+        "потом": "soʻng, keyin",
+        "поделилась": "boʻlishdi",
+        "с": "bilan",
+        "братом": "akasi / ukasi bilan",
+        "оба": "ikkalasi",
+        "улыбнулись": "jilmayishdi",
+        "и": "va",
+        "сказали": "aytishdi",
+        "спасибо": "rahmat"
+      },
+      "comprehension": [
+        {
+          "question": "Masha bogʻdan nima topdi?",
+          "options": ["Nok", "Qizil olma", "Gul"],
+          "correctIndex": 1
+        },
+        {
+          "question": "Masha olmani kim bilan boʻlishdi?",
+          "options": ["Akasi/ukasi bilan", "Doʻsti bilan", "Hech kim bilan"],
+          "correctIndex": 0
+        },
+        {
+          "question": "Masha olmani yeyishdan oldin nima qildi?",
+          "options": ["Kesdi", "Toza suvda yuvdi", "Yashirdi"],
+          "correctIndex": 1
+        }
+      ]
+    }
+  ]
+}

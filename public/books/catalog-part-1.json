@@ -1,0 +1,1512 @@
+{
+  "packId": "catalog-part-1",
+  "title": "1–3-sinflar katalogi",
+  "grades": [
+    "1-sinf",
+    "2-sinf",
+    "3-sinf"
+  ],
+  "total": 60,
+  "books": [
+    {
+      "id": "cat-g1-uz-1-alifbo-ertaklari",
+      "title": "Alifbo ertaklari",
+      "author": "Xalq ijodi",
+      "grade": "1-sinf",
+      "gradeNum": 1,
+      "language": "uz",
+      "genre": "Qisqa hikoyalar",
+      "estimatedMinutes": 10,
+      "summary": "Katalog/Namuna: 1-sinf oʻquvchilari uchun «Alifbo ertaklari» (Xalq ijodi) — Qisqa hikoyalar yoʻnalishidagi katalog yozuvi. Toʻliq matnni oʻqish uchun .txt, .md yoki .json faylini 1 bosishda yuklang.",
+      "chapters": [
+        "1-bob: Alifbo ertaklari — kirish",
+        "2-bob: Asosiy voqea va gʻoya",
+        "3-bob: Qahramonlar va saboq"
+      ],
+      "excerpt": "Bu «Alifbo ertaklari» (Xalq ijodi) asarining katalogdagi boshlangʻich kartochkasi. Toʻliq matn ushbu paketga kiritilmagan — oʻzingizning .txt, .md yoki .json faylingizni biriktirib, qulay oʻqish rejimida (Kunduz / Sepia / Tun) davom ettirishingiz mumkin. Janr: Qisqa hikoyalar.",
+      "tags": [
+        "1-sinf",
+        "qisqa hikoyalar",
+        "uz",
+        "10 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "amber"
+    },
+    {
+      "id": "cat-g1-uz-2-zumrad-va-qimmat",
+      "title": "Zumrad va Qimmat",
+      "author": "Oʻzbek xalq ertagi",
+      "grade": "1-sinf",
+      "gradeNum": 1,
+      "language": "uz",
+      "genre": "Badiiy",
+      "estimatedMinutes": 15,
+      "summary": "Katalog/Namuna: 1-sinf oʻquvchilari uchun «Zumrad va Qimmat» (Oʻzbek xalq ertagi) — Badiiy yoʻnalishidagi katalog yozuvi. Toʻliq matnni oʻqish uchun .txt, .md yoki .json faylini 1 bosishda yuklang.",
+      "chapters": [
+        "1-bob: Zumrad va Qimmat — kirish",
+        "2-bob: Asosiy voqea va gʻoya",
+        "3-bob: Qahramonlar va saboq"
+      ],
+      "excerpt": "Bu «Zumrad va Qimmat» (Oʻzbek xalq ertagi) asarining katalogdagi boshlangʻich kartochkasi. Toʻliq matn ushbu paketga kiritilmagan — oʻzingizning .txt, .md yoki .json faylingizni biriktirib, qulay oʻqish rejimida (Kunduz / Sepia / Tun) davom ettirishingiz mumkin. Janr: Badiiy.",
+      "tags": [
+        "1-sinf",
+        "badiiy",
+        "uz",
+        "15 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "indigo"
+    },
+    {
+      "id": "cat-g1-uz-3-bo-g-irsoq-sarguzashti",
+      "title": "Boʻgʻirsoq sarguzashti",
+      "author": "Xalq ertagi",
+      "grade": "1-sinf",
+      "gradeNum": 1,
+      "language": "uz",
+      "genre": "Qisqa hikoyalar",
+      "estimatedMinutes": 10,
+      "summary": "Katalog/Namuna: 1-sinf oʻquvchilari uchun «Boʻgʻirsoq sarguzashti» (Xalq ertagi) — Qisqa hikoyalar yoʻnalishidagi katalog yozuvi. Toʻliq matnni oʻqish uchun .txt, .md yoki .json faylini 1 bosishda yuklang.",
+      "chapters": [
+        "1-bob: Boʻgʻirsoq sarguzashti — kirish",
+        "2-bob: Asosiy voqea va gʻoya",
+        "3-bob: Qahramonlar va saboq"
+      ],
+      "excerpt": "Bu «Boʻgʻirsoq sarguzashti» (Xalq ertagi) asarining katalogdagi boshlangʻich kartochkasi. Toʻliq matn ushbu paketga kiritilmagan — oʻzingizning .txt, .md yoki .json faylingizni biriktirib, qulay oʻqish rejimida (Kunduz / Sepia / Tun) davom ettirishingiz mumkin. Janr: Qisqa hikoyalar.",
+      "tags": [
+        "1-sinf",
+        "qisqa hikoyalar",
+        "uz",
+        "10 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "teal"
+    },
+    {
+      "id": "cat-g1-uz-4-qizil-qalpoqcha",
+      "title": "Qizil qalpoqcha",
+      "author": "Sharl Perro",
+      "grade": "1-sinf",
+      "gradeNum": 1,
+      "language": "uz",
+      "genre": "Badiiy",
+      "estimatedMinutes": 15,
+      "summary": "Katalog/Namuna: 1-sinf oʻquvchilari uchun «Qizil qalpoqcha» (Sharl Perro) — Badiiy yoʻnalishidagi katalog yozuvi. Toʻliq matnni oʻqish uchun .txt, .md yoki .json faylini 1 bosishda yuklang.",
+      "chapters": [
+        "1-bob: Qizil qalpoqcha — kirish",
+        "2-bob: Asosiy voqea va gʻoya",
+        "3-bob: Qahramonlar va saboq"
+      ],
+      "excerpt": "Bu «Qizil qalpoqcha» (Sharl Perro) asarining katalogdagi boshlangʻich kartochkasi. Toʻliq matn ushbu paketga kiritilmagan — oʻzingizning .txt, .md yoki .json faylingizni biriktirib, qulay oʻqish rejimida (Kunduz / Sepia / Tun) davom ettirishingiz mumkin. Janr: Badiiy.",
+      "tags": [
+        "1-sinf",
+        "badiiy",
+        "uz",
+        "15 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "slate"
+    },
+    {
+      "id": "cat-g1-uz-5-oltin-tarvuz",
+      "title": "Oltin tarvuz",
+      "author": "Oʻzbek xalq ertagi",
+      "grade": "1-sinf",
+      "gradeNum": 1,
+      "language": "uz",
+      "genre": "Badiiy",
+      "estimatedMinutes": 15,
+      "summary": "Katalog/Namuna: 1-sinf oʻquvchilari uchun «Oltin tarvuz» (Oʻzbek xalq ertagi) — Badiiy yoʻnalishidagi katalog yozuvi. Toʻliq matnni oʻqish uchun .txt, .md yoki .json faylini 1 bosishda yuklang.",
+      "chapters": [
+        "1-bob: Oltin tarvuz — kirish",
+        "2-bob: Asosiy voqea va gʻoya",
+        "3-bob: Qahramonlar va saboq"
+      ],
+      "excerpt": "Bu «Oltin tarvuz» (Oʻzbek xalq ertagi) asarining katalogdagi boshlangʻich kartochkasi. Toʻliq matn ushbu paketga kiritilmagan — oʻzingizning .txt, .md yoki .json faylingizni biriktirib, qulay oʻqish rejimida (Kunduz / Sepia / Tun) davom ettirishingiz mumkin. Janr: Badiiy.",
+      "tags": [
+        "1-sinf",
+        "badiiy",
+        "uz",
+        "15 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "rose"
+    },
+    {
+      "id": "cat-g1-uz-6-tabiat-bilan-ilk-tanishuv",
+      "title": "Tabiat bilan ilk tanishuv",
+      "author": "Oʻquv qoʻllanma",
+      "grade": "1-sinf",
+      "gradeNum": 1,
+      "language": "uz",
+      "genre": "Ilmiy-ommabop",
+      "estimatedMinutes": 10,
+      "summary": "Katalog/Namuna: 1-sinf oʻquvchilari uchun «Tabiat bilan ilk tanishuv» (Oʻquv qoʻllanma) — Ilmiy-ommabop yoʻnalishidagi katalog yozuvi. Toʻliq matnni oʻqish uchun .txt, .md yoki .json faylini 1 bosishda yuklang.",
+      "chapters": [
+        "1-bob: Tabiat bilan ilk tanishuv — kirish",
+        "2-bob: Asosiy voqea va gʻoya",
+        "3-bob: Amaliy xulosalar"
+      ],
+      "excerpt": "Bu «Tabiat bilan ilk tanishuv» (Oʻquv qoʻllanma) asarining katalogdagi boshlangʻich kartochkasi. Toʻliq matn ushbu paketga kiritilmagan — oʻzingizning .txt, .md yoki .json faylingizni biriktirib, qulay oʻqish rejimida (Kunduz / Sepia / Tun) davom ettirishingiz mumkin. Janr: Ilmiy-ommabop.",
+      "tags": [
+        "1-sinf",
+        "ilmiy-ommabop",
+        "uz",
+        "10 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "stone"
+    },
+    {
+      "id": "cat-g1-uz-7-kichik-qushcha",
+      "title": "Kichik qushcha",
+      "author": "Anvar Obidjon",
+      "grade": "1-sinf",
+      "gradeNum": 1,
+      "language": "uz",
+      "genre": "Qisqa hikoyalar",
+      "estimatedMinutes": 10,
+      "summary": "Katalog/Namuna: 1-sinf oʻquvchilari uchun «Kichik qushcha» (Anvar Obidjon) — Qisqa hikoyalar yoʻnalishidagi katalog yozuvi. Toʻliq matnni oʻqish uchun .txt, .md yoki .json faylini 1 bosishda yuklang.",
+      "chapters": [
+        "1-bob: Kichik qushcha — kirish",
+        "2-bob: Asosiy voqea va gʻoya",
+        "3-bob: Qahramonlar va saboq"
+      ],
+      "excerpt": "Bu «Kichik qushcha» (Anvar Obidjon) asarining katalogdagi boshlangʻich kartochkasi. Toʻliq matn ushbu paketga kiritilmagan — oʻzingizning .txt, .md yoki .json faylingizni biriktirib, qulay oʻqish rejimida (Kunduz / Sepia / Tun) davom ettirishingiz mumkin. Janr: Qisqa hikoyalar.",
+      "tags": [
+        "1-sinf",
+        "qisqa hikoyalar",
+        "uz",
+        "10 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "cobalt"
+    },
+    {
+      "id": "cat-g1-uz-8-raqamlar-olami",
+      "title": "Raqamlar olami",
+      "author": "Oʻquv katalogi",
+      "grade": "1-sinf",
+      "gradeNum": 1,
+      "language": "uz",
+      "genre": "Texnika",
+      "estimatedMinutes": 10,
+      "summary": "Katalog/Namuna: 1-sinf oʻquvchilari uchun «Raqamlar olami» (Oʻquv katalogi) — Texnika yoʻnalishidagi katalog yozuvi. Toʻliq matnni oʻqish uchun .txt, .md yoki .json faylini 1 bosishda yuklang.",
+      "chapters": [
+        "1-bob: Raqamlar olami — kirish",
+        "2-bob: Asosiy voqea va gʻoya",
+        "3-bob: Amaliy xulosalar"
+      ],
+      "excerpt": "Bu «Raqamlar olami» (Oʻquv katalogi) asarining katalogdagi boshlangʻich kartochkasi. Toʻliq matn ushbu paketga kiritilmagan — oʻzingizning .txt, .md yoki .json faylingizni biriktirib, qulay oʻqish rejimida (Kunduz / Sepia / Tun) davom ettirishingiz mumkin. Janr: Texnika.",
+      "tags": [
+        "1-sinf",
+        "texnika",
+        "uz",
+        "10 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "emerald"
+    },
+    {
+      "id": "cat-g1-en-9-the-three-little-pigs",
+      "title": "The Three Little Pigs",
+      "author": "Classic Folk Tale",
+      "grade": "1-sinf",
+      "gradeNum": 1,
+      "language": "en",
+      "genre": "Qisqa hikoyalar",
+      "estimatedMinutes": 10,
+      "summary": "Katalog/Namuna: Grade 1 catalog entry for \"The Three Little Pigs\" (Classic Folk Tale), Qisqa hikoyalar. Upload a .txt, .md, or .json file in 1 click to read full text.",
+      "chapters": [
+        "Chapter 1: The Three Little Pigs — Introduction",
+        "Chapter 2: Key Ideas",
+        "Chapter 3: Reflection"
+      ],
+      "excerpt": "This is the starter catalog entry for \"The Three Little Pigs\" (Classic Folk Tale). Full text is not bundled here — attach your own .txt, .md, or .json file to open it in the distraction-free reader. Genre: Qisqa hikoyalar.",
+      "tags": [
+        "1-sinf",
+        "qisqa hikoyalar",
+        "en",
+        "10 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "amber"
+    },
+    {
+      "id": "cat-g1-en-10-goldilocks-and-the-three-bea",
+      "title": "Goldilocks and the Three Bears",
+      "author": "Classic Folk Tale",
+      "grade": "1-sinf",
+      "gradeNum": 1,
+      "language": "en",
+      "genre": "Badiiy",
+      "estimatedMinutes": 10,
+      "summary": "Katalog/Namuna: Grade 1 catalog entry for \"Goldilocks and the Three Bears\" (Classic Folk Tale), Badiiy. Upload a .txt, .md, or .json file in 1 click to read full text.",
+      "chapters": [
+        "Chapter 1: Goldilocks and the Three Bears — Introduction",
+        "Chapter 2: Key Ideas",
+        "Chapter 3: Reflection"
+      ],
+      "excerpt": "This is the starter catalog entry for \"Goldilocks and the Three Bears\" (Classic Folk Tale). Full text is not bundled here — attach your own .txt, .md, or .json file to open it in the distraction-free reader. Genre: Badiiy.",
+      "tags": [
+        "1-sinf",
+        "badiiy",
+        "en",
+        "10 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "indigo"
+    },
+    {
+      "id": "cat-g1-en-11-my-first-weather-book",
+      "title": "My First Weather Book",
+      "author": "Starter Reader",
+      "grade": "1-sinf",
+      "gradeNum": 1,
+      "language": "en",
+      "genre": "Ilmiy-ommabop",
+      "estimatedMinutes": 10,
+      "summary": "Katalog/Namuna: Grade 1 catalog entry for \"My First Weather Book\" (Starter Reader), Ilmiy-ommabop. Upload a .txt, .md, or .json file in 1 click to read full text.",
+      "chapters": [
+        "Chapter 1: My First Weather Book — Introduction",
+        "Chapter 2: Key Ideas",
+        "Chapter 3: Practical Takeaways"
+      ],
+      "excerpt": "This is the starter catalog entry for \"My First Weather Book\" (Starter Reader). Full text is not bundled here — attach your own .txt, .md, or .json file to open it in the distraction-free reader. Genre: Ilmiy-ommabop.",
+      "tags": [
+        "1-sinf",
+        "ilmiy-ommabop",
+        "en",
+        "10 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "teal"
+    },
+    {
+      "id": "cat-g1-en-12-the-little-red-hen",
+      "title": "The Little Red Hen",
+      "author": "Classic Folk Tale",
+      "grade": "1-sinf",
+      "gradeNum": 1,
+      "language": "en",
+      "genre": "Qisqa hikoyalar",
+      "estimatedMinutes": 10,
+      "summary": "Katalog/Namuna: Grade 1 catalog entry for \"The Little Red Hen\" (Classic Folk Tale), Qisqa hikoyalar. Upload a .txt, .md, or .json file in 1 click to read full text.",
+      "chapters": [
+        "Chapter 1: The Little Red Hen — Introduction",
+        "Chapter 2: Key Ideas",
+        "Chapter 3: Reflection"
+      ],
+      "excerpt": "This is the starter catalog entry for \"The Little Red Hen\" (Classic Folk Tale). Full text is not bundled here — attach your own .txt, .md, or .json file to open it in the distraction-free reader. Genre: Qisqa hikoyalar.",
+      "tags": [
+        "1-sinf",
+        "qisqa hikoyalar",
+        "en",
+        "10 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "slate"
+    },
+    {
+      "id": "cat-g1-en-13-shapes-and-numbers-around-us",
+      "title": "Shapes and Numbers Around Us",
+      "author": "Starter Reader",
+      "grade": "1-sinf",
+      "gradeNum": 1,
+      "language": "en",
+      "genre": "Texnika",
+      "estimatedMinutes": 10,
+      "summary": "Katalog/Namuna: Grade 1 catalog entry for \"Shapes and Numbers Around Us\" (Starter Reader), Texnika. Upload a .txt, .md, or .json file in 1 click to read full text.",
+      "chapters": [
+        "Chapter 1: Shapes and Numbers Around Us — Introduction",
+        "Chapter 2: Key Ideas",
+        "Chapter 3: Practical Takeaways"
+      ],
+      "excerpt": "This is the starter catalog entry for \"Shapes and Numbers Around Us\" (Starter Reader). Full text is not bundled here — attach your own .txt, .md, or .json file to open it in the distraction-free reader. Genre: Texnika.",
+      "tags": [
+        "1-sinf",
+        "texnika",
+        "en",
+        "10 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "rose"
+    },
+    {
+      "id": "cat-g1-en-14-the-tortoise-and-the-hare",
+      "title": "The Tortoise and the Hare",
+      "author": "Aesop",
+      "grade": "1-sinf",
+      "gradeNum": 1,
+      "language": "en",
+      "genre": "Qisqa hikoyalar",
+      "estimatedMinutes": 10,
+      "summary": "Katalog/Namuna: Grade 1 catalog entry for \"The Tortoise and the Hare\" (Aesop), Qisqa hikoyalar. Upload a .txt, .md, or .json file in 1 click to read full text.",
+      "chapters": [
+        "Chapter 1: The Tortoise and the Hare — Introduction",
+        "Chapter 2: Key Ideas",
+        "Chapter 3: Reflection"
+      ],
+      "excerpt": "This is the starter catalog entry for \"The Tortoise and the Hare\" (Aesop). Full text is not bundled here — attach your own .txt, .md, or .json file to open it in the distraction-free reader. Genre: Qisqa hikoyalar.",
+      "tags": [
+        "1-sinf",
+        "qisqa hikoyalar",
+        "en",
+        "10 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "stone"
+    },
+    {
+      "id": "cat-g1-ru-15-колобок",
+      "title": "Колобок",
+      "author": "Народная сказка",
+      "grade": "1-sinf",
+      "gradeNum": 1,
+      "language": "ru",
+      "genre": "Qisqa hikoyalar",
+      "estimatedMinutes": 10,
+      "summary": "Katalog/Namuna: Запись каталога для 1-sinf — «Колобок» (Народная сказка), жанр «Qisqa hikoyalar». Чтобы читать целиком, прикрепите файл .txt, .md или .json.",
+      "chapters": [
+        "Глава 1: Колобок — введение",
+        "Глава 2: Основная тема",
+        "Глава 3: Итоги и размышления"
+      ],
+      "excerpt": "Это карточка каталога для книги «Колобок» (Народная сказка). Полный текст не встроен — прикрепите собственный файл .txt, .md или .json, чтобы открыть его в удобном режиме чтения. Жанр: Qisqa hikoyalar.",
+      "tags": [
+        "1-sinf",
+        "qisqa hikoyalar",
+        "ru",
+        "10 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "cobalt"
+    },
+    {
+      "id": "cat-g1-ru-16-репка",
+      "title": "Репка",
+      "author": "Народная сказка",
+      "grade": "1-sinf",
+      "gradeNum": 1,
+      "language": "ru",
+      "genre": "Qisqa hikoyalar",
+      "estimatedMinutes": 10,
+      "summary": "Katalog/Namuna: Запись каталога для 1-sinf — «Репка» (Народная сказка), жанр «Qisqa hikoyalar». Чтобы читать целиком, прикрепите файл .txt, .md или .json.",
+      "chapters": [
+        "Глава 1: Репка — введение",
+        "Глава 2: Основная тема",
+        "Глава 3: Итоги и размышления"
+      ],
+      "excerpt": "Это карточка каталога для книги «Репка» (Народная сказка). Полный текст не встроен — прикрепите собственный файл .txt, .md или .json, чтобы открыть его в удобном режиме чтения. Жанр: Qisqa hikoyalar.",
+      "tags": [
+        "1-sinf",
+        "qisqa hikoyalar",
+        "ru",
+        "10 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "emerald"
+    },
+    {
+      "id": "cat-g1-ru-17-теремок",
+      "title": "Теремок",
+      "author": "Народная сказка",
+      "grade": "1-sinf",
+      "gradeNum": 1,
+      "language": "ru",
+      "genre": "Badiiy",
+      "estimatedMinutes": 10,
+      "summary": "Katalog/Namuna: Запись каталога для 1-sinf — «Теремок» (Народная сказка), жанр «Badiiy». Чтобы читать целиком, прикрепите файл .txt, .md или .json.",
+      "chapters": [
+        "Глава 1: Теремок — введение",
+        "Глава 2: Основная тема",
+        "Глава 3: Итоги и размышления"
+      ],
+      "excerpt": "Это карточка каталога для книги «Теремок» (Народная сказка). Полный текст не встроен — прикрепите собственный файл .txt, .md или .json, чтобы открыть его в удобном режиме чтения. Жанр: Badiiy.",
+      "tags": [
+        "1-sinf",
+        "badiiy",
+        "ru",
+        "10 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "amber"
+    },
+    {
+      "id": "cat-g1-ru-18-мир-природы-для-малышей",
+      "title": "Мир природы для малышей",
+      "author": "Учебный каталог",
+      "grade": "1-sinf",
+      "gradeNum": 1,
+      "language": "ru",
+      "genre": "Ilmiy-ommabop",
+      "estimatedMinutes": 10,
+      "summary": "Katalog/Namuna: Запись каталога для 1-sinf — «Мир природы для малышей» (Учебный каталог), жанр «Ilmiy-ommabop». Чтобы читать целиком, прикрепите файл .txt, .md или .json.",
+      "chapters": [
+        "Глава 1: Мир природы для малышей — введение",
+        "Глава 2: Основная тема",
+        "Глава 3: Практические выводы"
+      ],
+      "excerpt": "Это карточка каталога для книги «Мир природы для малышей» (Учебный каталог). Полный текст не встроен — прикрепите собственный файл .txt, .md или .json, чтобы открыть его в удобном режиме чтения. Жанр: Ilmiy-ommabop.",
+      "tags": [
+        "1-sinf",
+        "ilmiy-ommabop",
+        "ru",
+        "10 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "indigo"
+    },
+    {
+      "id": "cat-g1-ru-19-азбука-безопасности",
+      "title": "Азбука безопасности",
+      "author": "Учебный каталог",
+      "grade": "1-sinf",
+      "gradeNum": 1,
+      "language": "ru",
+      "genre": "Texnika",
+      "estimatedMinutes": 10,
+      "summary": "Katalog/Namuna: Запись каталога для 1-sinf — «Азбука безопасности» (Учебный каталог), жанр «Texnika». Чтобы читать целиком, прикрепите файл .txt, .md или .json.",
+      "chapters": [
+        "Глава 1: Азбука безопасности — введение",
+        "Глава 2: Основная тема",
+        "Глава 3: Практические выводы"
+      ],
+      "excerpt": "Это карточка каталога для книги «Азбука безопасности» (Учебный каталог). Полный текст не встроен — прикрепите собственный файл .txt, .md или .json, чтобы открыть его в удобном режиме чтения. Жанр: Texnika.",
+      "tags": [
+        "1-sinf",
+        "texnika",
+        "ru",
+        "10 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "teal"
+    },
+    {
+      "id": "cat-g1-ru-20-курочка-ряба",
+      "title": "Курочка Ряба",
+      "author": "Народная сказка",
+      "grade": "1-sinf",
+      "gradeNum": 1,
+      "language": "ru",
+      "genre": "Qisqa hikoyalar",
+      "estimatedMinutes": 10,
+      "summary": "Katalog/Namuna: Запись каталога для 1-sinf — «Курочка Ряба» (Народная сказка), жанр «Qisqa hikoyalar». Чтобы читать целиком, прикрепите файл .txt, .md или .json.",
+      "chapters": [
+        "Глава 1: Курочка Ряба — введение",
+        "Глава 2: Основная тема",
+        "Глава 3: Итоги и размышления"
+      ],
+      "excerpt": "Это карточка каталога для книги «Курочка Ряба» (Народная сказка). Полный текст не встроен — прикрепите собственный файл .txt, .md или .json, чтобы открыть его в удобном режиме чтения. Жанр: Qisqa hikoyalar.",
+      "tags": [
+        "1-sinf",
+        "qisqa hikoyalar",
+        "ru",
+        "10 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "slate"
+    },
+    {
+      "id": "cat-g2-uz-21-ur-to-qmoq",
+      "title": "Ur, toʻqmoq!",
+      "author": "Oʻzbek xalq ertagi",
+      "grade": "2-sinf",
+      "gradeNum": 2,
+      "language": "uz",
+      "genre": "Badiiy",
+      "estimatedMinutes": 15,
+      "summary": "Katalog/Namuna: 2-sinf oʻquvchilari uchun «Ur, toʻqmoq!» (Oʻzbek xalq ertagi) — Badiiy yoʻnalishidagi katalog yozuvi. Toʻliq matnni oʻqish uchun .txt, .md yoki .json faylini 1 bosishda yuklang.",
+      "chapters": [
+        "1-bob: Ur, toʻqmoq! — kirish",
+        "2-bob: Asosiy voqea va gʻoya",
+        "3-bob: Qahramonlar va saboq"
+      ],
+      "excerpt": "Bu «Ur, toʻqmoq!» (Oʻzbek xalq ertagi) asarining katalogdagi boshlangʻich kartochkasi. Toʻliq matn ushbu paketga kiritilmagan — oʻzingizning .txt, .md yoki .json faylingizni biriktirib, qulay oʻqish rejimida (Kunduz / Sepia / Tun) davom ettirishingiz mumkin. Janr: Badiiy.",
+      "tags": [
+        "2-sinf",
+        "badiiy",
+        "uz",
+        "15 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "stone"
+    },
+    {
+      "id": "cat-g2-uz-22-susambil",
+      "title": "Susambil",
+      "author": "Oʻzbek xalq ertagi",
+      "grade": "2-sinf",
+      "gradeNum": 2,
+      "language": "uz",
+      "genre": "Qisqa hikoyalar",
+      "estimatedMinutes": 15,
+      "summary": "Katalog/Namuna: 2-sinf oʻquvchilari uchun «Susambil» (Oʻzbek xalq ertagi) — Qisqa hikoyalar yoʻnalishidagi katalog yozuvi. Toʻliq matnni oʻqish uchun .txt, .md yoki .json faylini 1 bosishda yuklang.",
+      "chapters": [
+        "1-bob: Susambil — kirish",
+        "2-bob: Asosiy voqea va gʻoya",
+        "3-bob: Qahramonlar va saboq"
+      ],
+      "excerpt": "Bu «Susambil» (Oʻzbek xalq ertagi) asarining katalogdagi boshlangʻich kartochkasi. Toʻliq matn ushbu paketga kiritilmagan — oʻzingizning .txt, .md yoki .json faylingizni biriktirib, qulay oʻqish rejimida (Kunduz / Sepia / Tun) davom ettirishingiz mumkin. Janr: Qisqa hikoyalar.",
+      "tags": [
+        "2-sinf",
+        "qisqa hikoyalar",
+        "uz",
+        "15 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "cobalt"
+    },
+    {
+      "id": "cat-g2-uz-23-yaxshilik-va-yomonlik",
+      "title": "Yaxshilik va yomonlik",
+      "author": "Xalq ertagi",
+      "grade": "2-sinf",
+      "gradeNum": 2,
+      "language": "uz",
+      "genre": "Badiiy",
+      "estimatedMinutes": 15,
+      "summary": "Katalog/Namuna: 2-sinf oʻquvchilari uchun «Yaxshilik va yomonlik» (Xalq ertagi) — Badiiy yoʻnalishidagi katalog yozuvi. Toʻliq matnni oʻqish uchun .txt, .md yoki .json faylini 1 bosishda yuklang.",
+      "chapters": [
+        "1-bob: Yaxshilik va yomonlik — kirish",
+        "2-bob: Asosiy voqea va gʻoya",
+        "3-bob: Qahramonlar va saboq"
+      ],
+      "excerpt": "Bu «Yaxshilik va yomonlik» (Xalq ertagi) asarining katalogdagi boshlangʻich kartochkasi. Toʻliq matn ushbu paketga kiritilmagan — oʻzingizning .txt, .md yoki .json faylingizni biriktirib, qulay oʻqish rejimida (Kunduz / Sepia / Tun) davom ettirishingiz mumkin. Janr: Badiiy.",
+      "tags": [
+        "2-sinf",
+        "badiiy",
+        "uz",
+        "15 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "emerald"
+    },
+    {
+      "id": "cat-g2-uz-24-maktab-bog-idagi-kun",
+      "title": "Maktab bogʻidagi kun",
+      "author": "Xudoyberdi Toʻxtaboyev",
+      "grade": "2-sinf",
+      "gradeNum": 2,
+      "language": "uz",
+      "genre": "Qisqa hikoyalar",
+      "estimatedMinutes": 15,
+      "summary": "Katalog/Namuna: 2-sinf oʻquvchilari uchun «Maktab bogʻidagi kun» (Xudoyberdi Toʻxtaboyev) — Qisqa hikoyalar yoʻnalishidagi katalog yozuvi. Toʻliq matnni oʻqish uchun .txt, .md yoki .json faylini 1 bosishda yuklang.",
+      "chapters": [
+        "1-bob: Maktab bogʻidagi kun — kirish",
+        "2-bob: Asosiy voqea va gʻoya",
+        "3-bob: Qahramonlar va saboq"
+      ],
+      "excerpt": "Bu «Maktab bogʻidagi kun» (Xudoyberdi Toʻxtaboyev) asarining katalogdagi boshlangʻich kartochkasi. Toʻliq matn ushbu paketga kiritilmagan — oʻzingizning .txt, .md yoki .json faylingizni biriktirib, qulay oʻqish rejimida (Kunduz / Sepia / Tun) davom ettirishingiz mumkin. Janr: Qisqa hikoyalar.",
+      "tags": [
+        "2-sinf",
+        "qisqa hikoyalar",
+        "uz",
+        "15 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "amber"
+    },
+    {
+      "id": "cat-g2-uz-25-suv-qanday-sayohat-qiladi",
+      "title": "Suv qanday sayohat qiladi?",
+      "author": "Oʻquv katalogi",
+      "grade": "2-sinf",
+      "gradeNum": 2,
+      "language": "uz",
+      "genre": "Ilmiy-ommabop",
+      "estimatedMinutes": 10,
+      "summary": "Katalog/Namuna: 2-sinf oʻquvchilari uchun «Suv qanday sayohat qiladi?» (Oʻquv katalogi) — Ilmiy-ommabop yoʻnalishidagi katalog yozuvi. Toʻliq matnni oʻqish uchun .txt, .md yoki .json faylini 1 bosishda yuklang.",
+      "chapters": [
+        "1-bob: Suv qanday sayohat qiladi? — kirish",
+        "2-bob: Asosiy voqea va gʻoya",
+        "3-bob: Amaliy xulosalar"
+      ],
+      "excerpt": "Bu «Suv qanday sayohat qiladi?» (Oʻquv katalogi) asarining katalogdagi boshlangʻich kartochkasi. Toʻliq matn ushbu paketga kiritilmagan — oʻzingizning .txt, .md yoki .json faylingizni biriktirib, qulay oʻqish rejimida (Kunduz / Sepia / Tun) davom ettirishingiz mumkin. Janr: Ilmiy-ommabop.",
+      "tags": [
+        "2-sinf",
+        "ilmiy-ommabop",
+        "uz",
+        "10 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "indigo"
+    },
+    {
+      "id": "cat-g2-uz-26-qishki-ertak",
+      "title": "Qishki ertak",
+      "author": "Poʻlat Moʻmin",
+      "grade": "2-sinf",
+      "gradeNum": 2,
+      "language": "uz",
+      "genre": "Badiiy",
+      "estimatedMinutes": 15,
+      "summary": "Katalog/Namuna: 2-sinf oʻquvchilari uchun «Qishki ertak» (Poʻlat Moʻmin) — Badiiy yoʻnalishidagi katalog yozuvi. Toʻliq matnni oʻqish uchun .txt, .md yoki .json faylini 1 bosishda yuklang.",
+      "chapters": [
+        "1-bob: Qishki ertak — kirish",
+        "2-bob: Asosiy voqea va gʻoya",
+        "3-bob: Qahramonlar va saboq"
+      ],
+      "excerpt": "Bu «Qishki ertak» (Poʻlat Moʻmin) asarining katalogdagi boshlangʻich kartochkasi. Toʻliq matn ushbu paketga kiritilmagan — oʻzingizning .txt, .md yoki .json faylingizni biriktirib, qulay oʻqish rejimida (Kunduz / Sepia / Tun) davom ettirishingiz mumkin. Janr: Badiiy.",
+      "tags": [
+        "2-sinf",
+        "badiiy",
+        "uz",
+        "15 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "teal"
+    },
+    {
+      "id": "cat-g2-uz-27-hayvonlar-dunyosi",
+      "title": "Hayvonlar dunyosi",
+      "author": "Tabiatshunoslik",
+      "grade": "2-sinf",
+      "gradeNum": 2,
+      "language": "uz",
+      "genre": "Ilmiy-ommabop",
+      "estimatedMinutes": 15,
+      "summary": "Katalog/Namuna: 2-sinf oʻquvchilari uchun «Hayvonlar dunyosi» (Tabiatshunoslik) — Ilmiy-ommabop yoʻnalishidagi katalog yozuvi. Toʻliq matnni oʻqish uchun .txt, .md yoki .json faylini 1 bosishda yuklang.",
+      "chapters": [
+        "1-bob: Hayvonlar dunyosi — kirish",
+        "2-bob: Asosiy voqea va gʻoya",
+        "3-bob: Amaliy xulosalar"
+      ],
+      "excerpt": "Bu «Hayvonlar dunyosi» (Tabiatshunoslik) asarining katalogdagi boshlangʻich kartochkasi. Toʻliq matn ushbu paketga kiritilmagan — oʻzingizning .txt, .md yoki .json faylingizni biriktirib, qulay oʻqish rejimida (Kunduz / Sepia / Tun) davom ettirishingiz mumkin. Janr: Ilmiy-ommabop.",
+      "tags": [
+        "2-sinf",
+        "ilmiy-ommabop",
+        "uz",
+        "15 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "slate"
+    },
+    {
+      "id": "cat-g2-uz-28-soat-va-vaqt",
+      "title": "Soat va vaqt",
+      "author": "Oʻquv qoʻllanma",
+      "grade": "2-sinf",
+      "gradeNum": 2,
+      "language": "uz",
+      "genre": "Tarix",
+      "estimatedMinutes": 10,
+      "summary": "Katalog/Namuna: 2-sinf oʻquvchilari uchun «Soat va vaqt» (Oʻquv qoʻllanma) — Tarix yoʻnalishidagi katalog yozuvi. Toʻliq matnni oʻqish uchun .txt, .md yoki .json faylini 1 bosishda yuklang.",
+      "chapters": [
+        "1-bob: Soat va vaqt — kirish",
+        "2-bob: Asosiy voqea va gʻoya",
+        "3-bob: Qahramonlar va saboq"
+      ],
+      "excerpt": "Bu «Soat va vaqt» (Oʻquv qoʻllanma) asarining katalogdagi boshlangʻich kartochkasi. Toʻliq matn ushbu paketga kiritilmagan — oʻzingizning .txt, .md yoki .json faylingizni biriktirib, qulay oʻqish rejimida (Kunduz / Sepia / Tun) davom ettirishingiz mumkin. Janr: Tarix.",
+      "tags": [
+        "2-sinf",
+        "tarix",
+        "uz",
+        "10 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "rose"
+    },
+    {
+      "id": "cat-g2-en-29-the-lion-and-the-mouse",
+      "title": "The Lion and the Mouse",
+      "author": "Aesop",
+      "grade": "2-sinf",
+      "gradeNum": 2,
+      "language": "en",
+      "genre": "Qisqa hikoyalar",
+      "estimatedMinutes": 10,
+      "summary": "Katalog/Namuna: Grade 2 catalog entry for \"The Lion and the Mouse\" (Aesop), Qisqa hikoyalar. Upload a .txt, .md, or .json file in 1 click to read full text.",
+      "chapters": [
+        "Chapter 1: The Lion and the Mouse — Introduction",
+        "Chapter 2: Key Ideas",
+        "Chapter 3: Reflection"
+      ],
+      "excerpt": "This is the starter catalog entry for \"The Lion and the Mouse\" (Aesop). Full text is not bundled here — attach your own .txt, .md, or .json file to open it in the distraction-free reader. Genre: Qisqa hikoyalar.",
+      "tags": [
+        "2-sinf",
+        "qisqa hikoyalar",
+        "en",
+        "10 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "stone"
+    },
+    {
+      "id": "cat-g2-en-30-the-ant-and-the-grasshopper",
+      "title": "The Ant and the Grasshopper",
+      "author": "Aesop",
+      "grade": "2-sinf",
+      "gradeNum": 2,
+      "language": "en",
+      "genre": "Qisqa hikoyalar",
+      "estimatedMinutes": 10,
+      "summary": "Katalog/Namuna: Grade 2 catalog entry for \"The Ant and the Grasshopper\" (Aesop), Qisqa hikoyalar. Upload a .txt, .md, or .json file in 1 click to read full text.",
+      "chapters": [
+        "Chapter 1: The Ant and the Grasshopper — Introduction",
+        "Chapter 2: Key Ideas",
+        "Chapter 3: Reflection"
+      ],
+      "excerpt": "This is the starter catalog entry for \"The Ant and the Grasshopper\" (Aesop). Full text is not bundled here — attach your own .txt, .md, or .json file to open it in the distraction-free reader. Genre: Qisqa hikoyalar.",
+      "tags": [
+        "2-sinf",
+        "qisqa hikoyalar",
+        "en",
+        "10 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "cobalt"
+    },
+    {
+      "id": "cat-g2-en-31-the-ugly-duckling",
+      "title": "The Ugly Duckling",
+      "author": "Hans Christian Andersen",
+      "grade": "2-sinf",
+      "gradeNum": 2,
+      "language": "en",
+      "genre": "Badiiy",
+      "estimatedMinutes": 15,
+      "summary": "Katalog/Namuna: Grade 2 catalog entry for \"The Ugly Duckling\" (Hans Christian Andersen), Badiiy. Upload a .txt, .md, or .json file in 1 click to read full text.",
+      "chapters": [
+        "Chapter 1: The Ugly Duckling — Introduction",
+        "Chapter 2: Key Ideas",
+        "Chapter 3: Reflection"
+      ],
+      "excerpt": "This is the starter catalog entry for \"The Ugly Duckling\" (Hans Christian Andersen). Full text is not bundled here — attach your own .txt, .md, or .json file to open it in the distraction-free reader. Genre: Badiiy.",
+      "tags": [
+        "2-sinf",
+        "badiiy",
+        "en",
+        "15 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "emerald"
+    },
+    {
+      "id": "cat-g2-en-32-seasons-of-the-year",
+      "title": "Seasons of the Year",
+      "author": "Starter Reader",
+      "grade": "2-sinf",
+      "gradeNum": 2,
+      "language": "en",
+      "genre": "Ilmiy-ommabop",
+      "estimatedMinutes": 15,
+      "summary": "Katalog/Namuna: Grade 2 catalog entry for \"Seasons of the Year\" (Starter Reader), Ilmiy-ommabop. Upload a .txt, .md, or .json file in 1 click to read full text.",
+      "chapters": [
+        "Chapter 1: Seasons of the Year — Introduction",
+        "Chapter 2: Key Ideas",
+        "Chapter 3: Practical Takeaways"
+      ],
+      "excerpt": "This is the starter catalog entry for \"Seasons of the Year\" (Starter Reader). Full text is not bundled here — attach your own .txt, .md, or .json file to open it in the distraction-free reader. Genre: Ilmiy-ommabop.",
+      "tags": [
+        "2-sinf",
+        "ilmiy-ommabop",
+        "en",
+        "15 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "amber"
+    },
+    {
+      "id": "cat-g2-en-33-early-inventions-for-kids",
+      "title": "Early Inventions for Kids",
+      "author": "History Reader",
+      "grade": "2-sinf",
+      "gradeNum": 2,
+      "language": "en",
+      "genre": "Tarix",
+      "estimatedMinutes": 15,
+      "summary": "Katalog/Namuna: Grade 2 catalog entry for \"Early Inventions for Kids\" (History Reader), Tarix. Upload a .txt, .md, or .json file in 1 click to read full text.",
+      "chapters": [
+        "Chapter 1: Early Inventions for Kids — Introduction",
+        "Chapter 2: Key Ideas",
+        "Chapter 3: Reflection"
+      ],
+      "excerpt": "This is the starter catalog entry for \"Early Inventions for Kids\" (History Reader). Full text is not bundled here — attach your own .txt, .md, or .json file to open it in the distraction-free reader. Genre: Tarix.",
+      "tags": [
+        "2-sinf",
+        "tarix",
+        "en",
+        "15 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "indigo"
+    },
+    {
+      "id": "cat-g2-en-34-simple-machines-at-home",
+      "title": "Simple Machines at Home",
+      "author": "Tech Reader",
+      "grade": "2-sinf",
+      "gradeNum": 2,
+      "language": "en",
+      "genre": "Texnika",
+      "estimatedMinutes": 15,
+      "summary": "Katalog/Namuna: Grade 2 catalog entry for \"Simple Machines at Home\" (Tech Reader), Texnika. Upload a .txt, .md, or .json file in 1 click to read full text.",
+      "chapters": [
+        "Chapter 1: Simple Machines at Home — Introduction",
+        "Chapter 2: Key Ideas",
+        "Chapter 3: Practical Takeaways"
+      ],
+      "excerpt": "This is the starter catalog entry for \"Simple Machines at Home\" (Tech Reader). Full text is not bundled here — attach your own .txt, .md, or .json file to open it in the distraction-free reader. Genre: Texnika.",
+      "tags": [
+        "2-sinf",
+        "texnika",
+        "en",
+        "15 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "teal"
+    },
+    {
+      "id": "cat-g2-ru-35-лиса-и-журавль",
+      "title": "Лиса и журавль",
+      "author": "Народная сказка",
+      "grade": "2-sinf",
+      "gradeNum": 2,
+      "language": "ru",
+      "genre": "Qisqa hikoyalar",
+      "estimatedMinutes": 10,
+      "summary": "Katalog/Namuna: Запись каталога для 2-sinf — «Лиса и журавль» (Народная сказка), жанр «Qisqa hikoyalar». Чтобы читать целиком, прикрепите файл .txt, .md или .json.",
+      "chapters": [
+        "Глава 1: Лиса и журавль — введение",
+        "Глава 2: Основная тема",
+        "Глава 3: Итоги и размышления"
+      ],
+      "excerpt": "Это карточка каталога для книги «Лиса и журавль» (Народная сказка). Полный текст не встроен — прикрепите собственный файл .txt, .md или .json, чтобы открыть его в удобном режиме чтения. Жанр: Qisqa hikoyalar.",
+      "tags": [
+        "2-sinf",
+        "qisqa hikoyalar",
+        "ru",
+        "10 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "slate"
+    },
+    {
+      "id": "cat-g2-ru-36-сказка-о-рыбаке-и-рыбке",
+      "title": "Сказка о рыбаке и рыбке",
+      "author": "А. С. Пушкин",
+      "grade": "2-sinf",
+      "gradeNum": 2,
+      "language": "ru",
+      "genre": "Badiiy",
+      "estimatedMinutes": 20,
+      "summary": "Katalog/Namuna: Запись каталога для 2-sinf — «Сказка о рыбаке и рыбке» (А. С. Пушкин), жанр «Badiiy». Чтобы читать целиком, прикрепите файл .txt, .md или .json.",
+      "chapters": [
+        "Глава 1: Сказка о рыбаке и рыбке — введение",
+        "Глава 2: Основная тема",
+        "Глава 3: Итоги и размышления"
+      ],
+      "excerpt": "Это карточка каталога для книги «Сказка о рыбаке и рыбке» (А. С. Пушкин). Полный текст не встроен — прикрепите собственный файл .txt, .md или .json, чтобы открыть его в удобном режиме чтения. Жанр: Badiiy.",
+      "tags": [
+        "2-sinf",
+        "badiiy",
+        "ru",
+        "20 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "rose"
+    },
+    {
+      "id": "cat-g2-ru-37-рассказы-о-животных",
+      "title": "Рассказы о животных",
+      "author": "В. Бианки",
+      "grade": "2-sinf",
+      "gradeNum": 2,
+      "language": "ru",
+      "genre": "Ilmiy-ommabop",
+      "estimatedMinutes": 15,
+      "summary": "Katalog/Namuna: Запись каталога для 2-sinf — «Рассказы о животных» (В. Бианки), жанр «Ilmiy-ommabop». Чтобы читать целиком, прикрепите файл .txt, .md или .json.",
+      "chapters": [
+        "Глава 1: Рассказы о животных — введение",
+        "Глава 2: Основная тема",
+        "Глава 3: Практические выводы"
+      ],
+      "excerpt": "Это карточка каталога для книги «Рассказы о животных» (В. Бианки). Полный текст не встроен — прикрепите собственный файл .txt, .md или .json, чтобы открыть его в удобном режиме чтения. Жанр: Ilmiy-ommabop.",
+      "tags": [
+        "2-sinf",
+        "ilmiy-ommabop",
+        "ru",
+        "15 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "stone"
+    },
+    {
+      "id": "cat-g2-ru-38-косточка",
+      "title": "Косточка",
+      "author": "Л. Н. Толстой",
+      "grade": "2-sinf",
+      "gradeNum": 2,
+      "language": "ru",
+      "genre": "Qisqa hikoyalar",
+      "estimatedMinutes": 10,
+      "summary": "Katalog/Namuna: Запись каталога для 2-sinf — «Косточка» (Л. Н. Толстой), жанр «Qisqa hikoyalar». Чтобы читать целиком, прикрепите файл .txt, .md или .json.",
+      "chapters": [
+        "Глава 1: Косточка — введение",
+        "Глава 2: Основная тема",
+        "Глава 3: Итоги и размышления"
+      ],
+      "excerpt": "Это карточка каталога для книги «Косточка» (Л. Н. Толстой). Полный текст не встроен — прикрепите собственный файл .txt, .md или .json, чтобы открыть его в удобном режиме чтения. Жанр: Qisqa hikoyalar.",
+      "tags": [
+        "2-sinf",
+        "qisqa hikoyalar",
+        "ru",
+        "10 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "cobalt"
+    },
+    {
+      "id": "cat-g2-ru-39-как-появился-календарь",
+      "title": "Как появился календарь",
+      "author": "Исторический каталог",
+      "grade": "2-sinf",
+      "gradeNum": 2,
+      "language": "ru",
+      "genre": "Tarix",
+      "estimatedMinutes": 15,
+      "summary": "Katalog/Namuna: Запись каталога для 2-sinf — «Как появился календарь» (Исторический каталог), жанр «Tarix». Чтобы читать целиком, прикрепите файл .txt, .md или .json.",
+      "chapters": [
+        "Глава 1: Как появился календарь — введение",
+        "Глава 2: Основная тема",
+        "Глава 3: Итоги и размышления"
+      ],
+      "excerpt": "Это карточка каталога для книги «Как появился календарь» (Исторический каталог). Полный текст не встроен — прикрепите собственный файл .txt, .md или .json, чтобы открыть его в удобном режиме чтения. Жанр: Tarix.",
+      "tags": [
+        "2-sinf",
+        "tarix",
+        "ru",
+        "15 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "emerald"
+    },
+    {
+      "id": "cat-g2-ru-40-часы-и-время",
+      "title": "Часы и время",
+      "author": "Технический каталог",
+      "grade": "2-sinf",
+      "gradeNum": 2,
+      "language": "ru",
+      "genre": "Texnika",
+      "estimatedMinutes": 15,
+      "summary": "Katalog/Namuna: Запись каталога для 2-sinf — «Часы и время» (Технический каталог), жанр «Texnika». Чтобы читать целиком, прикрепите файл .txt, .md или .json.",
+      "chapters": [
+        "Глава 1: Часы и время — введение",
+        "Глава 2: Основная тема",
+        "Глава 3: Практические выводы"
+      ],
+      "excerpt": "Это карточка каталога для книги «Часы и время» (Технический каталог). Полный текст не встроен — прикрепите собственный файл .txt, .md или .json, чтобы открыть его в удобном режиме чтения. Жанр: Texnika.",
+      "tags": [
+        "2-sinf",
+        "texnika",
+        "ru",
+        "15 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "amber"
+    },
+    {
+      "id": "cat-g3-uz-41-uch-og-a-ini-botirlar",
+      "title": "Uch ogʻa-ini botirlar",
+      "author": "Oʻzbek xalq ertagi",
+      "grade": "3-sinf",
+      "gradeNum": 3,
+      "language": "uz",
+      "genre": "Badiiy",
+      "estimatedMinutes": 20,
+      "summary": "Katalog/Namuna: 3-sinf oʻquvchilari uchun «Uch ogʻa-ini botirlar» (Oʻzbek xalq ertagi) — Badiiy yoʻnalishidagi katalog yozuvi. Toʻliq matnni oʻqish uchun .txt, .md yoki .json faylini 1 bosishda yuklang.",
+      "chapters": [
+        "1-bob: Uch ogʻa-ini botirlar — kirish",
+        "2-bob: Asosiy voqea va gʻoya",
+        "3-bob: Qahramonlar va saboq"
+      ],
+      "excerpt": "Bu «Uch ogʻa-ini botirlar» (Oʻzbek xalq ertagi) asarining katalogdagi boshlangʻich kartochkasi. Toʻliq matn ushbu paketga kiritilmagan — oʻzingizning .txt, .md yoki .json faylingizni biriktirib, qulay oʻqish rejimida (Kunduz / Sepia / Tun) davom ettirishingiz mumkin. Janr: Badiiy.",
+      "tags": [
+        "3-sinf",
+        "badiiy",
+        "uz",
+        "20 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "teal"
+    },
+    {
+      "id": "cat-g3-uz-42-kenja-botir",
+      "title": "Kenja botir",
+      "author": "Oʻzbek xalq ertagi",
+      "grade": "3-sinf",
+      "gradeNum": 3,
+      "language": "uz",
+      "genre": "Badiiy",
+      "estimatedMinutes": 20,
+      "summary": "Katalog/Namuna: 3-sinf oʻquvchilari uchun «Kenja botir» (Oʻzbek xalq ertagi) — Badiiy yoʻnalishidagi katalog yozuvi. Toʻliq matnni oʻqish uchun .txt, .md yoki .json faylini 1 bosishda yuklang.",
+      "chapters": [
+        "1-bob: Kenja botir — kirish",
+        "2-bob: Asosiy voqea va gʻoya",
+        "3-bob: Qahramonlar va saboq"
+      ],
+      "excerpt": "Bu «Kenja botir» (Oʻzbek xalq ertagi) asarining katalogdagi boshlangʻich kartochkasi. Toʻliq matn ushbu paketga kiritilmagan — oʻzingizning .txt, .md yoki .json faylingizni biriktirib, qulay oʻqish rejimida (Kunduz / Sepia / Tun) davom ettirishingiz mumkin. Janr: Badiiy.",
+      "tags": [
+        "3-sinf",
+        "badiiy",
+        "uz",
+        "20 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "slate"
+    },
+    {
+      "id": "cat-g3-uz-43-ajoyib-olam",
+      "title": "Ajoyib olam",
+      "author": "Anvar Obidjon",
+      "grade": "3-sinf",
+      "gradeNum": 3,
+      "language": "uz",
+      "genre": "Qisqa hikoyalar",
+      "estimatedMinutes": 15,
+      "summary": "Katalog/Namuna: 3-sinf oʻquvchilari uchun «Ajoyib olam» (Anvar Obidjon) — Qisqa hikoyalar yoʻnalishidagi katalog yozuvi. Toʻliq matnni oʻqish uchun .txt, .md yoki .json faylini 1 bosishda yuklang.",
+      "chapters": [
+        "1-bob: Ajoyib olam — kirish",
+        "2-bob: Asosiy voqea va gʻoya",
+        "3-bob: Qahramonlar va saboq"
+      ],
+      "excerpt": "Bu «Ajoyib olam» (Anvar Obidjon) asarining katalogdagi boshlangʻich kartochkasi. Toʻliq matn ushbu paketga kiritilmagan — oʻzingizning .txt, .md yoki .json faylingizni biriktirib, qulay oʻqish rejimida (Kunduz / Sepia / Tun) davom ettirishingiz mumkin. Janr: Qisqa hikoyalar.",
+      "tags": [
+        "3-sinf",
+        "qisqa hikoyalar",
+        "uz",
+        "15 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "rose"
+    },
+    {
+      "id": "cat-g3-uz-44-quyosh-tizimiga-sayohat",
+      "title": "Quyosh tizimiga sayohat",
+      "author": "Oʻquv katalogi",
+      "grade": "3-sinf",
+      "gradeNum": 3,
+      "language": "uz",
+      "genre": "Ilmiy-ommabop",
+      "estimatedMinutes": 15,
+      "summary": "Katalog/Namuna: 3-sinf oʻquvchilari uchun «Quyosh tizimiga sayohat» (Oʻquv katalogi) — Ilmiy-ommabop yoʻnalishidagi katalog yozuvi. Toʻliq matnni oʻqish uchun .txt, .md yoki .json faylini 1 bosishda yuklang.",
+      "chapters": [
+        "1-bob: Quyosh tizimiga sayohat — kirish",
+        "2-bob: Asosiy voqea va gʻoya",
+        "3-bob: Amaliy xulosalar"
+      ],
+      "excerpt": "Bu «Quyosh tizimiga sayohat» (Oʻquv katalogi) asarining katalogdagi boshlangʻich kartochkasi. Toʻliq matn ushbu paketga kiritilmagan — oʻzingizning .txt, .md yoki .json faylingizni biriktirib, qulay oʻqish rejimida (Kunduz / Sepia / Tun) davom ettirishingiz mumkin. Janr: Ilmiy-ommabop.",
+      "tags": [
+        "3-sinf",
+        "ilmiy-ommabop",
+        "uz",
+        "15 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "stone"
+    },
+    {
+      "id": "cat-g3-uz-45-qadimgi-samarqand-hikoyasi",
+      "title": "Qadimgi Samarqand hikoyasi",
+      "author": "Tarix katalogi",
+      "grade": "3-sinf",
+      "gradeNum": 3,
+      "language": "uz",
+      "genre": "Tarix",
+      "estimatedMinutes": 15,
+      "summary": "Katalog/Namuna: 3-sinf oʻquvchilari uchun «Qadimgi Samarqand hikoyasi» (Tarix katalogi) — Tarix yoʻnalishidagi katalog yozuvi. Toʻliq matnni oʻqish uchun .txt, .md yoki .json faylini 1 bosishda yuklang.",
+      "chapters": [
+        "1-bob: Qadimgi Samarqand hikoyasi — kirish",
+        "2-bob: Asosiy voqea va gʻoya",
+        "3-bob: Qahramonlar va saboq"
+      ],
+      "excerpt": "Bu «Qadimgi Samarqand hikoyasi» (Tarix katalogi) asarining katalogdagi boshlangʻich kartochkasi. Toʻliq matn ushbu paketga kiritilmagan — oʻzingizning .txt, .md yoki .json faylingizni biriktirib, qulay oʻqish rejimida (Kunduz / Sepia / Tun) davom ettirishingiz mumkin. Janr: Tarix.",
+      "tags": [
+        "3-sinf",
+        "tarix",
+        "uz",
+        "15 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "cobalt"
+    },
+    {
+      "id": "cat-g3-uz-46-oddiy-mexanizmlar",
+      "title": "Oddiy mexanizmlar",
+      "author": "Texnika katalogi",
+      "grade": "3-sinf",
+      "gradeNum": 3,
+      "language": "uz",
+      "genre": "Texnika",
+      "estimatedMinutes": 15,
+      "summary": "Katalog/Namuna: 3-sinf oʻquvchilari uchun «Oddiy mexanizmlar» (Texnika katalogi) — Texnika yoʻnalishidagi katalog yozuvi. Toʻliq matnni oʻqish uchun .txt, .md yoki .json faylini 1 bosishda yuklang.",
+      "chapters": [
+        "1-bob: Oddiy mexanizmlar — kirish",
+        "2-bob: Asosiy voqea va gʻoya",
+        "3-bob: Amaliy xulosalar"
+      ],
+      "excerpt": "Bu «Oddiy mexanizmlar» (Texnika katalogi) asarining katalogdagi boshlangʻich kartochkasi. Toʻliq matn ushbu paketga kiritilmagan — oʻzingizning .txt, .md yoki .json faylingizni biriktirib, qulay oʻqish rejimida (Kunduz / Sepia / Tun) davom ettirishingiz mumkin. Janr: Texnika.",
+      "tags": [
+        "3-sinf",
+        "texnika",
+        "uz",
+        "15 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "emerald"
+    },
+    {
+      "id": "cat-g3-uz-47-do-stlik-haqida-rivoyatlar",
+      "title": "Doʻstlik haqida rivoyatlar",
+      "author": "Xalq ogʻzaki ijodi",
+      "grade": "3-sinf",
+      "gradeNum": 3,
+      "language": "uz",
+      "genre": "Qisqa hikoyalar",
+      "estimatedMinutes": 15,
+      "summary": "Katalog/Namuna: 3-sinf oʻquvchilari uchun «Doʻstlik haqida rivoyatlar» (Xalq ogʻzaki ijodi) — Qisqa hikoyalar yoʻnalishidagi katalog yozuvi. Toʻliq matnni oʻqish uchun .txt, .md yoki .json faylini 1 bosishda yuklang.",
+      "chapters": [
+        "1-bob: Doʻstlik haqida rivoyatlar — kirish",
+        "2-bob: Asosiy voqea va gʻoya",
+        "3-bob: Qahramonlar va saboq"
+      ],
+      "excerpt": "Bu «Doʻstlik haqida rivoyatlar» (Xalq ogʻzaki ijodi) asarining katalogdagi boshlangʻich kartochkasi. Toʻliq matn ushbu paketga kiritilmagan — oʻzingizning .txt, .md yoki .json faylingizni biriktirib, qulay oʻqish rejimida (Kunduz / Sepia / Tun) davom ettirishingiz mumkin. Janr: Qisqa hikoyalar.",
+      "tags": [
+        "3-sinf",
+        "qisqa hikoyalar",
+        "uz",
+        "15 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "amber"
+    },
+    {
+      "id": "cat-g3-uz-48-kuzgi-barglar-siri",
+      "title": "Kuzgi barglar siri",
+      "author": "Oʻquv katalogi",
+      "grade": "3-sinf",
+      "gradeNum": 3,
+      "language": "uz",
+      "genre": "Ilmiy-ommabop",
+      "estimatedMinutes": 10,
+      "summary": "Katalog/Namuna: 3-sinf oʻquvchilari uchun «Kuzgi barglar siri» (Oʻquv katalogi) — Ilmiy-ommabop yoʻnalishidagi katalog yozuvi. Toʻliq matnni oʻqish uchun .txt, .md yoki .json faylini 1 bosishda yuklang.",
+      "chapters": [
+        "1-bob: Kuzgi barglar siri — kirish",
+        "2-bob: Asosiy voqea va gʻoya",
+        "3-bob: Amaliy xulosalar"
+      ],
+      "excerpt": "Bu «Kuzgi barglar siri» (Oʻquv katalogi) asarining katalogdagi boshlangʻich kartochkasi. Toʻliq matn ushbu paketga kiritilmagan — oʻzingizning .txt, .md yoki .json faylingizni biriktirib, qulay oʻqish rejimida (Kunduz / Sepia / Tun) davom ettirishingiz mumkin. Janr: Ilmiy-ommabop.",
+      "tags": [
+        "3-sinf",
+        "ilmiy-ommabop",
+        "uz",
+        "10 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "indigo"
+    },
+    {
+      "id": "cat-g3-en-49-the-town-mouse-and-country-m",
+      "title": "The Town Mouse and Country Mouse",
+      "author": "Aesop",
+      "grade": "3-sinf",
+      "gradeNum": 3,
+      "language": "en",
+      "genre": "Qisqa hikoyalar",
+      "estimatedMinutes": 15,
+      "summary": "Katalog/Namuna: Grade 3 catalog entry for \"The Town Mouse and Country Mouse\" (Aesop), Qisqa hikoyalar. Upload a .txt, .md, or .json file in 1 click to read full text.",
+      "chapters": [
+        "Chapter 1: The Town Mouse and Country Mouse — Introduction",
+        "Chapter 2: Key Ideas",
+        "Chapter 3: Reflection"
+      ],
+      "excerpt": "This is the starter catalog entry for \"The Town Mouse and Country Mouse\" (Aesop). Full text is not bundled here — attach your own .txt, .md, or .json file to open it in the distraction-free reader. Genre: Qisqa hikoyalar.",
+      "tags": [
+        "3-sinf",
+        "qisqa hikoyalar",
+        "en",
+        "15 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "teal"
+    },
+    {
+      "id": "cat-g3-en-50-the-emperor-s-new-clothes",
+      "title": "The Emperor’s New Clothes",
+      "author": "Hans Christian Andersen",
+      "grade": "3-sinf",
+      "gradeNum": 3,
+      "language": "en",
+      "genre": "Badiiy",
+      "estimatedMinutes": 15,
+      "summary": "Katalog/Namuna: Grade 3 catalog entry for \"The Emperor’s New Clothes\" (Hans Christian Andersen), Badiiy. Upload a .txt, .md, or .json file in 1 click to read full text.",
+      "chapters": [
+        "Chapter 1: The Emperor’s New Clothes — Introduction",
+        "Chapter 2: Key Ideas",
+        "Chapter 3: Reflection"
+      ],
+      "excerpt": "This is the starter catalog entry for \"The Emperor’s New Clothes\" (Hans Christian Andersen). Full text is not bundled here — attach your own .txt, .md, or .json file to open it in the distraction-free reader. Genre: Badiiy.",
+      "tags": [
+        "3-sinf",
+        "badiiy",
+        "en",
+        "15 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "slate"
+    },
+    {
+      "id": "cat-g3-en-51-how-plants-grow",
+      "title": "How Plants Grow",
+      "author": "Science Reader",
+      "grade": "3-sinf",
+      "gradeNum": 3,
+      "language": "en",
+      "genre": "Ilmiy-ommabop",
+      "estimatedMinutes": 15,
+      "summary": "Katalog/Namuna: Grade 3 catalog entry for \"How Plants Grow\" (Science Reader), Ilmiy-ommabop. Upload a .txt, .md, or .json file in 1 click to read full text.",
+      "chapters": [
+        "Chapter 1: How Plants Grow — Introduction",
+        "Chapter 2: Key Ideas",
+        "Chapter 3: Practical Takeaways"
+      ],
+      "excerpt": "This is the starter catalog entry for \"How Plants Grow\" (Science Reader). Full text is not bundled here — attach your own .txt, .md, or .json file to open it in the distraction-free reader. Genre: Ilmiy-ommabop.",
+      "tags": [
+        "3-sinf",
+        "ilmiy-ommabop",
+        "en",
+        "15 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "rose"
+    },
+    {
+      "id": "cat-g3-en-52-the-story-of-paper",
+      "title": "The Story of Paper",
+      "author": "History Reader",
+      "grade": "3-sinf",
+      "gradeNum": 3,
+      "language": "en",
+      "genre": "Tarix",
+      "estimatedMinutes": 15,
+      "summary": "Katalog/Namuna: Grade 3 catalog entry for \"The Story of Paper\" (History Reader), Tarix. Upload a .txt, .md, or .json file in 1 click to read full text.",
+      "chapters": [
+        "Chapter 1: The Story of Paper — Introduction",
+        "Chapter 2: Key Ideas",
+        "Chapter 3: Reflection"
+      ],
+      "excerpt": "This is the starter catalog entry for \"The Story of Paper\" (History Reader). Full text is not bundled here — attach your own .txt, .md, or .json file to open it in the distraction-free reader. Genre: Tarix.",
+      "tags": [
+        "3-sinf",
+        "tarix",
+        "en",
+        "15 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "stone"
+    },
+    {
+      "id": "cat-g3-en-53-inside-a-clock",
+      "title": "Inside a Clock",
+      "author": "Tech Reader",
+      "grade": "3-sinf",
+      "gradeNum": 3,
+      "language": "en",
+      "genre": "Texnika",
+      "estimatedMinutes": 15,
+      "summary": "Katalog/Namuna: Grade 3 catalog entry for \"Inside a Clock\" (Tech Reader), Texnika. Upload a .txt, .md, or .json file in 1 click to read full text.",
+      "chapters": [
+        "Chapter 1: Inside a Clock — Introduction",
+        "Chapter 2: Key Ideas",
+        "Chapter 3: Practical Takeaways"
+      ],
+      "excerpt": "This is the starter catalog entry for \"Inside a Clock\" (Tech Reader). Full text is not bundled here — attach your own .txt, .md, or .json file to open it in the distraction-free reader. Genre: Texnika.",
+      "tags": [
+        "3-sinf",
+        "texnika",
+        "en",
+        "15 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "cobalt"
+    },
+    {
+      "id": "cat-g3-en-54-peter-rabbit-tales",
+      "title": "Peter Rabbit Tales",
+      "author": "Beatrix Potter",
+      "grade": "3-sinf",
+      "gradeNum": 3,
+      "language": "en",
+      "genre": "Badiiy",
+      "estimatedMinutes": 20,
+      "summary": "Katalog/Namuna: Grade 3 catalog entry for \"Peter Rabbit Tales\" (Beatrix Potter), Badiiy. Upload a .txt, .md, or .json file in 1 click to read full text.",
+      "chapters": [
+        "Chapter 1: Peter Rabbit Tales — Introduction",
+        "Chapter 2: Key Ideas",
+        "Chapter 3: Reflection"
+      ],
+      "excerpt": "This is the starter catalog entry for \"Peter Rabbit Tales\" (Beatrix Potter). Full text is not bundled here — attach your own .txt, .md, or .json file to open it in the distraction-free reader. Genre: Badiiy.",
+      "tags": [
+        "3-sinf",
+        "badiiy",
+        "en",
+        "20 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "emerald"
+    },
+    {
+      "id": "cat-g3-ru-55-акула",
+      "title": "Акула",
+      "author": "Л. Н. Толстой",
+      "grade": "3-sinf",
+      "gradeNum": 3,
+      "language": "ru",
+      "genre": "Qisqa hikoyalar",
+      "estimatedMinutes": 15,
+      "summary": "Katalog/Namuna: Запись каталога для 3-sinf — «Акула» (Л. Н. Толстой), жанр «Qisqa hikoyalar». Чтобы читать целиком, прикрепите файл .txt, .md или .json.",
+      "chapters": [
+        "Глава 1: Акула — введение",
+        "Глава 2: Основная тема",
+        "Глава 3: Итоги и размышления"
+      ],
+      "excerpt": "Это карточка каталога для книги «Акула» (Л. Н. Толстой). Полный текст не встроен — прикрепите собственный файл .txt, .md или .json, чтобы открыть его в удобном режиме чтения. Жанр: Qisqa hikoyalar.",
+      "tags": [
+        "3-sinf",
+        "qisqa hikoyalar",
+        "ru",
+        "15 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "amber"
+    },
+    {
+      "id": "cat-g3-ru-56-сказка-о-царе-салтане",
+      "title": "Сказка о царе Салтане",
+      "author": "А. С. Пушкин",
+      "grade": "3-sinf",
+      "gradeNum": 3,
+      "language": "ru",
+      "genre": "Badiiy",
+      "estimatedMinutes": 25,
+      "summary": "Katalog/Namuna: Запись каталога для 3-sinf — «Сказка о царе Салтане» (А. С. Пушкин), жанр «Badiiy». Чтобы читать целиком, прикрепите файл .txt, .md или .json.",
+      "chapters": [
+        "Глава 1: Сказка о царе Салтане — введение",
+        "Глава 2: Основная тема",
+        "Глава 3: Итоги и размышления"
+      ],
+      "excerpt": "Это карточка каталога для книги «Сказка о царе Салтане» (А. С. Пушкин). Полный текст не встроен — прикрепите собственный файл .txt, .md или .json, чтобы открыть его в удобном режиме чтения. Жанр: Badiiy.",
+      "tags": [
+        "3-sinf",
+        "badiiy",
+        "ru",
+        "25 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "indigo"
+    },
+    {
+      "id": "cat-g3-ru-57-филипок",
+      "title": "Филипок",
+      "author": "Л. Н. Толстой",
+      "grade": "3-sinf",
+      "gradeNum": 3,
+      "language": "ru",
+      "genre": "Qisqa hikoyalar",
+      "estimatedMinutes": 15,
+      "summary": "Katalog/Namuna: Запись каталога для 3-sinf — «Филипок» (Л. Н. Толстой), жанр «Qisqa hikoyalar». Чтобы читать целиком, прикрепите файл .txt, .md или .json.",
+      "chapters": [
+        "Глава 1: Филипок — введение",
+        "Глава 2: Основная тема",
+        "Глава 3: Итоги и размышления"
+      ],
+      "excerpt": "Это карточка каталога для книги «Филипок» (Л. Н. Толстой). Полный текст не встроен — прикрепите собственный файл .txt, .md или .json, чтобы открыть его в удобном режиме чтения. Жанр: Qisqa hikoyalar.",
+      "tags": [
+        "3-sinf",
+        "qisqa hikoyalar",
+        "ru",
+        "15 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "teal"
+    },
+    {
+      "id": "cat-g3-ru-58-тайны-воды-и-облаков",
+      "title": "Тайны воды и облаков",
+      "author": "Научный каталог",
+      "grade": "3-sinf",
+      "gradeNum": 3,
+      "language": "ru",
+      "genre": "Ilmiy-ommabop",
+      "estimatedMinutes": 15,
+      "summary": "Katalog/Namuna: Запись каталога для 3-sinf — «Тайны воды и облаков» (Научный каталог), жанр «Ilmiy-ommabop». Чтобы читать целиком, прикрепите файл .txt, .md или .json.",
+      "chapters": [
+        "Глава 1: Тайны воды и облаков — введение",
+        "Глава 2: Основная тема",
+        "Глава 3: Практические выводы"
+      ],
+      "excerpt": "Это карточка каталога для книги «Тайны воды и облаков» (Научный каталог). Полный текст не встроен — прикрепите собственный файл .txt, .md или .json, чтобы открыть его в удобном режиме чтения. Жанр: Ilmiy-ommabop.",
+      "tags": [
+        "3-sinf",
+        "ilmiy-ommabop",
+        "ru",
+        "15 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "slate"
+    },
+    {
+      "id": "cat-g3-ru-59-древние-города-мира",
+      "title": "Древние города мира",
+      "author": "Исторический каталог",
+      "grade": "3-sinf",
+      "gradeNum": 3,
+      "language": "ru",
+      "genre": "Tarix",
+      "estimatedMinutes": 15,
+      "summary": "Katalog/Namuna: Запись каталога для 3-sinf — «Древние города мира» (Исторический каталог), жанр «Tarix». Чтобы читать целиком, прикрепите файл .txt, .md или .json.",
+      "chapters": [
+        "Глава 1: Древние города мира — введение",
+        "Глава 2: Основная тема",
+        "Глава 3: Итоги и размышления"
+      ],
+      "excerpt": "Это карточка каталога для книги «Древние города мира» (Исторический каталог). Полный текст не встроен — прикрепите собственный файл .txt, .md или .json, чтобы открыть его в удобном режиме чтения. Жанр: Tarix.",
+      "tags": [
+        "3-sinf",
+        "tarix",
+        "ru",
+        "15 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "rose"
+    },
+    {
+      "id": "cat-g3-ru-60-простые-механизмы-вокруг-нас",
+      "title": "Простые механизмы вокруг нас",
+      "author": "Технический каталог",
+      "grade": "3-sinf",
+      "gradeNum": 3,
+      "language": "ru",
+      "genre": "Texnika",
+      "estimatedMinutes": 15,
+      "summary": "Katalog/Namuna: Запись каталога для 3-sinf — «Простые механизмы вокруг нас» (Технический каталог), жанр «Texnika». Чтобы читать целиком, прикрепите файл .txt, .md или .json.",
+      "chapters": [
+        "Глава 1: Простые механизмы вокруг нас — введение",
+        "Глава 2: Основная тема",
+        "Глава 3: Практические выводы"
+      ],
+      "excerpt": "Это карточка каталога для книги «Простые механизмы вокруг нас» (Технический каталог). Полный текст не встроен — прикрепите собственный файл .txt, .md или .json, чтобы открыть его в удобном режиме чтения. Жанр: Texnika.",
+      "tags": [
+        "3-sinf",
+        "texnika",
+        "ru",
+        "15 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "stone"
+    }
+  ]
+}

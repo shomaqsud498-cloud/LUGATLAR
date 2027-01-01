@@ -1,0 +1,5 @@
+Create a clean, useful Uzbek web app (PWA-ready) called "Dars Yordamchisi" for daily school study:
+1. Today's Schedule & Homework: Add/edit subjects, mark homework done, filter by pending/completed, and show a simple progress bar.
+2. Quick Notes & Formulas: Save short cards (math rules, vocabulary, project ideas) with search and delete buttons.
+3. Focus Timer: 25-minute study / 5-minute break timer with start/pause/reset and a daily completed-sessions counter.
+4. Persistence & UI: Save everything automatically in localStorage (plus JSON export/import), support light/dark mode, mobile-friendly buttons, and keep all text in natural Uzbek.

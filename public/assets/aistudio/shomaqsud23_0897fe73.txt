@@ -1,0 +1,3 @@
+language,deck,word,translation,partOfSpeech,example
+en,Maktab,reliable,ishonchli,adjective,She is a reliable friend.
+ru,Kundalik,встреча,uchrashuv,noun,Завтра у нас встреча.

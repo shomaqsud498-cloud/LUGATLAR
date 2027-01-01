@@ -1,0 +1,78 @@
+{
+  "packId": "books-pack-2",
+  "title": "Maktab va sinflar uchun katalog (Metamaʼlumotlar)",
+  "books": [
+    {
+      "id": "cat-uz-algebra-asos",
+      "title": "Mantiqiy masalalar va fikrlash",
+      "author": "Oʻquv katalogi",
+      "lang": "uz",
+      "grade": "7-sinf",
+      "genre": "Ilmiy-ommabop",
+      "tags": ["matematika", "mantiq", "7-sinf"],
+      "estMinutes": 30,
+      "sourceType": "catalog_sample",
+      "description": "Katalog/Namuna: Toʻliq matn qoʻshilmagan. Maktab faylini (.txt/.md) yuklab oʻqishingiz mumkin."
+    },
+    {
+      "id": "cat-uz-buyuk-ipak-yoli",
+      "title": "Buyuk Ipak yoʻli shaharlari",
+      "author": "Tarix katalogi",
+      "lang": "uz",
+      "grade": "8-sinf",
+      "genre": "Tarix",
+      "tags": ["tarix", "ipak yoʻli", "markaziy osiyo"],
+      "estMinutes": 30,
+      "sourceType": "catalog_sample",
+      "description": "Katalog/Namuna: Toʻliq matn qoʻshilmagan. Oʻz faylingizni biriktirishingiz mumkin."
+    },
+    {
+      "id": "cat-en-everyday-science",
+      "title": "Everyday Physics Around Us",
+      "author": "School Catalog",
+      "lang": "en",
+      "grade": "10-sinf",
+      "genre": "Texnika",
+      "tags": ["physics", "science", "english", "10-sinf"],
+      "estMinutes": 15,
+      "sourceType": "catalog_sample",
+      "description": "Katalog/Namuna: Toʻliq matn qoʻshilmagan. Oʻqish uchun .txt yoki .md faylini yuklang."
+    },
+    {
+      "id": "cat-ru-osnovy-programmirovaniya",
+      "title": "Алгоритмы в повседневной жизни",
+      "author": "Школьный каталог",
+      "lang": "ru",
+      "grade": "9-sinf",
+      "genre": "Texnika",
+      "tags": ["algoritm", "it", "russian", "9-sinf"],
+      "estMinutes": 30,
+      "sourceType": "catalog_sample",
+      "description": "Katalog/Namuna: Toʻliq matn qoʻshilmagan. Faylingizni (.txt/.md) biriktiring."
+    },
+    {
+      "id": "cat-uz-adabiy-qissalar",
+      "title": "Yoshlar uchun qisqa qissalar toʻplami",
+      "author": "Adabiy katalog",
+      "lang": "uz",
+      "grade": "11-sinf",
+      "genre": "Badiiy",
+      "tags": ["badiiy", "qissa", "11-sinf"],
+      "estMinutes": 30,
+      "sourceType": "catalog_sample",
+      "description": "Katalog/Namuna: Toʻliq matn qoʻshilmagan. Maktab kutubxonasi faylini yuklashingiz mumkin."
+    },
+    {
+      "id": "cat-en-short-dialogues",
+      "title": "Short Dialogues for Free Time",
+      "author": "School Catalog",
+      "lang": "en",
+      "grade": "5-sinf",
+      "genre": "Qisqa hikoyalar",
+      "tags": ["dialog", "speaking", "english"],
+      "estMinutes": 5,
+      "sourceType": "catalog_sample",
+      "description": "Katalog/Namuna: Toʻliq matn qoʻshilmagan. .txt/.md faylini biriktiring."
+    }
+  ]
+}

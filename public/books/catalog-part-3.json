@@ -1,0 +1,1512 @@
+{
+  "packId": "catalog-part-3",
+  "title": "7–9-sinflar katalogi",
+  "grades": [
+    "7-sinf",
+    "8-sinf",
+    "9-sinf"
+  ],
+  "total": 60,
+  "books": [
+    {
+      "id": "cat-g7-uz-121-dunyoning-ishlari",
+      "title": "Dunyoning ishlari",
+      "author": "Oʻtkir Hoshimov",
+      "grade": "7-sinf",
+      "gradeNum": 7,
+      "language": "uz",
+      "genre": "Badiiy",
+      "estimatedMinutes": 30,
+      "summary": "Katalog/Namuna: 7-sinf oʻquvchilari uchun «Dunyoning ishlari» (Oʻtkir Hoshimov) — Badiiy yoʻnalishidagi katalog yozuvi. Toʻliq matnni oʻqish uchun .txt, .md yoki .json faylini 1 bosishda yuklang.",
+      "chapters": [
+        "1-bob: Dunyoning ishlari — kirish",
+        "2-bob: Asosiy voqea va gʻoya",
+        "3-bob: Qahramonlar va saboq"
+      ],
+      "excerpt": "Bu «Dunyoning ishlari» (Oʻtkir Hoshimov) asarining katalogdagi boshlangʻich kartochkasi. Toʻliq matn ushbu paketga kiritilmagan — oʻzingizning .txt, .md yoki .json faylingizni biriktirib, qulay oʻqish rejimida (Kunduz / Sepia / Tun) davom ettirishingiz mumkin. Janr: Badiiy.",
+      "tags": [
+        "7-sinf",
+        "badiiy",
+        "uz",
+        "30 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "cobalt"
+    },
+    {
+      "id": "cat-g7-uz-122-kecha-va-kunduz-parcha",
+      "title": "Kecha va kunduz (parcha)",
+      "author": "Choʻlpon",
+      "grade": "7-sinf",
+      "gradeNum": 7,
+      "language": "uz",
+      "genre": "Badiiy",
+      "estimatedMinutes": 30,
+      "summary": "Katalog/Namuna: 7-sinf oʻquvchilari uchun «Kecha va kunduz (parcha)» (Choʻlpon) — Badiiy yoʻnalishidagi katalog yozuvi. Toʻliq matnni oʻqish uchun .txt, .md yoki .json faylini 1 bosishda yuklang.",
+      "chapters": [
+        "1-bob: Kecha va kunduz (parcha) — kirish",
+        "2-bob: Asosiy voqea va gʻoya",
+        "3-bob: Qahramonlar va saboq"
+      ],
+      "excerpt": "Bu «Kecha va kunduz (parcha)» (Choʻlpon) asarining katalogdagi boshlangʻich kartochkasi. Toʻliq matn ushbu paketga kiritilmagan — oʻzingizning .txt, .md yoki .json faylingizni biriktirib, qulay oʻqish rejimida (Kunduz / Sepia / Tun) davom ettirishingiz mumkin. Janr: Badiiy.",
+      "tags": [
+        "7-sinf",
+        "badiiy",
+        "uz",
+        "30 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "emerald"
+    },
+    {
+      "id": "cat-g7-uz-123-mirzo-ulug-bek-rasadxonasi",
+      "title": "Mirzo Ulugʻbek rasadxonasi",
+      "author": "Tarix katalogi",
+      "grade": "7-sinf",
+      "gradeNum": 7,
+      "language": "uz",
+      "genre": "Tarix",
+      "estimatedMinutes": 20,
+      "summary": "Katalog/Namuna: 7-sinf oʻquvchilari uchun «Mirzo Ulugʻbek rasadxonasi» (Tarix katalogi) — Tarix yoʻnalishidagi katalog yozuvi. Toʻliq matnni oʻqish uchun .txt, .md yoki .json faylini 1 bosishda yuklang.",
+      "chapters": [
+        "1-bob: Mirzo Ulugʻbek rasadxonasi — kirish",
+        "2-bob: Asosiy voqea va gʻoya",
+        "3-bob: Qahramonlar va saboq"
+      ],
+      "excerpt": "Bu «Mirzo Ulugʻbek rasadxonasi» (Tarix katalogi) asarining katalogdagi boshlangʻich kartochkasi. Toʻliq matn ushbu paketga kiritilmagan — oʻzingizning .txt, .md yoki .json faylingizni biriktirib, qulay oʻqish rejimida (Kunduz / Sepia / Tun) davom ettirishingiz mumkin. Janr: Tarix.",
+      "tags": [
+        "7-sinf",
+        "tarix",
+        "uz",
+        "20 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "amber"
+    },
+    {
+      "id": "cat-g7-uz-124-fizika-kundalik-hayotda",
+      "title": "Fizika kundalik hayotda",
+      "author": "Ilmiy katalog",
+      "grade": "7-sinf",
+      "gradeNum": 7,
+      "language": "uz",
+      "genre": "Ilmiy-ommabop",
+      "estimatedMinutes": 20,
+      "summary": "Katalog/Namuna: 7-sinf oʻquvchilari uchun «Fizika kundalik hayotda» (Ilmiy katalog) — Ilmiy-ommabop yoʻnalishidagi katalog yozuvi. Toʻliq matnni oʻqish uchun .txt, .md yoki .json faylini 1 bosishda yuklang.",
+      "chapters": [
+        "1-bob: Fizika kundalik hayotda — kirish",
+        "2-bob: Asosiy voqea va gʻoya",
+        "3-bob: Amaliy xulosalar"
+      ],
+      "excerpt": "Bu «Fizika kundalik hayotda» (Ilmiy katalog) asarining katalogdagi boshlangʻich kartochkasi. Toʻliq matn ushbu paketga kiritilmagan — oʻzingizning .txt, .md yoki .json faylingizni biriktirib, qulay oʻqish rejimida (Kunduz / Sepia / Tun) davom ettirishingiz mumkin. Janr: Ilmiy-ommabop.",
+      "tags": [
+        "7-sinf",
+        "ilmiy-ommabop",
+        "uz",
+        "20 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "indigo"
+    },
+    {
+      "id": "cat-g7-uz-125-web-sahifalar-qanday-tuzilad",
+      "title": "Web-sahifalar qanday tuziladi?",
+      "author": "Texnika katalogi",
+      "grade": "7-sinf",
+      "gradeNum": 7,
+      "language": "uz",
+      "genre": "Texnika",
+      "estimatedMinutes": 20,
+      "summary": "Katalog/Namuna: 7-sinf oʻquvchilari uchun «Web-sahifalar qanday tuziladi?» (Texnika katalogi) — Texnika yoʻnalishidagi katalog yozuvi. Toʻliq matnni oʻqish uchun .txt, .md yoki .json faylini 1 bosishda yuklang.",
+      "chapters": [
+        "1-bob: Web-sahifalar qanday tuziladi? — kirish",
+        "2-bob: Asosiy voqea va gʻoya",
+        "3-bob: Amaliy xulosalar"
+      ],
+      "excerpt": "Bu «Web-sahifalar qanday tuziladi?» (Texnika katalogi) asarining katalogdagi boshlangʻich kartochkasi. Toʻliq matn ushbu paketga kiritilmagan — oʻzingizning .txt, .md yoki .json faylingizni biriktirib, qulay oʻqish rejimida (Kunduz / Sepia / Tun) davom ettirishingiz mumkin. Janr: Texnika.",
+      "tags": [
+        "7-sinf",
+        "texnika",
+        "uz",
+        "20 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "teal"
+    },
+    {
+      "id": "cat-g7-uz-126-dahshat-hikoyasi",
+      "title": "Dahshat hikoyasi",
+      "author": "Abdulla Qahhor",
+      "grade": "7-sinf",
+      "gradeNum": 7,
+      "language": "uz",
+      "genre": "Qisqa hikoyalar",
+      "estimatedMinutes": 20,
+      "summary": "Katalog/Namuna: 7-sinf oʻquvchilari uchun «Dahshat hikoyasi» (Abdulla Qahhor) — Qisqa hikoyalar yoʻnalishidagi katalog yozuvi. Toʻliq matnni oʻqish uchun .txt, .md yoki .json faylini 1 bosishda yuklang.",
+      "chapters": [
+        "1-bob: Dahshat hikoyasi — kirish",
+        "2-bob: Asosiy voqea va gʻoya",
+        "3-bob: Qahramonlar va saboq"
+      ],
+      "excerpt": "Bu «Dahshat hikoyasi» (Abdulla Qahhor) asarining katalogdagi boshlangʻich kartochkasi. Toʻliq matn ushbu paketga kiritilmagan — oʻzingizning .txt, .md yoki .json faylingizni biriktirib, qulay oʻqish rejimida (Kunduz / Sepia / Tun) davom ettirishingiz mumkin. Janr: Qisqa hikoyalar.",
+      "tags": [
+        "7-sinf",
+        "qisqa hikoyalar",
+        "uz",
+        "20 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "slate"
+    },
+    {
+      "id": "cat-g7-uz-127-o-rta-asrlar-ilm-fani",
+      "title": "Oʻrta asrlar ilm-fani",
+      "author": "Tarix katalogi",
+      "grade": "7-sinf",
+      "gradeNum": 7,
+      "language": "uz",
+      "genre": "Tarix",
+      "estimatedMinutes": 25,
+      "summary": "Katalog/Namuna: 7-sinf oʻquvchilari uchun «Oʻrta asrlar ilm-fani» (Tarix katalogi) — Tarix yoʻnalishidagi katalog yozuvi. Toʻliq matnni oʻqish uchun .txt, .md yoki .json faylini 1 bosishda yuklang.",
+      "chapters": [
+        "1-bob: Oʻrta asrlar ilm-fani — kirish",
+        "2-bob: Asosiy voqea va gʻoya",
+        "3-bob: Qahramonlar va saboq"
+      ],
+      "excerpt": "Bu «Oʻrta asrlar ilm-fani» (Tarix katalogi) asarining katalogdagi boshlangʻich kartochkasi. Toʻliq matn ushbu paketga kiritilmagan — oʻzingizning .txt, .md yoki .json faylingizni biriktirib, qulay oʻqish rejimida (Kunduz / Sepia / Tun) davom ettirishingiz mumkin. Janr: Tarix.",
+      "tags": [
+        "7-sinf",
+        "tarix",
+        "uz",
+        "25 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "rose"
+    },
+    {
+      "id": "cat-g7-uz-128-kimyoviy-elementlar-olami",
+      "title": "Kimyoviy elementlar olami",
+      "author": "Ilmiy katalog",
+      "grade": "7-sinf",
+      "gradeNum": 7,
+      "language": "uz",
+      "genre": "Ilmiy-ommabop",
+      "estimatedMinutes": 20,
+      "summary": "Katalog/Namuna: 7-sinf oʻquvchilari uchun «Kimyoviy elementlar olami» (Ilmiy katalog) — Ilmiy-ommabop yoʻnalishidagi katalog yozuvi. Toʻliq matnni oʻqish uchun .txt, .md yoki .json faylini 1 bosishda yuklang.",
+      "chapters": [
+        "1-bob: Kimyoviy elementlar olami — kirish",
+        "2-bob: Asosiy voqea va gʻoya",
+        "3-bob: Amaliy xulosalar"
+      ],
+      "excerpt": "Bu «Kimyoviy elementlar olami» (Ilmiy katalog) asarining katalogdagi boshlangʻich kartochkasi. Toʻliq matn ushbu paketga kiritilmagan — oʻzingizning .txt, .md yoki .json faylingizni biriktirib, qulay oʻqish rejimida (Kunduz / Sepia / Tun) davom ettirishingiz mumkin. Janr: Ilmiy-ommabop.",
+      "tags": [
+        "7-sinf",
+        "ilmiy-ommabop",
+        "uz",
+        "20 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "stone"
+    },
+    {
+      "id": "cat-g7-en-129-the-call-of-the-wild",
+      "title": "The Call of the Wild",
+      "author": "Jack London",
+      "grade": "7-sinf",
+      "gradeNum": 7,
+      "language": "en",
+      "genre": "Badiiy",
+      "estimatedMinutes": 35,
+      "summary": "Katalog/Namuna: Grade 7 catalog entry for \"The Call of the Wild\" (Jack London), Badiiy. Upload a .txt, .md, or .json file in 1 click to read full text.",
+      "chapters": [
+        "Chapter 1: The Call of the Wild — Introduction",
+        "Chapter 2: Key Ideas",
+        "Chapter 3: Reflection"
+      ],
+      "excerpt": "This is the starter catalog entry for \"The Call of the Wild\" (Jack London). Full text is not bundled here — attach your own .txt, .md, or .json file to open it in the distraction-free reader. Genre: Badiiy.",
+      "tags": [
+        "7-sinf",
+        "badiiy",
+        "en",
+        "35 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "cobalt"
+    },
+    {
+      "id": "cat-g7-en-130-white-fang-excerpts",
+      "title": "White Fang (Excerpts)",
+      "author": "Jack London",
+      "grade": "7-sinf",
+      "gradeNum": 7,
+      "language": "en",
+      "genre": "Badiiy",
+      "estimatedMinutes": 30,
+      "summary": "Katalog/Namuna: Grade 7 catalog entry for \"White Fang (Excerpts)\" (Jack London), Badiiy. Upload a .txt, .md, or .json file in 1 click to read full text.",
+      "chapters": [
+        "Chapter 1: White Fang (Excerpts) — Introduction",
+        "Chapter 2: Key Ideas",
+        "Chapter 3: Reflection"
+      ],
+      "excerpt": "This is the starter catalog entry for \"White Fang (Excerpts)\" (Jack London). Full text is not bundled here — attach your own .txt, .md, or .json file to open it in the distraction-free reader. Genre: Badiiy.",
+      "tags": [
+        "7-sinf",
+        "badiiy",
+        "en",
+        "30 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "emerald"
+    },
+    {
+      "id": "cat-g7-en-131-energy-and-renewable-power",
+      "title": "Energy and Renewable Power",
+      "author": "Science Reader",
+      "grade": "7-sinf",
+      "gradeNum": 7,
+      "language": "en",
+      "genre": "Ilmiy-ommabop",
+      "estimatedMinutes": 20,
+      "summary": "Katalog/Namuna: Grade 7 catalog entry for \"Energy and Renewable Power\" (Science Reader), Ilmiy-ommabop. Upload a .txt, .md, or .json file in 1 click to read full text.",
+      "chapters": [
+        "Chapter 1: Energy and Renewable Power — Introduction",
+        "Chapter 2: Key Ideas",
+        "Chapter 3: Practical Takeaways"
+      ],
+      "excerpt": "This is the starter catalog entry for \"Energy and Renewable Power\" (Science Reader). Full text is not bundled here — attach your own .txt, .md, or .json file to open it in the distraction-free reader. Genre: Ilmiy-ommabop.",
+      "tags": [
+        "7-sinf",
+        "ilmiy-ommabop",
+        "en",
+        "20 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "amber"
+    },
+    {
+      "id": "cat-g7-en-132-printing-press-revolution",
+      "title": "Printing Press Revolution",
+      "author": "History Reader",
+      "grade": "7-sinf",
+      "gradeNum": 7,
+      "language": "en",
+      "genre": "Tarix",
+      "estimatedMinutes": 20,
+      "summary": "Katalog/Namuna: Grade 7 catalog entry for \"Printing Press Revolution\" (History Reader), Tarix. Upload a .txt, .md, or .json file in 1 click to read full text.",
+      "chapters": [
+        "Chapter 1: Printing Press Revolution — Introduction",
+        "Chapter 2: Key Ideas",
+        "Chapter 3: Reflection"
+      ],
+      "excerpt": "This is the starter catalog entry for \"Printing Press Revolution\" (History Reader). Full text is not bundled here — attach your own .txt, .md, or .json file to open it in the distraction-free reader. Genre: Tarix.",
+      "tags": [
+        "7-sinf",
+        "tarix",
+        "en",
+        "20 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "indigo"
+    },
+    {
+      "id": "cat-g7-en-133-how-the-web-works",
+      "title": "How the Web Works",
+      "author": "Tech Reader",
+      "grade": "7-sinf",
+      "gradeNum": 7,
+      "language": "en",
+      "genre": "Texnika",
+      "estimatedMinutes": 20,
+      "summary": "Katalog/Namuna: Grade 7 catalog entry for \"How the Web Works\" (Tech Reader), Texnika. Upload a .txt, .md, or .json file in 1 click to read full text.",
+      "chapters": [
+        "Chapter 1: How the Web Works — Introduction",
+        "Chapter 2: Key Ideas",
+        "Chapter 3: Practical Takeaways"
+      ],
+      "excerpt": "This is the starter catalog entry for \"How the Web Works\" (Tech Reader). Full text is not bundled here — attach your own .txt, .md, or .json file to open it in the distraction-free reader. Genre: Texnika.",
+      "tags": [
+        "7-sinf",
+        "texnika",
+        "en",
+        "20 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "teal"
+    },
+    {
+      "id": "cat-g7-en-134-the-last-leaf",
+      "title": "The Last Leaf",
+      "author": "O. Henry",
+      "grade": "7-sinf",
+      "gradeNum": 7,
+      "language": "en",
+      "genre": "Qisqa hikoyalar",
+      "estimatedMinutes": 15,
+      "summary": "Katalog/Namuna: Grade 7 catalog entry for \"The Last Leaf\" (O. Henry), Qisqa hikoyalar. Upload a .txt, .md, or .json file in 1 click to read full text.",
+      "chapters": [
+        "Chapter 1: The Last Leaf — Introduction",
+        "Chapter 2: Key Ideas",
+        "Chapter 3: Reflection"
+      ],
+      "excerpt": "This is the starter catalog entry for \"The Last Leaf\" (O. Henry). Full text is not bundled here — attach your own .txt, .md, or .json file to open it in the distraction-free reader. Genre: Qisqa hikoyalar.",
+      "tags": [
+        "7-sinf",
+        "qisqa hikoyalar",
+        "en",
+        "15 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "slate"
+    },
+    {
+      "id": "cat-g7-ru-135-капитанская-дочка-фрагмент",
+      "title": "Капитанская дочка (фрагмент)",
+      "author": "А. С. Пушкин",
+      "grade": "7-sinf",
+      "gradeNum": 7,
+      "language": "ru",
+      "genre": "Badiiy",
+      "estimatedMinutes": 35,
+      "summary": "Katalog/Namuna: Запись каталога для 7-sinf — «Капитанская дочка (фрагмент)» (А. С. Пушкин), жанр «Badiiy». Чтобы читать целиком, прикрепите файл .txt, .md или .json.",
+      "chapters": [
+        "Глава 1: Капитанская дочка (фрагмент) — введение",
+        "Глава 2: Основная тема",
+        "Глава 3: Итоги и размышления"
+      ],
+      "excerpt": "Это карточка каталога для книги «Капитанская дочка (фрагмент)» (А. С. Пушкин). Полный текст не встроен — прикрепите собственный файл .txt, .md или .json, чтобы открыть его в удобном режиме чтения. Жанр: Badiiy.",
+      "tags": [
+        "7-sinf",
+        "badiiy",
+        "ru",
+        "35 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "rose"
+    },
+    {
+      "id": "cat-g7-ru-136-хамелеон",
+      "title": "Хамелеон",
+      "author": "А. П. Чехов",
+      "grade": "7-sinf",
+      "gradeNum": 7,
+      "language": "ru",
+      "genre": "Qisqa hikoyalar",
+      "estimatedMinutes": 15,
+      "summary": "Katalog/Namuna: Запись каталога для 7-sinf — «Хамелеон» (А. П. Чехов), жанр «Qisqa hikoyalar». Чтобы читать целиком, прикрепите файл .txt, .md или .json.",
+      "chapters": [
+        "Глава 1: Хамелеон — введение",
+        "Глава 2: Основная тема",
+        "Глава 3: Итоги и размышления"
+      ],
+      "excerpt": "Это карточка каталога для книги «Хамелеон» (А. П. Чехов). Полный текст не встроен — прикрепите собственный файл .txt, .md или .json, чтобы открыть его в удобном режиме чтения. Жанр: Qisqa hikoyalar.",
+      "tags": [
+        "7-sinf",
+        "qisqa hikoyalar",
+        "ru",
+        "15 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "stone"
+    },
+    {
+      "id": "cat-g7-ru-137-песня-о-вещем-олеге",
+      "title": "Песня о вещем Олеге",
+      "author": "А. С. Пушкин",
+      "grade": "7-sinf",
+      "gradeNum": 7,
+      "language": "ru",
+      "genre": "Tarix",
+      "estimatedMinutes": 20,
+      "summary": "Katalog/Namuna: Запись каталога для 7-sinf — «Песня о вещем Олеге» (А. С. Пушкин), жанр «Tarix». Чтобы читать целиком, прикрепите файл .txt, .md или .json.",
+      "chapters": [
+        "Глава 1: Песня о вещем Олеге — введение",
+        "Глава 2: Основная тема",
+        "Глава 3: Итоги и размышления"
+      ],
+      "excerpt": "Это карточка каталога для книги «Песня о вещем Олеге» (А. С. Пушкин). Полный текст не встроен — прикрепите собственный файл .txt, .md или .json, чтобы открыть его в удобном режиме чтения. Жанр: Tarix.",
+      "tags": [
+        "7-sinf",
+        "tarix",
+        "ru",
+        "20 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "cobalt"
+    },
+    {
+      "id": "cat-g7-ru-138-законы-движения",
+      "title": "Законы движения",
+      "author": "Научный каталог",
+      "grade": "7-sinf",
+      "gradeNum": 7,
+      "language": "ru",
+      "genre": "Ilmiy-ommabop",
+      "estimatedMinutes": 25,
+      "summary": "Katalog/Namuna: Запись каталога для 7-sinf — «Законы движения» (Научный каталог), жанр «Ilmiy-ommabop». Чтобы читать целиком, прикрепите файл .txt, .md или .json.",
+      "chapters": [
+        "Глава 1: Законы движения — введение",
+        "Глава 2: Основная тема",
+        "Глава 3: Практические выводы"
+      ],
+      "excerpt": "Это карточка каталога для книги «Законы движения» (Научный каталог). Полный текст не встроен — прикрепите собственный файл .txt, .md или .json, чтобы открыть его в удобном режиме чтения. Жанр: Ilmiy-ommabop.",
+      "tags": [
+        "7-sinf",
+        "ilmiy-ommabop",
+        "ru",
+        "25 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "emerald"
+    },
+    {
+      "id": "cat-g7-ru-139-основы-веб-технологий",
+      "title": "Основы веб-технологий",
+      "author": "Технический каталог",
+      "grade": "7-sinf",
+      "gradeNum": 7,
+      "language": "ru",
+      "genre": "Texnika",
+      "estimatedMinutes": 25,
+      "summary": "Katalog/Namuna: Запись каталога для 7-sinf — «Основы веб-технологий» (Технический каталог), жанр «Texnika». Чтобы читать целиком, прикрепите файл .txt, .md или .json.",
+      "chapters": [
+        "Глава 1: Основы веб-технологий — введение",
+        "Глава 2: Основная тема",
+        "Глава 3: Практические выводы"
+      ],
+      "excerpt": "Это карточка каталога для книги «Основы веб-технологий» (Технический каталог). Полный текст не встроен — прикрепите собственный файл .txt, .md или .json, чтобы открыть его в удобном режиме чтения. Жанр: Texnika.",
+      "tags": [
+        "7-sinf",
+        "texnika",
+        "ru",
+        "25 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "amber"
+    },
+    {
+      "id": "cat-g7-ru-140-бирюк",
+      "title": "Бирюк",
+      "author": "И. С. Тургенев",
+      "grade": "7-sinf",
+      "gradeNum": 7,
+      "language": "ru",
+      "genre": "Qisqa hikoyalar",
+      "estimatedMinutes": 20,
+      "summary": "Katalog/Namuna: Запись каталога для 7-sinf — «Бирюк» (И. С. Тургенев), жанр «Qisqa hikoyalar». Чтобы читать целиком, прикрепите файл .txt, .md или .json.",
+      "chapters": [
+        "Глава 1: Бирюк — введение",
+        "Глава 2: Основная тема",
+        "Глава 3: Итоги и размышления"
+      ],
+      "excerpt": "Это карточка каталога для книги «Бирюк» (И. С. Тургенев). Полный текст не встроен — прикрепите собственный файл .txt, .md или .json, чтобы открыть его в удобном режиме чтения. Жанр: Qisqa hikoyalar.",
+      "tags": [
+        "7-sinf",
+        "qisqa hikoyalar",
+        "ru",
+        "20 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "indigo"
+    },
+    {
+      "id": "cat-g8-uz-141-urushning-so-nggi-qurboni",
+      "title": "Urushning soʻnggi qurboni",
+      "author": "Oʻtkir Hoshimov",
+      "grade": "8-sinf",
+      "gradeNum": 8,
+      "language": "uz",
+      "genre": "Qisqa hikoyalar",
+      "estimatedMinutes": 25,
+      "summary": "Katalog/Namuna: 8-sinf oʻquvchilari uchun «Urushning soʻnggi qurboni» (Oʻtkir Hoshimov) — Qisqa hikoyalar yoʻnalishidagi katalog yozuvi. Toʻliq matnni oʻqish uchun .txt, .md yoki .json faylini 1 bosishda yuklang.",
+      "chapters": [
+        "1-bob: Urushning soʻnggi qurboni — kirish",
+        "2-bob: Asosiy voqea va gʻoya",
+        "3-bob: Qahramonlar va saboq"
+      ],
+      "excerpt": "Bu «Urushning soʻnggi qurboni» (Oʻtkir Hoshimov) asarining katalogdagi boshlangʻich kartochkasi. Toʻliq matn ushbu paketga kiritilmagan — oʻzingizning .txt, .md yoki .json faylingizni biriktirib, qulay oʻqish rejimida (Kunduz / Sepia / Tun) davom ettirishingiz mumkin. Janr: Qisqa hikoyalar.",
+      "tags": [
+        "8-sinf",
+        "qisqa hikoyalar",
+        "uz",
+        "25 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "slate"
+    },
+    {
+      "id": "cat-g8-uz-142-mehrobdan-chayon",
+      "title": "Mehrobdan chayon",
+      "author": "Abdulla Qodiriy",
+      "grade": "8-sinf",
+      "gradeNum": 8,
+      "language": "uz",
+      "genre": "Badiiy",
+      "estimatedMinutes": 35,
+      "summary": "Katalog/Namuna: 8-sinf oʻquvchilari uchun «Mehrobdan chayon» (Abdulla Qodiriy) — Badiiy yoʻnalishidagi katalog yozuvi. Toʻliq matnni oʻqish uchun .txt, .md yoki .json faylini 1 bosishda yuklang.",
+      "chapters": [
+        "1-bob: Mehrobdan chayon — kirish",
+        "2-bob: Asosiy voqea va gʻoya",
+        "3-bob: Qahramonlar va saboq"
+      ],
+      "excerpt": "Bu «Mehrobdan chayon» (Abdulla Qodiriy) asarining katalogdagi boshlangʻich kartochkasi. Toʻliq matn ushbu paketga kiritilmagan — oʻzingizning .txt, .md yoki .json faylingizni biriktirib, qulay oʻqish rejimida (Kunduz / Sepia / Tun) davom ettirishingiz mumkin. Janr: Badiiy.",
+      "tags": [
+        "8-sinf",
+        "badiiy",
+        "uz",
+        "35 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "rose"
+    },
+    {
+      "id": "cat-g8-uz-143-zahiriddin-muhammad-bobur",
+      "title": "Zahiriddin Muhammad Bobur",
+      "author": "Boburnoma parchalari",
+      "grade": "8-sinf",
+      "gradeNum": 8,
+      "language": "uz",
+      "genre": "Tarix",
+      "estimatedMinutes": 30,
+      "summary": "Katalog/Namuna: 8-sinf oʻquvchilari uchun «Zahiriddin Muhammad Bobur» (Boburnoma parchalari) — Tarix yoʻnalishidagi katalog yozuvi. Toʻliq matnni oʻqish uchun .txt, .md yoki .json faylini 1 bosishda yuklang.",
+      "chapters": [
+        "1-bob: Zahiriddin Muhammad Bobur — kirish",
+        "2-bob: Asosiy voqea va gʻoya",
+        "3-bob: Qahramonlar va saboq"
+      ],
+      "excerpt": "Bu «Zahiriddin Muhammad Bobur» (Boburnoma parchalari) asarining katalogdagi boshlangʻich kartochkasi. Toʻliq matn ushbu paketga kiritilmagan — oʻzingizning .txt, .md yoki .json faylingizni biriktirib, qulay oʻqish rejimida (Kunduz / Sepia / Tun) davom ettirishingiz mumkin. Janr: Tarix.",
+      "tags": [
+        "8-sinf",
+        "tarix",
+        "uz",
+        "30 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "stone"
+    },
+    {
+      "id": "cat-g8-uz-144-ma-lumotlar-xavfsizligi-asos",
+      "title": "Maʼlumotlar xavfsizligi asoslari",
+      "author": "Texnika katalogi",
+      "grade": "8-sinf",
+      "gradeNum": 8,
+      "language": "uz",
+      "genre": "Texnika",
+      "estimatedMinutes": 20,
+      "summary": "Katalog/Namuna: 8-sinf oʻquvchilari uchun «Maʼlumotlar xavfsizligi asoslari» (Texnika katalogi) — Texnika yoʻnalishidagi katalog yozuvi. Toʻliq matnni oʻqish uchun .txt, .md yoki .json faylini 1 bosishda yuklang.",
+      "chapters": [
+        "1-bob: Maʼlumotlar xavfsizligi asoslari — kirish",
+        "2-bob: Asosiy voqea va gʻoya",
+        "3-bob: Amaliy xulosalar"
+      ],
+      "excerpt": "Bu «Maʼlumotlar xavfsizligi asoslari» (Texnika katalogi) asarining katalogdagi boshlangʻich kartochkasi. Toʻliq matn ushbu paketga kiritilmagan — oʻzingizning .txt, .md yoki .json faylingizni biriktirib, qulay oʻqish rejimida (Kunduz / Sepia / Tun) davom ettirishingiz mumkin. Janr: Texnika.",
+      "tags": [
+        "8-sinf",
+        "texnika",
+        "uz",
+        "20 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "cobalt"
+    },
+    {
+      "id": "cat-g8-uz-145-inson-biologiyasi-va-salomat",
+      "title": "Inson biologiyasi va salomatlik",
+      "author": "Ilmiy katalog",
+      "grade": "8-sinf",
+      "gradeNum": 8,
+      "language": "uz",
+      "genre": "Ilmiy-ommabop",
+      "estimatedMinutes": 20,
+      "summary": "Katalog/Namuna: 8-sinf oʻquvchilari uchun «Inson biologiyasi va salomatlik» (Ilmiy katalog) — Ilmiy-ommabop yoʻnalishidagi katalog yozuvi. Toʻliq matnni oʻqish uchun .txt, .md yoki .json faylini 1 bosishda yuklang.",
+      "chapters": [
+        "1-bob: Inson biologiyasi va salomatlik — kirish",
+        "2-bob: Asosiy voqea va gʻoya",
+        "3-bob: Amaliy xulosalar"
+      ],
+      "excerpt": "Bu «Inson biologiyasi va salomatlik» (Ilmiy katalog) asarining katalogdagi boshlangʻich kartochkasi. Toʻliq matn ushbu paketga kiritilmagan — oʻzingizning .txt, .md yoki .json faylingizni biriktirib, qulay oʻqish rejimida (Kunduz / Sepia / Tun) davom ettirishingiz mumkin. Janr: Ilmiy-ommabop.",
+      "tags": [
+        "8-sinf",
+        "ilmiy-ommabop",
+        "uz",
+        "20 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "emerald"
+    },
+    {
+      "id": "cat-g8-uz-146-alisher-navoiy-hikmatlari",
+      "title": "Alisher Navoiy hikmatlari",
+      "author": "Alisher Navoiy",
+      "grade": "8-sinf",
+      "gradeNum": 8,
+      "language": "uz",
+      "genre": "Badiiy",
+      "estimatedMinutes": 25,
+      "summary": "Katalog/Namuna: 8-sinf oʻquvchilari uchun «Alisher Navoiy hikmatlari» (Alisher Navoiy) — Badiiy yoʻnalishidagi katalog yozuvi. Toʻliq matnni oʻqish uchun .txt, .md yoki .json faylini 1 bosishda yuklang.",
+      "chapters": [
+        "1-bob: Alisher Navoiy hikmatlari — kirish",
+        "2-bob: Asosiy voqea va gʻoya",
+        "3-bob: Qahramonlar va saboq"
+      ],
+      "excerpt": "Bu «Alisher Navoiy hikmatlari» (Alisher Navoiy) asarining katalogdagi boshlangʻich kartochkasi. Toʻliq matn ushbu paketga kiritilmagan — oʻzingizning .txt, .md yoki .json faylingizni biriktirib, qulay oʻqish rejimida (Kunduz / Sepia / Tun) davom ettirishingiz mumkin. Janr: Badiiy.",
+      "tags": [
+        "8-sinf",
+        "badiiy",
+        "uz",
+        "25 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "amber"
+    },
+    {
+      "id": "cat-g8-uz-147-o-zbekiston-me-moriy-obidala",
+      "title": "Oʻzbekiston meʼmoriy obidalari",
+      "author": "Tarix katalogi",
+      "grade": "8-sinf",
+      "gradeNum": 8,
+      "language": "uz",
+      "genre": "Tarix",
+      "estimatedMinutes": 25,
+      "summary": "Katalog/Namuna: 8-sinf oʻquvchilari uchun «Oʻzbekiston meʼmoriy obidalari» (Tarix katalogi) — Tarix yoʻnalishidagi katalog yozuvi. Toʻliq matnni oʻqish uchun .txt, .md yoki .json faylini 1 bosishda yuklang.",
+      "chapters": [
+        "1-bob: Oʻzbekiston meʼmoriy obidalari — kirish",
+        "2-bob: Asosiy voqea va gʻoya",
+        "3-bob: Qahramonlar va saboq"
+      ],
+      "excerpt": "Bu «Oʻzbekiston meʼmoriy obidalari» (Tarix katalogi) asarining katalogdagi boshlangʻich kartochkasi. Toʻliq matn ushbu paketga kiritilmagan — oʻzingizning .txt, .md yoki .json faylingizni biriktirib, qulay oʻqish rejimida (Kunduz / Sepia / Tun) davom ettirishingiz mumkin. Janr: Tarix.",
+      "tags": [
+        "8-sinf",
+        "tarix",
+        "uz",
+        "25 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "indigo"
+    },
+    {
+      "id": "cat-g8-uz-148-python-dasturlashga-kirish",
+      "title": "Python dasturlashga kirish",
+      "author": "Texnika katalogi",
+      "grade": "8-sinf",
+      "gradeNum": 8,
+      "language": "uz",
+      "genre": "Texnika",
+      "estimatedMinutes": 25,
+      "summary": "Katalog/Namuna: 8-sinf oʻquvchilari uchun «Python dasturlashga kirish» (Texnika katalogi) — Texnika yoʻnalishidagi katalog yozuvi. Toʻliq matnni oʻqish uchun .txt, .md yoki .json faylini 1 bosishda yuklang.",
+      "chapters": [
+        "1-bob: Python dasturlashga kirish — kirish",
+        "2-bob: Asosiy voqea va gʻoya",
+        "3-bob: Amaliy xulosalar"
+      ],
+      "excerpt": "Bu «Python dasturlashga kirish» (Texnika katalogi) asarining katalogdagi boshlangʻich kartochkasi. Toʻliq matn ushbu paketga kiritilmagan — oʻzingizning .txt, .md yoki .json faylingizni biriktirib, qulay oʻqish rejimida (Kunduz / Sepia / Tun) davom ettirishingiz mumkin. Janr: Texnika.",
+      "tags": [
+        "8-sinf",
+        "texnika",
+        "uz",
+        "25 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "teal"
+    },
+    {
+      "id": "cat-g8-en-149-the-time-machine",
+      "title": "The Time Machine",
+      "author": "H. G. Wells",
+      "grade": "8-sinf",
+      "gradeNum": 8,
+      "language": "en",
+      "genre": "Badiiy",
+      "estimatedMinutes": 35,
+      "summary": "Katalog/Namuna: Grade 8 catalog entry for \"The Time Machine\" (H. G. Wells), Badiiy. Upload a .txt, .md, or .json file in 1 click to read full text.",
+      "chapters": [
+        "Chapter 1: The Time Machine — Introduction",
+        "Chapter 2: Key Ideas",
+        "Chapter 3: Reflection"
+      ],
+      "excerpt": "This is the starter catalog entry for \"The Time Machine\" (H. G. Wells). Full text is not bundled here — attach your own .txt, .md, or .json file to open it in the distraction-free reader. Genre: Badiiy.",
+      "tags": [
+        "8-sinf",
+        "badiiy",
+        "en",
+        "35 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "slate"
+    },
+    {
+      "id": "cat-g8-en-150-sherlock-holmes-the-red-head",
+      "title": "Sherlock Holmes: The Red-Headed League",
+      "author": "Arthur Conan Doyle",
+      "grade": "8-sinf",
+      "gradeNum": 8,
+      "language": "en",
+      "genre": "Qisqa hikoyalar",
+      "estimatedMinutes": 30,
+      "summary": "Katalog/Namuna: Grade 8 catalog entry for \"Sherlock Holmes: The Red-Headed League\" (Arthur Conan Doyle), Qisqa hikoyalar. Upload a .txt, .md, or .json file in 1 click to read full text.",
+      "chapters": [
+        "Chapter 1: Sherlock Holmes: The Red-Headed League — Introduction",
+        "Chapter 2: Key Ideas",
+        "Chapter 3: Reflection"
+      ],
+      "excerpt": "This is the starter catalog entry for \"Sherlock Holmes: The Red-Headed League\" (Arthur Conan Doyle). Full text is not bundled here — attach your own .txt, .md, or .json file to open it in the distraction-free reader. Genre: Qisqa hikoyalar.",
+      "tags": [
+        "8-sinf",
+        "qisqa hikoyalar",
+        "en",
+        "30 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "rose"
+    },
+    {
+      "id": "cat-g8-en-151-everyday-chemistry-guide",
+      "title": "Everyday Chemistry Guide",
+      "author": "Science Reader",
+      "grade": "8-sinf",
+      "gradeNum": 8,
+      "language": "en",
+      "genre": "Ilmiy-ommabop",
+      "estimatedMinutes": 25,
+      "summary": "Katalog/Namuna: Grade 8 catalog entry for \"Everyday Chemistry Guide\" (Science Reader), Ilmiy-ommabop. Upload a .txt, .md, or .json file in 1 click to read full text.",
+      "chapters": [
+        "Chapter 1: Everyday Chemistry Guide — Introduction",
+        "Chapter 2: Key Ideas",
+        "Chapter 3: Practical Takeaways"
+      ],
+      "excerpt": "This is the starter catalog entry for \"Everyday Chemistry Guide\" (Science Reader). Full text is not bundled here — attach your own .txt, .md, or .json file to open it in the distraction-free reader. Genre: Ilmiy-ommabop.",
+      "tags": [
+        "8-sinf",
+        "ilmiy-ommabop",
+        "en",
+        "25 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "stone"
+    },
+    {
+      "id": "cat-g8-en-152-world-museums-heritage",
+      "title": "World Museums & Heritage",
+      "author": "History Reader",
+      "grade": "8-sinf",
+      "gradeNum": 8,
+      "language": "en",
+      "genre": "Tarix",
+      "estimatedMinutes": 25,
+      "summary": "Katalog/Namuna: Grade 8 catalog entry for \"World Museums & Heritage\" (History Reader), Tarix. Upload a .txt, .md, or .json file in 1 click to read full text.",
+      "chapters": [
+        "Chapter 1: World Museums & Heritage — Introduction",
+        "Chapter 2: Key Ideas",
+        "Chapter 3: Reflection"
+      ],
+      "excerpt": "This is the starter catalog entry for \"World Museums & Heritage\" (History Reader). Full text is not bundled here — attach your own .txt, .md, or .json file to open it in the distraction-free reader. Genre: Tarix.",
+      "tags": [
+        "8-sinf",
+        "tarix",
+        "en",
+        "25 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "cobalt"
+    },
+    {
+      "id": "cat-g8-en-153-cybersecurity-essentials",
+      "title": "Cybersecurity Essentials",
+      "author": "Tech Reader",
+      "grade": "8-sinf",
+      "gradeNum": 8,
+      "language": "en",
+      "genre": "Texnika",
+      "estimatedMinutes": 25,
+      "summary": "Katalog/Namuna: Grade 8 catalog entry for \"Cybersecurity Essentials\" (Tech Reader), Texnika. Upload a .txt, .md, or .json file in 1 click to read full text.",
+      "chapters": [
+        "Chapter 1: Cybersecurity Essentials — Introduction",
+        "Chapter 2: Key Ideas",
+        "Chapter 3: Practical Takeaways"
+      ],
+      "excerpt": "This is the starter catalog entry for \"Cybersecurity Essentials\" (Tech Reader). Full text is not bundled here — attach your own .txt, .md, or .json file to open it in the distraction-free reader. Genre: Texnika.",
+      "tags": [
+        "8-sinf",
+        "texnika",
+        "en",
+        "25 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "emerald"
+    },
+    {
+      "id": "cat-g8-en-154-around-the-world-in-eighty-d",
+      "title": "Around the World in Eighty Days",
+      "author": "Jules Verne",
+      "grade": "8-sinf",
+      "gradeNum": 8,
+      "language": "en",
+      "genre": "Badiiy",
+      "estimatedMinutes": 40,
+      "summary": "Katalog/Namuna: Grade 8 catalog entry for \"Around the World in Eighty Days\" (Jules Verne), Badiiy. Upload a .txt, .md, or .json file in 1 click to read full text.",
+      "chapters": [
+        "Chapter 1: Around the World in Eighty Days — Introduction",
+        "Chapter 2: Key Ideas",
+        "Chapter 3: Reflection"
+      ],
+      "excerpt": "This is the starter catalog entry for \"Around the World in Eighty Days\" (Jules Verne). Full text is not bundled here — attach your own .txt, .md, or .json file to open it in the distraction-free reader. Genre: Badiiy.",
+      "tags": [
+        "8-sinf",
+        "badiiy",
+        "en",
+        "40 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "amber"
+    },
+    {
+      "id": "cat-g8-ru-155-ася",
+      "title": "Ася",
+      "author": "И. С. Тургенев",
+      "grade": "8-sinf",
+      "gradeNum": 8,
+      "language": "ru",
+      "genre": "Badiiy",
+      "estimatedMinutes": 35,
+      "summary": "Katalog/Namuna: Запись каталога для 8-sinf — «Ася» (И. С. Тургенев), жанр «Badiiy». Чтобы читать целиком, прикрепите файл .txt, .md или .json.",
+      "chapters": [
+        "Глава 1: Ася — введение",
+        "Глава 2: Основная тема",
+        "Глава 3: Итоги и размышления"
+      ],
+      "excerpt": "Это карточка каталога для книги «Ася» (И. С. Тургенев). Полный текст не встроен — прикрепите собственный файл .txt, .md или .json, чтобы открыть его в удобном режиме чтения. Жанр: Badiiy.",
+      "tags": [
+        "8-sinf",
+        "badiiy",
+        "ru",
+        "35 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "indigo"
+    },
+    {
+      "id": "cat-g8-ru-156-после-бала",
+      "title": "После бала",
+      "author": "Л. Н. Толстой",
+      "grade": "8-sinf",
+      "gradeNum": 8,
+      "language": "ru",
+      "genre": "Qisqa hikoyalar",
+      "estimatedMinutes": 25,
+      "summary": "Katalog/Namuna: Запись каталога для 8-sinf — «После бала» (Л. Н. Толстой), жанр «Qisqa hikoyalar». Чтобы читать целиком, прикрепите файл .txt, .md или .json.",
+      "chapters": [
+        "Глава 1: После бала — введение",
+        "Глава 2: Основная тема",
+        "Глава 3: Итоги и размышления"
+      ],
+      "excerpt": "Это карточка каталога для книги «После бала» (Л. Н. Толстой). Полный текст не встроен — прикрепите собственный файл .txt, .md или .json, чтобы открыть его в удобном режиме чтения. Жанр: Qisqa hikoyalar.",
+      "tags": [
+        "8-sinf",
+        "qisqa hikoyalar",
+        "ru",
+        "25 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "teal"
+    },
+    {
+      "id": "cat-g8-ru-157-шинель",
+      "title": "Шинель",
+      "author": "Н. В. Гоголь",
+      "grade": "8-sinf",
+      "gradeNum": 8,
+      "language": "ru",
+      "genre": "Badiiy",
+      "estimatedMinutes": 35,
+      "summary": "Katalog/Namuna: Запись каталога для 8-sinf — «Шинель» (Н. В. Гоголь), жанр «Badiiy». Чтобы читать целиком, прикрепите файл .txt, .md или .json.",
+      "chapters": [
+        "Глава 1: Шинель — введение",
+        "Глава 2: Основная тема",
+        "Глава 3: Итоги и размышления"
+      ],
+      "excerpt": "Это карточка каталога для книги «Шинель» (Н. В. Гоголь). Полный текст не встроен — прикрепите собственный файл .txt, .md или .json, чтобы открыть его в удобном режиме чтения. Жанр: Badiiy.",
+      "tags": [
+        "8-sinf",
+        "badiiy",
+        "ru",
+        "35 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "slate"
+    },
+    {
+      "id": "cat-g8-ru-158-человек-и-экология",
+      "title": "Человек и экология",
+      "author": "Научный каталог",
+      "grade": "8-sinf",
+      "gradeNum": 8,
+      "language": "ru",
+      "genre": "Ilmiy-ommabop",
+      "estimatedMinutes": 20,
+      "summary": "Katalog/Namuna: Запись каталога для 8-sinf — «Человек и экология» (Научный каталог), жанр «Ilmiy-ommabop». Чтобы читать целиком, прикрепите файл .txt, .md или .json.",
+      "chapters": [
+        "Глава 1: Человек и экология — введение",
+        "Глава 2: Основная тема",
+        "Глава 3: Практические выводы"
+      ],
+      "excerpt": "Это карточка каталога для книги «Человек и экология» (Научный каталог). Полный текст не встроен — прикрепите собственный файл .txt, .md или .json, чтобы открыть его в удобном режиме чтения. Жанр: Ilmiy-ommabop.",
+      "tags": [
+        "8-sinf",
+        "ilmiy-ommabop",
+        "ru",
+        "20 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "rose"
+    },
+    {
+      "id": "cat-g8-ru-159-история-науки-и-открытий",
+      "title": "История науки и открытий",
+      "author": "Исторический каталог",
+      "grade": "8-sinf",
+      "gradeNum": 8,
+      "language": "ru",
+      "genre": "Tarix",
+      "estimatedMinutes": 25,
+      "summary": "Katalog/Namuna: Запись каталога для 8-sinf — «История науки и открытий» (Исторический каталог), жанр «Tarix». Чтобы читать целиком, прикрепите файл .txt, .md или .json.",
+      "chapters": [
+        "Глава 1: История науки и открытий — введение",
+        "Глава 2: Основная тема",
+        "Глава 3: Итоги и размышления"
+      ],
+      "excerpt": "Это карточка каталога для книги «История науки и открытий» (Исторический каталог). Полный текст не встроен — прикрепите собственный файл .txt, .md или .json, чтобы открыть его в удобном режиме чтения. Жанр: Tarix.",
+      "tags": [
+        "8-sinf",
+        "tarix",
+        "ru",
+        "25 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "stone"
+    },
+    {
+      "id": "cat-g8-ru-160-кибербезопасность-для-школьн",
+      "title": "Кибербезопасность для школьников",
+      "author": "Технический каталог",
+      "grade": "8-sinf",
+      "gradeNum": 8,
+      "language": "ru",
+      "genre": "Texnika",
+      "estimatedMinutes": 25,
+      "summary": "Katalog/Namuna: Запись каталога для 8-sinf — «Кибербезопасность для школьников» (Технический каталог), жанр «Texnika». Чтобы читать целиком, прикрепите файл .txt, .md или .json.",
+      "chapters": [
+        "Глава 1: Кибербезопасность для школьников — введение",
+        "Глава 2: Основная тема",
+        "Глава 3: Практические выводы"
+      ],
+      "excerpt": "Это карточка каталога для книги «Кибербезопасность для школьников» (Технический каталог). Полный текст не встроен — прикрепите собственный файл .txt, .md или .json, чтобы открыть его в удобном режиме чтения. Жанр: Texnika.",
+      "tags": [
+        "8-sinf",
+        "texnika",
+        "ru",
+        "25 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "cobalt"
+    },
+    {
+      "id": "cat-g9-uz-161-ikki-eshik-orasi",
+      "title": "Ikki eshik orasi",
+      "author": "Oʻtkir Hoshimov",
+      "grade": "9-sinf",
+      "gradeNum": 9,
+      "language": "uz",
+      "genre": "Badiiy",
+      "estimatedMinutes": 35,
+      "summary": "Katalog/Namuna: 9-sinf oʻquvchilari uchun «Ikki eshik orasi» (Oʻtkir Hoshimov) — Badiiy yoʻnalishidagi katalog yozuvi. Toʻliq matnni oʻqish uchun .txt, .md yoki .json faylini 1 bosishda yuklang.",
+      "chapters": [
+        "1-bob: Ikki eshik orasi — kirish",
+        "2-bob: Asosiy voqea va gʻoya",
+        "3-bob: Qahramonlar va saboq"
+      ],
+      "excerpt": "Bu «Ikki eshik orasi» (Oʻtkir Hoshimov) asarining katalogdagi boshlangʻich kartochkasi. Toʻliq matn ushbu paketga kiritilmagan — oʻzingizning .txt, .md yoki .json faylingizni biriktirib, qulay oʻqish rejimida (Kunduz / Sepia / Tun) davom ettirishingiz mumkin. Janr: Badiiy.",
+      "tags": [
+        "9-sinf",
+        "badiiy",
+        "uz",
+        "35 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "amber"
+    },
+    {
+      "id": "cat-g9-uz-162-yulduzli-tunlar",
+      "title": "Yulduzli tunlar",
+      "author": "Pirimqul Qodirov",
+      "grade": "9-sinf",
+      "gradeNum": 9,
+      "language": "uz",
+      "genre": "Tarix",
+      "estimatedMinutes": 40,
+      "summary": "Katalog/Namuna: 9-sinf oʻquvchilari uchun «Yulduzli tunlar» (Pirimqul Qodirov) — Tarix yoʻnalishidagi katalog yozuvi. Toʻliq matnni oʻqish uchun .txt, .md yoki .json faylini 1 bosishda yuklang.",
+      "chapters": [
+        "1-bob: Yulduzli tunlar — kirish",
+        "2-bob: Asosiy voqea va gʻoya",
+        "3-bob: Qahramonlar va saboq"
+      ],
+      "excerpt": "Bu «Yulduzli tunlar» (Pirimqul Qodirov) asarining katalogdagi boshlangʻich kartochkasi. Toʻliq matn ushbu paketga kiritilmagan — oʻzingizning .txt, .md yoki .json faylingizni biriktirib, qulay oʻqish rejimida (Kunduz / Sepia / Tun) davom ettirishingiz mumkin. Janr: Tarix.",
+      "tags": [
+        "9-sinf",
+        "tarix",
+        "uz",
+        "40 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "indigo"
+    },
+    {
+      "id": "cat-g9-uz-163-o-tgan-kunlar-to-liq-katalog",
+      "title": "Oʻtgan kunlar (toʻliq katalog)",
+      "author": "Abdulla Qodiriy",
+      "grade": "9-sinf",
+      "gradeNum": 9,
+      "language": "uz",
+      "genre": "Badiiy",
+      "estimatedMinutes": 45,
+      "summary": "Katalog/Namuna: 9-sinf oʻquvchilari uchun «Oʻtgan kunlar (toʻliq katalog)» (Abdulla Qodiriy) — Badiiy yoʻnalishidagi katalog yozuvi. Toʻliq matnni oʻqish uchun .txt, .md yoki .json faylini 1 bosishda yuklang.",
+      "chapters": [
+        "1-bob: Oʻtgan kunlar (toʻliq katalog) — kirish",
+        "2-bob: Asosiy voqea va gʻoya",
+        "3-bob: Qahramonlar va saboq"
+      ],
+      "excerpt": "Bu «Oʻtgan kunlar (toʻliq katalog)» (Abdulla Qodiriy) asarining katalogdagi boshlangʻich kartochkasi. Toʻliq matn ushbu paketga kiritilmagan — oʻzingizning .txt, .md yoki .json faylingizni biriktirib, qulay oʻqish rejimida (Kunduz / Sepia / Tun) davom ettirishingiz mumkin. Janr: Badiiy.",
+      "tags": [
+        "9-sinf",
+        "badiiy",
+        "uz",
+        "45 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "teal"
+    },
+    {
+      "id": "cat-g9-uz-164-tarmoq-texnologiyalari",
+      "title": "Tarmoq texnologiyalari",
+      "author": "Texnika katalogi",
+      "grade": "9-sinf",
+      "gradeNum": 9,
+      "language": "uz",
+      "genre": "Texnika",
+      "estimatedMinutes": 25,
+      "summary": "Katalog/Namuna: 9-sinf oʻquvchilari uchun «Tarmoq texnologiyalari» (Texnika katalogi) — Texnika yoʻnalishidagi katalog yozuvi. Toʻliq matnni oʻqish uchun .txt, .md yoki .json faylini 1 bosishda yuklang.",
+      "chapters": [
+        "1-bob: Tarmoq texnologiyalari — kirish",
+        "2-bob: Asosiy voqea va gʻoya",
+        "3-bob: Amaliy xulosalar"
+      ],
+      "excerpt": "Bu «Tarmoq texnologiyalari» (Texnika katalogi) asarining katalogdagi boshlangʻich kartochkasi. Toʻliq matn ushbu paketga kiritilmagan — oʻzingizning .txt, .md yoki .json faylingizni biriktirib, qulay oʻqish rejimida (Kunduz / Sepia / Tun) davom ettirishingiz mumkin. Janr: Texnika.",
+      "tags": [
+        "9-sinf",
+        "texnika",
+        "uz",
+        "25 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "slate"
+    },
+    {
+      "id": "cat-g9-uz-165-ekonomika-va-moliyaviy-savod",
+      "title": "Ekonomika va moliyaviy savod",
+      "author": "Ilmiy katalog",
+      "grade": "9-sinf",
+      "gradeNum": 9,
+      "language": "uz",
+      "genre": "Ilmiy-ommabop",
+      "estimatedMinutes": 25,
+      "summary": "Katalog/Namuna: 9-sinf oʻquvchilari uchun «Ekonomika va moliyaviy savod» (Ilmiy katalog) — Ilmiy-ommabop yoʻnalishidagi katalog yozuvi. Toʻliq matnni oʻqish uchun .txt, .md yoki .json faylini 1 bosishda yuklang.",
+      "chapters": [
+        "1-bob: Ekonomika va moliyaviy savod — kirish",
+        "2-bob: Asosiy voqea va gʻoya",
+        "3-bob: Amaliy xulosalar"
+      ],
+      "excerpt": "Bu «Ekonomika va moliyaviy savod» (Ilmiy katalog) asarining katalogdagi boshlangʻich kartochkasi. Toʻliq matn ushbu paketga kiritilmagan — oʻzingizning .txt, .md yoki .json faylingizni biriktirib, qulay oʻqish rejimida (Kunduz / Sepia / Tun) davom ettirishingiz mumkin. Janr: Ilmiy-ommabop.",
+      "tags": [
+        "9-sinf",
+        "ilmiy-ommabop",
+        "uz",
+        "25 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "rose"
+    },
+    {
+      "id": "cat-g9-uz-166-shoshma-quyosh",
+      "title": "Shoshma, quyosh!",
+      "author": "Oʻtkir Hoshimov",
+      "grade": "9-sinf",
+      "gradeNum": 9,
+      "language": "uz",
+      "genre": "Qisqa hikoyalar",
+      "estimatedMinutes": 20,
+      "summary": "Katalog/Namuna: 9-sinf oʻquvchilari uchun «Shoshma, quyosh!» (Oʻtkir Hoshimov) — Qisqa hikoyalar yoʻnalishidagi katalog yozuvi. Toʻliq matnni oʻqish uchun .txt, .md yoki .json faylini 1 bosishda yuklang.",
+      "chapters": [
+        "1-bob: Shoshma, quyosh! — kirish",
+        "2-bob: Asosiy voqea va gʻoya",
+        "3-bob: Qahramonlar va saboq"
+      ],
+      "excerpt": "Bu «Shoshma, quyosh!» (Oʻtkir Hoshimov) asarining katalogdagi boshlangʻich kartochkasi. Toʻliq matn ushbu paketga kiritilmagan — oʻzingizning .txt, .md yoki .json faylingizni biriktirib, qulay oʻqish rejimida (Kunduz / Sepia / Tun) davom ettirishingiz mumkin. Janr: Qisqa hikoyalar.",
+      "tags": [
+        "9-sinf",
+        "qisqa hikoyalar",
+        "uz",
+        "20 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "stone"
+    },
+    {
+      "id": "cat-g9-uz-167-jahon-tarixi-chorrahalari",
+      "title": "Jahon tarixi chorrahalari",
+      "author": "Tarix katalogi",
+      "grade": "9-sinf",
+      "gradeNum": 9,
+      "language": "uz",
+      "genre": "Tarix",
+      "estimatedMinutes": 30,
+      "summary": "Katalog/Namuna: 9-sinf oʻquvchilari uchun «Jahon tarixi chorrahalari» (Tarix katalogi) — Tarix yoʻnalishidagi katalog yozuvi. Toʻliq matnni oʻqish uchun .txt, .md yoki .json faylini 1 bosishda yuklang.",
+      "chapters": [
+        "1-bob: Jahon tarixi chorrahalari — kirish",
+        "2-bob: Asosiy voqea va gʻoya",
+        "3-bob: Qahramonlar va saboq"
+      ],
+      "excerpt": "Bu «Jahon tarixi chorrahalari» (Tarix katalogi) asarining katalogdagi boshlangʻich kartochkasi. Toʻliq matn ushbu paketga kiritilmagan — oʻzingizning .txt, .md yoki .json faylingizni biriktirib, qulay oʻqish rejimida (Kunduz / Sepia / Tun) davom ettirishingiz mumkin. Janr: Tarix.",
+      "tags": [
+        "9-sinf",
+        "tarix",
+        "uz",
+        "30 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "cobalt"
+    },
+    {
+      "id": "cat-g9-uz-168-statistika-va-ma-lumotlar-ta",
+      "title": "Statistika va maʼlumotlar tahlili",
+      "author": "Texnika katalogi",
+      "grade": "9-sinf",
+      "gradeNum": 9,
+      "language": "uz",
+      "genre": "Texnika",
+      "estimatedMinutes": 25,
+      "summary": "Katalog/Namuna: 9-sinf oʻquvchilari uchun «Statistika va maʼlumotlar tahlili» (Texnika katalogi) — Texnika yoʻnalishidagi katalog yozuvi. Toʻliq matnni oʻqish uchun .txt, .md yoki .json faylini 1 bosishda yuklang.",
+      "chapters": [
+        "1-bob: Statistika va maʼlumotlar tahlili — kirish",
+        "2-bob: Asosiy voqea va gʻoya",
+        "3-bob: Amaliy xulosalar"
+      ],
+      "excerpt": "Bu «Statistika va maʼlumotlar tahlili» (Texnika katalogi) asarining katalogdagi boshlangʻich kartochkasi. Toʻliq matn ushbu paketga kiritilmagan — oʻzingizning .txt, .md yoki .json faylingizni biriktirib, qulay oʻqish rejimida (Kunduz / Sepia / Tun) davom ettirishingiz mumkin. Janr: Texnika.",
+      "tags": [
+        "9-sinf",
+        "texnika",
+        "uz",
+        "25 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "emerald"
+    },
+    {
+      "id": "cat-g9-en-169-the-adventures-of-tom-sawyer",
+      "title": "The Adventures of Tom Sawyer",
+      "author": "Mark Twain",
+      "grade": "9-sinf",
+      "gradeNum": 9,
+      "language": "en",
+      "genre": "Badiiy",
+      "estimatedMinutes": 40,
+      "summary": "Katalog/Namuna: Grade 9 catalog entry for \"The Adventures of Tom Sawyer\" (Mark Twain), Badiiy. Upload a .txt, .md, or .json file in 1 click to read full text.",
+      "chapters": [
+        "Chapter 1: The Adventures of Tom Sawyer — Introduction",
+        "Chapter 2: Key Ideas",
+        "Chapter 3: Reflection"
+      ],
+      "excerpt": "This is the starter catalog entry for \"The Adventures of Tom Sawyer\" (Mark Twain). Full text is not bundled here — attach your own .txt, .md, or .json file to open it in the distraction-free reader. Genre: Badiiy.",
+      "tags": [
+        "9-sinf",
+        "badiiy",
+        "en",
+        "40 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "amber"
+    },
+    {
+      "id": "cat-g9-en-170-the-speckled-band",
+      "title": "The Speckled Band",
+      "author": "Arthur Conan Doyle",
+      "grade": "9-sinf",
+      "gradeNum": 9,
+      "language": "en",
+      "genre": "Qisqa hikoyalar",
+      "estimatedMinutes": 25,
+      "summary": "Katalog/Namuna: Grade 9 catalog entry for \"The Speckled Band\" (Arthur Conan Doyle), Qisqa hikoyalar. Upload a .txt, .md, or .json file in 1 click to read full text.",
+      "chapters": [
+        "Chapter 1: The Speckled Band — Introduction",
+        "Chapter 2: Key Ideas",
+        "Chapter 3: Reflection"
+      ],
+      "excerpt": "This is the starter catalog entry for \"The Speckled Band\" (Arthur Conan Doyle). Full text is not bundled here — attach your own .txt, .md, or .json file to open it in the distraction-free reader. Genre: Qisqa hikoyalar.",
+      "tags": [
+        "9-sinf",
+        "qisqa hikoyalar",
+        "en",
+        "25 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "indigo"
+    },
+    {
+      "id": "cat-g9-en-171-earth-climate-ecology",
+      "title": "Earth Climate & Ecology",
+      "author": "Science Reader",
+      "grade": "9-sinf",
+      "gradeNum": 9,
+      "language": "en",
+      "genre": "Ilmiy-ommabop",
+      "estimatedMinutes": 25,
+      "summary": "Katalog/Namuna: Grade 9 catalog entry for \"Earth Climate & Ecology\" (Science Reader), Ilmiy-ommabop. Upload a .txt, .md, or .json file in 1 click to read full text.",
+      "chapters": [
+        "Chapter 1: Earth Climate & Ecology — Introduction",
+        "Chapter 2: Key Ideas",
+        "Chapter 3: Practical Takeaways"
+      ],
+      "excerpt": "This is the starter catalog entry for \"Earth Climate & Ecology\" (Science Reader). Full text is not bundled here — attach your own .txt, .md, or .json file to open it in the distraction-free reader. Genre: Ilmiy-ommabop.",
+      "tags": [
+        "9-sinf",
+        "ilmiy-ommabop",
+        "en",
+        "25 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "teal"
+    },
+    {
+      "id": "cat-g9-en-172-history-of-computing",
+      "title": "History of Computing",
+      "author": "History Reader",
+      "grade": "9-sinf",
+      "gradeNum": 9,
+      "language": "en",
+      "genre": "Tarix",
+      "estimatedMinutes": 25,
+      "summary": "Katalog/Namuna: Grade 9 catalog entry for \"History of Computing\" (History Reader), Tarix. Upload a .txt, .md, or .json file in 1 click to read full text.",
+      "chapters": [
+        "Chapter 1: History of Computing — Introduction",
+        "Chapter 2: Key Ideas",
+        "Chapter 3: Reflection"
+      ],
+      "excerpt": "This is the starter catalog entry for \"History of Computing\" (History Reader). Full text is not bundled here — attach your own .txt, .md, or .json file to open it in the distraction-free reader. Genre: Tarix.",
+      "tags": [
+        "9-sinf",
+        "tarix",
+        "en",
+        "25 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "slate"
+    },
+    {
+      "id": "cat-g9-en-173-data-structures-in-plain-eng",
+      "title": "Data Structures in Plain English",
+      "author": "Tech Reader",
+      "grade": "9-sinf",
+      "gradeNum": 9,
+      "language": "en",
+      "genre": "Texnika",
+      "estimatedMinutes": 30,
+      "summary": "Katalog/Namuna: Grade 9 catalog entry for \"Data Structures in Plain English\" (Tech Reader), Texnika. Upload a .txt, .md, or .json file in 1 click to read full text.",
+      "chapters": [
+        "Chapter 1: Data Structures in Plain English — Introduction",
+        "Chapter 2: Key Ideas",
+        "Chapter 3: Practical Takeaways"
+      ],
+      "excerpt": "This is the starter catalog entry for \"Data Structures in Plain English\" (Tech Reader). Full text is not bundled here — attach your own .txt, .md, or .json file to open it in the distraction-free reader. Genre: Texnika.",
+      "tags": [
+        "9-sinf",
+        "texnika",
+        "en",
+        "30 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "rose"
+    },
+    {
+      "id": "cat-g9-en-174-animal-farm-study-notes",
+      "title": "Animal Farm (Study Notes)",
+      "author": "George Orwell",
+      "grade": "9-sinf",
+      "gradeNum": 9,
+      "language": "en",
+      "genre": "Badiiy",
+      "estimatedMinutes": 35,
+      "summary": "Katalog/Namuna: Grade 9 catalog entry for \"Animal Farm (Study Notes)\" (George Orwell), Badiiy. Upload a .txt, .md, or .json file in 1 click to read full text.",
+      "chapters": [
+        "Chapter 1: Animal Farm (Study Notes) — Introduction",
+        "Chapter 2: Key Ideas",
+        "Chapter 3: Reflection"
+      ],
+      "excerpt": "This is the starter catalog entry for \"Animal Farm (Study Notes)\" (George Orwell). Full text is not bundled here — attach your own .txt, .md, or .json file to open it in the distraction-free reader. Genre: Badiiy.",
+      "tags": [
+        "9-sinf",
+        "badiiy",
+        "en",
+        "35 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "stone"
+    },
+    {
+      "id": "cat-g9-ru-175-герой-нашего-времени-отрывок",
+      "title": "Герой нашего времени (отрывок)",
+      "author": "М. Ю. Лермонтов",
+      "grade": "9-sinf",
+      "gradeNum": 9,
+      "language": "ru",
+      "genre": "Badiiy",
+      "estimatedMinutes": 40,
+      "summary": "Katalog/Namuna: Запись каталога для 9-sinf — «Герой нашего времени (отрывок)» (М. Ю. Лермонтов), жанр «Badiiy». Чтобы читать целиком, прикрепите файл .txt, .md или .json.",
+      "chapters": [
+        "Глава 1: Герой нашего времени (отрывок) — введение",
+        "Глава 2: Основная тема",
+        "Глава 3: Итоги и размышления"
+      ],
+      "excerpt": "Это карточка каталога для книги «Герой нашего времени (отрывок)» (М. Ю. Лермонтов). Полный текст не встроен — прикрепите собственный файл .txt, .md или .json, чтобы открыть его в удобном режиме чтения. Жанр: Badiiy.",
+      "tags": [
+        "9-sinf",
+        "badiiy",
+        "ru",
+        "40 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "cobalt"
+    },
+    {
+      "id": "cat-g9-ru-176-станционный-смотритель",
+      "title": "Станционный смотритель",
+      "author": "А. С. Пушкин",
+      "grade": "9-sinf",
+      "gradeNum": 9,
+      "language": "ru",
+      "genre": "Badiiy",
+      "estimatedMinutes": 25,
+      "summary": "Katalog/Namuna: Запись каталога для 9-sinf — «Станционный смотритель» (А. С. Пушкин), жанр «Badiiy». Чтобы читать целиком, прикрепите файл .txt, .md или .json.",
+      "chapters": [
+        "Глава 1: Станционный смотритель — введение",
+        "Глава 2: Основная тема",
+        "Глава 3: Итоги и размышления"
+      ],
+      "excerpt": "Это карточка каталога для книги «Станционный смотритель» (А. С. Пушкин). Полный текст не встроен — прикрепите собственный файл .txt, .md или .json, чтобы открыть его в удобном режиме чтения. Жанр: Badiiy.",
+      "tags": [
+        "9-sinf",
+        "badiiy",
+        "ru",
+        "25 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "emerald"
+    },
+    {
+      "id": "cat-g9-ru-177-судьба-человека-фрагмент",
+      "title": "Судьба человека (фрагмент)",
+      "author": "М. А. Шолохов",
+      "grade": "9-sinf",
+      "gradeNum": 9,
+      "language": "ru",
+      "genre": "Tarix",
+      "estimatedMinutes": 35,
+      "summary": "Katalog/Namuna: Запись каталога для 9-sinf — «Судьба человека (фрагмент)» (М. А. Шолохов), жанр «Tarix». Чтобы читать целиком, прикрепите файл .txt, .md или .json.",
+      "chapters": [
+        "Глава 1: Судьба человека (фрагмент) — введение",
+        "Глава 2: Основная тема",
+        "Глава 3: Итоги и размышления"
+      ],
+      "excerpt": "Это карточка каталога для книги «Судьба человека (фрагмент)» (М. А. Шолохов). Полный текст не встроен — прикрепите собственный файл .txt, .md или .json, чтобы открыть его в удобном режиме чтения. Жанр: Tarix.",
+      "tags": [
+        "9-sinf",
+        "tarix",
+        "ru",
+        "35 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "amber"
+    },
+    {
+      "id": "cat-g9-ru-178-электричество-и-магнетизм",
+      "title": "Электричество и магнетизм",
+      "author": "Научный каталог",
+      "grade": "9-sinf",
+      "gradeNum": 9,
+      "language": "ru",
+      "genre": "Ilmiy-ommabop",
+      "estimatedMinutes": 25,
+      "summary": "Katalog/Namuna: Запись каталога для 9-sinf — «Электричество и магнетизм» (Научный каталог), жанр «Ilmiy-ommabop». Чтобы читать целиком, прикрепите файл .txt, .md или .json.",
+      "chapters": [
+        "Глава 1: Электричество и магнетизм — введение",
+        "Глава 2: Основная тема",
+        "Глава 3: Практические выводы"
+      ],
+      "excerpt": "Это карточка каталога для книги «Электричество и магнетизм» (Научный каталог). Полный текст не встроен — прикрепите собственный файл .txt, .md или .json, чтобы открыть его в удобном режиме чтения. Жанр: Ilmiy-ommabop.",
+      "tags": [
+        "9-sinf",
+        "ilmiy-ommabop",
+        "ru",
+        "25 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "indigo"
+    },
+    {
+      "id": "cat-g9-ru-179-базы-данных-и-логика",
+      "title": "Базы данных и логика",
+      "author": "Технический каталог",
+      "grade": "9-sinf",
+      "gradeNum": 9,
+      "language": "ru",
+      "genre": "Texnika",
+      "estimatedMinutes": 25,
+      "summary": "Katalog/Namuna: Запись каталога для 9-sinf — «Базы данных и логика» (Технический каталог), жанр «Texnika». Чтобы читать целиком, прикрепите файл .txt, .md или .json.",
+      "chapters": [
+        "Глава 1: Базы данных и логика — введение",
+        "Глава 2: Основная тема",
+        "Глава 3: Практические выводы"
+      ],
+      "excerpt": "Это карточка каталога для книги «Базы данных и логика» (Технический каталог). Полный текст не встроен — прикрепите собственный файл .txt, .md или .json, чтобы открыть его в удобном режиме чтения. Жанр: Texnika.",
+      "tags": [
+        "9-sinf",
+        "texnika",
+        "ru",
+        "25 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "teal"
+    },
+    {
+      "id": "cat-g9-ru-180-человек-в-футляре",
+      "title": "Человек в футляре",
+      "author": "А. П. Чехов",
+      "grade": "9-sinf",
+      "gradeNum": 9,
+      "language": "ru",
+      "genre": "Qisqa hikoyalar",
+      "estimatedMinutes": 25,
+      "summary": "Katalog/Namuna: Запись каталога для 9-sinf — «Человек в футляре» (А. П. Чехов), жанр «Qisqa hikoyalar». Чтобы читать целиком, прикрепите файл .txt, .md или .json.",
+      "chapters": [
+        "Глава 1: Человек в футляре — введение",
+        "Глава 2: Основная тема",
+        "Глава 3: Итоги и размышления"
+      ],
+      "excerpt": "Это карточка каталога для книги «Человек в футляре» (А. П. Чехов). Полный текст не встроен — прикрепите собственный файл .txt, .md или .json, чтобы открыть его в удобном режиме чтения. Жанр: Qisqa hikoyalar.",
+      "tags": [
+        "9-sinf",
+        "qisqa hikoyalar",
+        "ru",
+        "25 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "slate"
+    }
+  ]
+}

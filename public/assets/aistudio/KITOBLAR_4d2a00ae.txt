@@ -1,0 +1,14 @@
+Upgrade the Uzbek educational app with a "Kutubxona (E-Kitoblar)" section for students' free time, supporting 200+ books without slowing down the browser:
+
+1. Scalable 200+ Book Catalog (IndexedDB + Chunked Metadata):
+   - Do NOT embed 200+ full book texts inside the main JS bundle.
+   - Support a catalog of 200+ entries (using chunked JSON/CSV metadata packs + a deterministic starter/demo generator only for catalog browsing, clearly tagging "Katalog/Namuna" vs. "To'liq matn / Yuklangan" so no fake plot summaries are presented as official).
+   - Organize by grade (1-11 sinf), language (O'zbekcha, Inglizcha, Ruscha), and genre (Badiiy, Ilmiy-ommabop, Tarix, Texnika, Qisqa hikoyalar).
+
+2. Built-in Reader & Free-Time Features:
+   - Clean distraction-free reader (font size, line spacing, Sepia / Kunduz / Tun themes, reading progress %, bookmarking, and auto-resume from last page).
+   - Support importing user/school books (.txt, .md, .epub metadata or JSON/CSV catalog) and exporting reading notes/quotes.
+   - Add a "Bo'sh vaqt tavsiyasi" (5-min / 15-min / 30-min read filter) and a reading streak counter synced with the app's existing progress/stats.
+
+3. Search, Filtering & Performance:
+   - Debounced search by title/author/tag, paginated or virtualized grid, and Uzbek UI copy throughout.

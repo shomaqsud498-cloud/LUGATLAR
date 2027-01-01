@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Lug\u0027at Kartalari",
+  "description": "Inglizcha va ruscha so\u0027zlarni yodlash, 3D kartochkalar va o\u0027zini sinash testlari bilan o\u0027zbekcha lug\u0027at ilovasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

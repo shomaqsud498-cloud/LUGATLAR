@@ -1,0 +1,9 @@
+Add Grade 1 (1-sinf) reading texts in 3 languages (O'zbekcha, Inglizcha, Ruscha) to the "Kutubxona (E-Kitoblar)" and "Sinflar" sections of the app:
+
+1. Grade 1 Reading Passages (UZ / EN / RU):
+   - Add short, large-print, syllable-friendly reading texts for 1st-grade learners (around 15-35 words each), linked to grade: 1 and language: "uz" | "en" | "ru".
+   - Include a "Ovozli o'qish" (TTS) button with fallback, word-tap translation/definition helper, and 2-3 simple comprehension check questions per text.
+   - Load them through the existing JSON/CSV import & IndexedDB catalog so they integrate cleanly with reading progress and streaks.
+
+2. Starter Dataset Support:
+   - Seed the 3 sample texts below (and allow 1-click JSON/CSV import to expand to 30+ Grade 1 texts per language).

@@ -1,0 +1,22 @@
+{
+  "packId": "pack-2",
+  "title": "Sayohat, Texnika va Yuqori Daraja (B1–C1)",
+  "sourceType": "verified",
+  "words": [
+    { "language": "en", "deck": "Texnika", "word": "Algorithm", "translation": "Algoritm", "translations": { "uz": "Algoritm", "ru": "Алгоритм" }, "partOfSpeech": "Ot", "level": "B2", "example": "A clear algorithm makes search instant." },
+    { "language": "en", "deck": "Texnika", "word": "Storage", "translation": "Xotira, saqlagich", "translations": { "uz": "Xotira, saqlagich", "ru": "Хранилище" }, "partOfSpeech": "Ot", "level": "B1", "example": "IndexedDB provides fast offline storage." },
+    { "language": "en", "deck": "Sayohat", "word": "Itinerary", "translation": "Sayohat rejasi", "translations": { "uz": "Sayohat rejasi", "ru": "Маршрут поездки" }, "partOfSpeech": "Ot", "level": "C1", "example": "We saved the whole itinerary for offline access." },
+    { "language": "en", "deck": "Maktab", "word": "Persistence", "translation": "Qatʼiyatlilik", "translations": { "uz": "Qatʼiyatlilik", "ru": "Настойчивость" }, "partOfSpeech": "Ot", "level": "B2", "example": "Persistence leads to fluency in any language." },
+    { "language": "en", "deck": "Maktab", "word": "Evaluate", "translation": "Baholamoq", "translations": { "uz": "Baholamoq", "ru": "Оценивать" }, "partOfSpeech": "Feʼl", "level": "B2", "example": "Use weekly quizzes to evaluate your progress." },
+    { "language": "ru", "deck": "Texnika", "word": "Алгоритм", "translation": "Algoritm", "translations": { "uz": "Algoritm", "en": "Algorithm" }, "partOfSpeech": "Ot", "level": "B2", "example": "Хороший алгоритм работает без задержек." },
+    { "language": "ru", "deck": "Texnika", "word": "Хранилище", "translation": "Xotira, saqlagich", "translations": { "uz": "Xotira, saqlagich", "en": "Storage" }, "partOfSpeech": "Ot", "level": "B1", "example": "Локальное хранилище работает без интернета." },
+    { "language": "ru", "deck": "Maktab", "word": "Настойчивость", "translation": "Qatʼiyatlilik", "translations": { "uz": "Qatʼiyatlilik", "en": "Persistence" }, "partOfSpeech": "Ot", "level": "B2", "example": "Настойчивость помогает освоить тысячи слов." },
+    { "language": "ru", "deck": "Maktab", "word": "Оценивать", "translation": "Baholamoq", "translations": { "uz": "Baholamoq", "en": "Evaluate" }, "partOfSpeech": "Feʼl", "level": "B2", "example": "Тесты помогают точно оценивать знания." },
+    { "language": "ru", "deck": "Sayohat", "word": "Гостеприимство", "translation": "Mehmondoʻstlik", "translations": { "uz": "Mehmondoʻstlik", "en": "Hospitality" }, "partOfSpeech": "Ot", "level": "B2", "example": "Гостеприимство в Узбекистане известно всем." },
+    { "language": "uz", "deck": "Texnika", "word": "Maʼlumotlar bazasi", "translation": "Database / База данных", "translations": { "en": "Database", "ru": "База данных" }, "partOfSpeech": "Ibora", "level": "10-sinf", "example": "IndexedDB brauzerdagi tezkor maʼlumotlar bazasidir." },
+    { "language": "uz", "deck": "Maktab", "word": "Qatʼiyatlilik", "translation": "Persistence / Настойчивость", "translations": { "en": "Persistence", "ru": "Настойчивость" }, "partOfSpeech": "Ot", "level": "11-sinf", "example": "Qatʼiyatlilik har qanday tilni oʻrganish kalitidir." },
+    { "language": "uz", "deck": "Sayohat", "word": "Mehmondoʻstlik", "translation": "Hospitality / Гостеприимство", "translations": { "en": "Hospitality", "ru": "Гостеприимство" }, "partOfSpeech": "Ot", "level": "B2", "example": "Mehmondoʻstlik xalqimizning eng goʻzal qadriyatidir." },
+    { "language": "uz", "deck": "Maktab", "word": "Tahlil", "translation": "Analysis / Анализ", "translations": { "en": "Analysis", "ru": "Анализ" }, "partOfSpeech": "Ot", "level": "9-sinf", "example": "Xatolar tahlili orqali kamchiliklarni tez koʻramiz." },
+    { "language": "uz", "deck": "Kundalik", "word": "Muvaffaqiyat", "translation": "Success / Успех", "translations": { "en": "Success", "ru": "Успех" }, "partOfSpeech": "Ot", "level": "B1", "example": "Har kunlik kichik qadam katta muvaffaqiyatga olib boradi." }
+  ]
+}

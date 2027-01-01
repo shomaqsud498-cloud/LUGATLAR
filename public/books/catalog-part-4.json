@@ -1,0 +1,1111 @@
+{
+  "packId": "catalog-part-4",
+  "title": "10–11-sinflar katalogi",
+  "grades": [
+    "10-sinf",
+    "11-sinf"
+  ],
+  "total": 44,
+  "books": [
+    {
+      "id": "cat-g10-uz-181-xamsa-farhod-va-shirin",
+      "title": "Xamsa: Farhod va Shirin",
+      "author": "Alisher Navoiy",
+      "grade": "10-sinf",
+      "gradeNum": 10,
+      "language": "uz",
+      "genre": "Badiiy",
+      "estimatedMinutes": 40,
+      "summary": "Katalog/Namuna: 10-sinf oʻquvchilari uchun «Xamsa: Farhod va Shirin» (Alisher Navoiy) — Badiiy yoʻnalishidagi katalog yozuvi. Toʻliq matnni oʻqish uchun .txt, .md yoki .json faylini 1 bosishda yuklang.",
+      "chapters": [
+        "1-bob: Xamsa: Farhod va Shirin — kirish",
+        "2-bob: Asosiy voqea va gʻoya",
+        "3-bob: Qahramonlar va saboq"
+      ],
+      "excerpt": "Bu «Xamsa: Farhod va Shirin» (Alisher Navoiy) asarining katalogdagi boshlangʻich kartochkasi. Toʻliq matn ushbu paketga kiritilmagan — oʻzingizning .txt, .md yoki .json faylingizni biriktirib, qulay oʻqish rejimida (Kunduz / Sepia / Tun) davom ettirishingiz mumkin. Janr: Badiiy.",
+      "tags": [
+        "10-sinf",
+        "badiiy",
+        "uz",
+        "40 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "stone"
+    },
+    {
+      "id": "cat-g10-uz-182-xamsa-layli-va-majnun",
+      "title": "Xamsa: Layli va Majnun",
+      "author": "Alisher Navoiy",
+      "grade": "10-sinf",
+      "gradeNum": 10,
+      "language": "uz",
+      "genre": "Badiiy",
+      "estimatedMinutes": 40,
+      "summary": "Katalog/Namuna: 10-sinf oʻquvchilari uchun «Xamsa: Layli va Majnun» (Alisher Navoiy) — Badiiy yoʻnalishidagi katalog yozuvi. Toʻliq matnni oʻqish uchun .txt, .md yoki .json faylini 1 bosishda yuklang.",
+      "chapters": [
+        "1-bob: Xamsa: Layli va Majnun — kirish",
+        "2-bob: Asosiy voqea va gʻoya",
+        "3-bob: Qahramonlar va saboq"
+      ],
+      "excerpt": "Bu «Xamsa: Layli va Majnun» (Alisher Navoiy) asarining katalogdagi boshlangʻich kartochkasi. Toʻliq matn ushbu paketga kiritilmagan — oʻzingizning .txt, .md yoki .json faylingizni biriktirib, qulay oʻqish rejimida (Kunduz / Sepia / Tun) davom ettirishingiz mumkin. Janr: Badiiy.",
+      "tags": [
+        "10-sinf",
+        "badiiy",
+        "uz",
+        "40 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "cobalt"
+    },
+    {
+      "id": "cat-g10-uz-183-avlodlar-dovoni",
+      "title": "Avlodlar dovoni",
+      "author": "Pirimqul Qodirov",
+      "grade": "10-sinf",
+      "gradeNum": 10,
+      "language": "uz",
+      "genre": "Tarix",
+      "estimatedMinutes": 45,
+      "summary": "Katalog/Namuna: 10-sinf oʻquvchilari uchun «Avlodlar dovoni» (Pirimqul Qodirov) — Tarix yoʻnalishidagi katalog yozuvi. Toʻliq matnni oʻqish uchun .txt, .md yoki .json faylini 1 bosishda yuklang.",
+      "chapters": [
+        "1-bob: Avlodlar dovoni — kirish",
+        "2-bob: Asosiy voqea va gʻoya",
+        "3-bob: Qahramonlar va saboq"
+      ],
+      "excerpt": "Bu «Avlodlar dovoni» (Pirimqul Qodirov) asarining katalogdagi boshlangʻich kartochkasi. Toʻliq matn ushbu paketga kiritilmagan — oʻzingizning .txt, .md yoki .json faylingizni biriktirib, qulay oʻqish rejimida (Kunduz / Sepia / Tun) davom ettirishingiz mumkin. Janr: Tarix.",
+      "tags": [
+        "10-sinf",
+        "tarix",
+        "uz",
+        "45 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "emerald"
+    },
+    {
+      "id": "cat-g10-uz-184-sun-iy-intellekt-asoslari",
+      "title": "Sunʼiy intellekt asoslari",
+      "author": "Texnika katalogi",
+      "grade": "10-sinf",
+      "gradeNum": 10,
+      "language": "uz",
+      "genre": "Texnika",
+      "estimatedMinutes": 30,
+      "summary": "Katalog/Namuna: 10-sinf oʻquvchilari uchun «Sunʼiy intellekt asoslari» (Texnika katalogi) — Texnika yoʻnalishidagi katalog yozuvi. Toʻliq matnni oʻqish uchun .txt, .md yoki .json faylini 1 bosishda yuklang.",
+      "chapters": [
+        "1-bob: Sunʼiy intellekt asoslari — kirish",
+        "2-bob: Asosiy voqea va gʻoya",
+        "3-bob: Amaliy xulosalar"
+      ],
+      "excerpt": "Bu «Sunʼiy intellekt asoslari» (Texnika katalogi) asarining katalogdagi boshlangʻich kartochkasi. Toʻliq matn ushbu paketga kiritilmagan — oʻzingizning .txt, .md yoki .json faylingizni biriktirib, qulay oʻqish rejimida (Kunduz / Sepia / Tun) davom ettirishingiz mumkin. Janr: Texnika.",
+      "tags": [
+        "10-sinf",
+        "texnika",
+        "uz",
+        "30 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "amber"
+    },
+    {
+      "id": "cat-g10-uz-185-zamonaviy-fizika-manzarasi",
+      "title": "Zamonaviy fizika manzarasi",
+      "author": "Ilmiy katalog",
+      "grade": "10-sinf",
+      "gradeNum": 10,
+      "language": "uz",
+      "genre": "Ilmiy-ommabop",
+      "estimatedMinutes": 30,
+      "summary": "Katalog/Namuna: 10-sinf oʻquvchilari uchun «Zamonaviy fizika manzarasi» (Ilmiy katalog) — Ilmiy-ommabop yoʻnalishidagi katalog yozuvi. Toʻliq matnni oʻqish uchun .txt, .md yoki .json faylini 1 bosishda yuklang.",
+      "chapters": [
+        "1-bob: Zamonaviy fizika manzarasi — kirish",
+        "2-bob: Asosiy voqea va gʻoya",
+        "3-bob: Amaliy xulosalar"
+      ],
+      "excerpt": "Bu «Zamonaviy fizika manzarasi» (Ilmiy katalog) asarining katalogdagi boshlangʻich kartochkasi. Toʻliq matn ushbu paketga kiritilmagan — oʻzingizning .txt, .md yoki .json faylingizni biriktirib, qulay oʻqish rejimida (Kunduz / Sepia / Tun) davom ettirishingiz mumkin. Janr: Ilmiy-ommabop.",
+      "tags": [
+        "10-sinf",
+        "ilmiy-ommabop",
+        "uz",
+        "30 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "indigo"
+    },
+    {
+      "id": "cat-g10-uz-186-daftar-hoshiyasidagi-bitikla",
+      "title": "Daftar hoshiyasidagi bitiklar",
+      "author": "Oʻtkir Hoshimov",
+      "grade": "10-sinf",
+      "gradeNum": 10,
+      "language": "uz",
+      "genre": "Qisqa hikoyalar",
+      "estimatedMinutes": 25,
+      "summary": "Katalog/Namuna: 10-sinf oʻquvchilari uchun «Daftar hoshiyasidagi bitiklar» (Oʻtkir Hoshimov) — Qisqa hikoyalar yoʻnalishidagi katalog yozuvi. Toʻliq matnni oʻqish uchun .txt, .md yoki .json faylini 1 bosishda yuklang.",
+      "chapters": [
+        "1-bob: Daftar hoshiyasidagi bitiklar — kirish",
+        "2-bob: Asosiy voqea va gʻoya",
+        "3-bob: Qahramonlar va saboq"
+      ],
+      "excerpt": "Bu «Daftar hoshiyasidagi bitiklar» (Oʻtkir Hoshimov) asarining katalogdagi boshlangʻich kartochkasi. Toʻliq matn ushbu paketga kiritilmagan — oʻzingizning .txt, .md yoki .json faylingizni biriktirib, qulay oʻqish rejimida (Kunduz / Sepia / Tun) davom ettirishingiz mumkin. Janr: Qisqa hikoyalar.",
+      "tags": [
+        "10-sinf",
+        "qisqa hikoyalar",
+        "uz",
+        "25 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "teal"
+    },
+    {
+      "id": "cat-g10-uz-187-ma-rifatparvarlik-davri",
+      "title": "Maʼrifatparvarlik davri",
+      "author": "Tarix katalogi",
+      "grade": "10-sinf",
+      "gradeNum": 10,
+      "language": "uz",
+      "genre": "Tarix",
+      "estimatedMinutes": 30,
+      "summary": "Katalog/Namuna: 10-sinf oʻquvchilari uchun «Maʼrifatparvarlik davri» (Tarix katalogi) — Tarix yoʻnalishidagi katalog yozuvi. Toʻliq matnni oʻqish uchun .txt, .md yoki .json faylini 1 bosishda yuklang.",
+      "chapters": [
+        "1-bob: Maʼrifatparvarlik davri — kirish",
+        "2-bob: Asosiy voqea va gʻoya",
+        "3-bob: Qahramonlar va saboq"
+      ],
+      "excerpt": "Bu «Maʼrifatparvarlik davri» (Tarix katalogi) asarining katalogdagi boshlangʻich kartochkasi. Toʻliq matn ushbu paketga kiritilmagan — oʻzingizning .txt, .md yoki .json faylingizni biriktirib, qulay oʻqish rejimida (Kunduz / Sepia / Tun) davom ettirishingiz mumkin. Janr: Tarix.",
+      "tags": [
+        "10-sinf",
+        "tarix",
+        "uz",
+        "30 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "slate"
+    },
+    {
+      "id": "cat-g10-uz-188-muhandislik-fikrlashi",
+      "title": "Muhandislik fikrlashi",
+      "author": "Texnika katalogi",
+      "grade": "10-sinf",
+      "gradeNum": 10,
+      "language": "uz",
+      "genre": "Texnika",
+      "estimatedMinutes": 25,
+      "summary": "Katalog/Namuna: 10-sinf oʻquvchilari uchun «Muhandislik fikrlashi» (Texnika katalogi) — Texnika yoʻnalishidagi katalog yozuvi. Toʻliq matnni oʻqish uchun .txt, .md yoki .json faylini 1 bosishda yuklang.",
+      "chapters": [
+        "1-bob: Muhandislik fikrlashi — kirish",
+        "2-bob: Asosiy voqea va gʻoya",
+        "3-bob: Amaliy xulosalar"
+      ],
+      "excerpt": "Bu «Muhandislik fikrlashi» (Texnika katalogi) asarining katalogdagi boshlangʻich kartochkasi. Toʻliq matn ushbu paketga kiritilmagan — oʻzingizning .txt, .md yoki .json faylingizni biriktirib, qulay oʻqish rejimida (Kunduz / Sepia / Tun) davom ettirishingiz mumkin. Janr: Texnika.",
+      "tags": [
+        "10-sinf",
+        "texnika",
+        "uz",
+        "25 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "rose"
+    },
+    {
+      "id": "cat-g10-en-189-pride-and-prejudice-excerpts",
+      "title": "Pride and Prejudice (Excerpts)",
+      "author": "Jane Austen",
+      "grade": "10-sinf",
+      "gradeNum": 10,
+      "language": "en",
+      "genre": "Badiiy",
+      "estimatedMinutes": 40,
+      "summary": "Katalog/Namuna: Grade 10 catalog entry for \"Pride and Prejudice (Excerpts)\" (Jane Austen), Badiiy. Upload a .txt, .md, or .json file in 1 click to read full text.",
+      "chapters": [
+        "Chapter 1: Pride and Prejudice (Excerpts) — Introduction",
+        "Chapter 2: Key Ideas",
+        "Chapter 3: Reflection"
+      ],
+      "excerpt": "This is the starter catalog entry for \"Pride and Prejudice (Excerpts)\" (Jane Austen). Full text is not bundled here — attach your own .txt, .md, or .json file to open it in the distraction-free reader. Genre: Badiiy.",
+      "tags": [
+        "10-sinf",
+        "badiiy",
+        "en",
+        "40 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "stone"
+    },
+    {
+      "id": "cat-g10-en-190-frankenstein-classic-edition",
+      "title": "Frankenstein (Classic Edition)",
+      "author": "Mary Shelley",
+      "grade": "10-sinf",
+      "gradeNum": 10,
+      "language": "en",
+      "genre": "Badiiy",
+      "estimatedMinutes": 40,
+      "summary": "Katalog/Namuna: Grade 10 catalog entry for \"Frankenstein (Classic Edition)\" (Mary Shelley), Badiiy. Upload a .txt, .md, or .json file in 1 click to read full text.",
+      "chapters": [
+        "Chapter 1: Frankenstein (Classic Edition) — Introduction",
+        "Chapter 2: Key Ideas",
+        "Chapter 3: Reflection"
+      ],
+      "excerpt": "This is the starter catalog entry for \"Frankenstein (Classic Edition)\" (Mary Shelley). Full text is not bundled here — attach your own .txt, .md, or .json file to open it in the distraction-free reader. Genre: Badiiy.",
+      "tags": [
+        "10-sinf",
+        "badiiy",
+        "en",
+        "40 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "cobalt"
+    },
+    {
+      "id": "cat-g10-en-191-the-open-window",
+      "title": "The Open Window",
+      "author": "Saki",
+      "grade": "10-sinf",
+      "gradeNum": 10,
+      "language": "en",
+      "genre": "Qisqa hikoyalar",
+      "estimatedMinutes": 15,
+      "summary": "Katalog/Namuna: Grade 10 catalog entry for \"The Open Window\" (Saki), Qisqa hikoyalar. Upload a .txt, .md, or .json file in 1 click to read full text.",
+      "chapters": [
+        "Chapter 1: The Open Window — Introduction",
+        "Chapter 2: Key Ideas",
+        "Chapter 3: Reflection"
+      ],
+      "excerpt": "This is the starter catalog entry for \"The Open Window\" (Saki). Full text is not bundled here — attach your own .txt, .md, or .json file to open it in the distraction-free reader. Genre: Qisqa hikoyalar.",
+      "tags": [
+        "10-sinf",
+        "qisqa hikoyalar",
+        "en",
+        "15 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "emerald"
+    },
+    {
+      "id": "cat-g10-en-192-physics-of-light-and-sound",
+      "title": "Physics of Light and Sound",
+      "author": "Science Reader",
+      "grade": "10-sinf",
+      "gradeNum": 10,
+      "language": "en",
+      "genre": "Ilmiy-ommabop",
+      "estimatedMinutes": 30,
+      "summary": "Katalog/Namuna: Grade 10 catalog entry for \"Physics of Light and Sound\" (Science Reader), Ilmiy-ommabop. Upload a .txt, .md, or .json file in 1 click to read full text.",
+      "chapters": [
+        "Chapter 1: Physics of Light and Sound — Introduction",
+        "Chapter 2: Key Ideas",
+        "Chapter 3: Practical Takeaways"
+      ],
+      "excerpt": "This is the starter catalog entry for \"Physics of Light and Sound\" (Science Reader). Full text is not bundled here — attach your own .txt, .md, or .json file to open it in the distraction-free reader. Genre: Ilmiy-ommabop.",
+      "tags": [
+        "10-sinf",
+        "ilmiy-ommabop",
+        "en",
+        "30 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "amber"
+    },
+    {
+      "id": "cat-g10-en-193-industrial-revolution-overvi",
+      "title": "Industrial Revolution Overview",
+      "author": "History Reader",
+      "grade": "10-sinf",
+      "gradeNum": 10,
+      "language": "en",
+      "genre": "Tarix",
+      "estimatedMinutes": 30,
+      "summary": "Katalog/Namuna: Grade 10 catalog entry for \"Industrial Revolution Overview\" (History Reader), Tarix. Upload a .txt, .md, or .json file in 1 click to read full text.",
+      "chapters": [
+        "Chapter 1: Industrial Revolution Overview — Introduction",
+        "Chapter 2: Key Ideas",
+        "Chapter 3: Reflection"
+      ],
+      "excerpt": "This is the starter catalog entry for \"Industrial Revolution Overview\" (History Reader). Full text is not bundled here — attach your own .txt, .md, or .json file to open it in the distraction-free reader. Genre: Tarix.",
+      "tags": [
+        "10-sinf",
+        "tarix",
+        "en",
+        "30 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "indigo"
+    },
+    {
+      "id": "cat-g10-en-194-artificial-intelligence-conc",
+      "title": "Artificial Intelligence Concepts",
+      "author": "Tech Reader",
+      "grade": "10-sinf",
+      "gradeNum": 10,
+      "language": "en",
+      "genre": "Texnika",
+      "estimatedMinutes": 30,
+      "summary": "Katalog/Namuna: Grade 10 catalog entry for \"Artificial Intelligence Concepts\" (Tech Reader), Texnika. Upload a .txt, .md, or .json file in 1 click to read full text.",
+      "chapters": [
+        "Chapter 1: Artificial Intelligence Concepts — Introduction",
+        "Chapter 2: Key Ideas",
+        "Chapter 3: Practical Takeaways"
+      ],
+      "excerpt": "This is the starter catalog entry for \"Artificial Intelligence Concepts\" (Tech Reader). Full text is not bundled here — attach your own .txt, .md, or .json file to open it in the distraction-free reader. Genre: Texnika.",
+      "tags": [
+        "10-sinf",
+        "texnika",
+        "en",
+        "30 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "teal"
+    },
+    {
+      "id": "cat-g10-en-195-the-importance-of-critical-r",
+      "title": "The Importance of Critical Reading",
+      "author": "Study Essays",
+      "grade": "10-sinf",
+      "gradeNum": 10,
+      "language": "en",
+      "genre": "Ilmiy-ommabop",
+      "estimatedMinutes": 20,
+      "summary": "Katalog/Namuna: Grade 10 catalog entry for \"The Importance of Critical Reading\" (Study Essays), Ilmiy-ommabop. Upload a .txt, .md, or .json file in 1 click to read full text.",
+      "chapters": [
+        "Chapter 1: The Importance of Critical Reading — Introduction",
+        "Chapter 2: Key Ideas",
+        "Chapter 3: Practical Takeaways"
+      ],
+      "excerpt": "This is the starter catalog entry for \"The Importance of Critical Reading\" (Study Essays). Full text is not bundled here — attach your own .txt, .md, or .json file to open it in the distraction-free reader. Genre: Ilmiy-ommabop.",
+      "tags": [
+        "10-sinf",
+        "ilmiy-ommabop",
+        "en",
+        "20 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "slate"
+    },
+    {
+      "id": "cat-g10-ru-196-отцы-и-дети-фрагмент",
+      "title": "Отцы и дети (фрагмент)",
+      "author": "И. С. Тургенев",
+      "grade": "10-sinf",
+      "gradeNum": 10,
+      "language": "ru",
+      "genre": "Badiiy",
+      "estimatedMinutes": 45,
+      "summary": "Katalog/Namuna: Запись каталога для 10-sinf — «Отцы и дети (фрагмент)» (И. С. Тургенев), жанр «Badiiy». Чтобы читать целиком, прикрепите файл .txt, .md или .json.",
+      "chapters": [
+        "Глава 1: Отцы и дети (фрагмент) — введение",
+        "Глава 2: Основная тема",
+        "Глава 3: Итоги и размышления"
+      ],
+      "excerpt": "Это карточка каталога для книги «Отцы и дети (фрагмент)» (И. С. Тургенев). Полный текст не встроен — прикрепите собственный файл .txt, .md или .json, чтобы открыть его в удобном режиме чтения. Жанр: Badiiy.",
+      "tags": [
+        "10-sinf",
+        "badiiy",
+        "ru",
+        "45 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "rose"
+    },
+    {
+      "id": "cat-g10-ru-197-ионыч",
+      "title": "Ионыч",
+      "author": "А. П. Чехов",
+      "grade": "10-sinf",
+      "gradeNum": 10,
+      "language": "ru",
+      "genre": "Qisqa hikoyalar",
+      "estimatedMinutes": 25,
+      "summary": "Katalog/Namuna: Запись каталога для 10-sinf — «Ионыч» (А. П. Чехов), жанр «Qisqa hikoyalar». Чтобы читать целиком, прикрепите файл .txt, .md или .json.",
+      "chapters": [
+        "Глава 1: Ионыч — введение",
+        "Глава 2: Основная тема",
+        "Глава 3: Итоги и размышления"
+      ],
+      "excerpt": "Это карточка каталога для книги «Ионыч» (А. П. Чехов). Полный текст не встроен — прикрепите собственный файл .txt, .md или .json, чтобы открыть его в удобном режиме чтения. Жанр: Qisqa hikoyalar.",
+      "tags": [
+        "10-sinf",
+        "qisqa hikoyalar",
+        "ru",
+        "25 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "stone"
+    },
+    {
+      "id": "cat-g10-ru-198-вишнёвый-сад-фрагмент",
+      "title": "Вишнёвый сад (фрагмент)",
+      "author": "А. П. Чехов",
+      "grade": "10-sinf",
+      "gradeNum": 10,
+      "language": "ru",
+      "genre": "Badiiy",
+      "estimatedMinutes": 35,
+      "summary": "Katalog/Namuna: Запись каталога для 10-sinf — «Вишнёвый сад (фрагмент)» (А. П. Чехов), жанр «Badiiy». Чтобы читать целиком, прикрепите файл .txt, .md или .json.",
+      "chapters": [
+        "Глава 1: Вишнёвый сад (фрагмент) — введение",
+        "Глава 2: Основная тема",
+        "Глава 3: Итоги и размышления"
+      ],
+      "excerpt": "Это карточка каталога для книги «Вишнёвый сад (фрагмент)» (А. П. Чехов). Полный текст не встроен — прикрепите собственный файл .txt, .md или .json, чтобы открыть его в удобном режиме чтения. Жанр: Badiiy.",
+      "tags": [
+        "10-sinf",
+        "badiiy",
+        "ru",
+        "35 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "cobalt"
+    },
+    {
+      "id": "cat-g10-ru-199-оптика-и-звук",
+      "title": "Оптика и звук",
+      "author": "Научный каталог",
+      "grade": "10-sinf",
+      "gradeNum": 10,
+      "language": "ru",
+      "genre": "Ilmiy-ommabop",
+      "estimatedMinutes": 30,
+      "summary": "Katalog/Namuna: Запись каталога для 10-sinf — «Оптика и звук» (Научный каталог), жанр «Ilmiy-ommabop». Чтобы читать целиком, прикрепите файл .txt, .md или .json.",
+      "chapters": [
+        "Глава 1: Оптика и звук — введение",
+        "Глава 2: Основная тема",
+        "Глава 3: Практические выводы"
+      ],
+      "excerpt": "Это карточка каталога для книги «Оптика и звук» (Научный каталог). Полный текст не встроен — прикрепите собственный файл .txt, .md или .json, чтобы открыть его в удобном режиме чтения. Жанр: Ilmiy-ommabop.",
+      "tags": [
+        "10-sinf",
+        "ilmiy-ommabop",
+        "ru",
+        "30 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "emerald"
+    },
+    {
+      "id": "cat-g10-ru-200-эпоха-просвещения",
+      "title": "Эпоха просвещения",
+      "author": "Исторический каталог",
+      "grade": "10-sinf",
+      "gradeNum": 10,
+      "language": "ru",
+      "genre": "Tarix",
+      "estimatedMinutes": 30,
+      "summary": "Katalog/Namuna: Запись каталога для 10-sinf — «Эпоха просвещения» (Исторический каталог), жанр «Tarix». Чтобы читать целиком, прикрепите файл .txt, .md или .json.",
+      "chapters": [
+        "Глава 1: Эпоха просвещения — введение",
+        "Глава 2: Основная тема",
+        "Глава 3: Итоги и размышления"
+      ],
+      "excerpt": "Это карточка каталога для книги «Эпоха просвещения» (Исторический каталог). Полный текст не встроен — прикрепите собственный файл .txt, .md или .json, чтобы открыть его в удобном режиме чтения. Жанр: Tarix.",
+      "tags": [
+        "10-sinf",
+        "tarix",
+        "ru",
+        "30 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "amber"
+    },
+    {
+      "id": "cat-g10-ru-201-основы-искусственного-интелл",
+      "title": "Основы искусственного интеллекта",
+      "author": "Технический каталог",
+      "grade": "10-sinf",
+      "gradeNum": 10,
+      "language": "ru",
+      "genre": "Texnika",
+      "estimatedMinutes": 30,
+      "summary": "Katalog/Namuna: Запись каталога для 10-sinf — «Основы искусственного интеллекта» (Технический каталог), жанр «Texnika». Чтобы читать целиком, прикрепите файл .txt, .md или .json.",
+      "chapters": [
+        "Глава 1: Основы искусственного интеллекта — введение",
+        "Глава 2: Основная тема",
+        "Глава 3: Практические выводы"
+      ],
+      "excerpt": "Это карточка каталога для книги «Основы искусственного интеллекта» (Технический каталог). Полный текст не встроен — прикрепите собственный файл .txt, .md или .json, чтобы открыть его в удобном режиме чтения. Жанр: Texnika.",
+      "tags": [
+        "10-sinf",
+        "texnika",
+        "ru",
+        "30 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "indigo"
+    },
+    {
+      "id": "cat-g10-ru-202-искусство-конспектирования",
+      "title": "Искусство конспектирования",
+      "author": "Учебные очерки",
+      "grade": "10-sinf",
+      "gradeNum": 10,
+      "language": "ru",
+      "genre": "Ilmiy-ommabop",
+      "estimatedMinutes": 20,
+      "summary": "Katalog/Namuna: Запись каталога для 10-sinf — «Искусство конспектирования» (Учебные очерки), жанр «Ilmiy-ommabop». Чтобы читать целиком, прикрепите файл .txt, .md или .json.",
+      "chapters": [
+        "Глава 1: Искусство конспектирования — введение",
+        "Глава 2: Основная тема",
+        "Глава 3: Практические выводы"
+      ],
+      "excerpt": "Это карточка каталога для книги «Искусство конспектирования» (Учебные очерки). Полный текст не встроен — прикрепите собственный файл .txt, .md или .json, чтобы открыть его в удобном режиме чтения. Жанр: Ilmiy-ommabop.",
+      "tags": [
+        "10-sinf",
+        "ilmiy-ommabop",
+        "ru",
+        "20 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "teal"
+    },
+    {
+      "id": "cat-g11-uz-203-sarob",
+      "title": "Sarob",
+      "author": "Abdulla Qahhor",
+      "grade": "11-sinf",
+      "gradeNum": 11,
+      "language": "uz",
+      "genre": "Badiiy",
+      "estimatedMinutes": 40,
+      "summary": "Katalog/Namuna: 11-sinf oʻquvchilari uchun «Sarob» (Abdulla Qahhor) — Badiiy yoʻnalishidagi katalog yozuvi. Toʻliq matnni oʻqish uchun .txt, .md yoki .json faylini 1 bosishda yuklang.",
+      "chapters": [
+        "1-bob: Sarob — kirish",
+        "2-bob: Asosiy voqea va gʻoya",
+        "3-bob: Qahramonlar va saboq"
+      ],
+      "excerpt": "Bu «Sarob» (Abdulla Qahhor) asarining katalogdagi boshlangʻich kartochkasi. Toʻliq matn ushbu paketga kiritilmagan — oʻzingizning .txt, .md yoki .json faylingizni biriktirib, qulay oʻqish rejimida (Kunduz / Sepia / Tun) davom ettirishingiz mumkin. Janr: Badiiy.",
+      "tags": [
+        "11-sinf",
+        "badiiy",
+        "uz",
+        "40 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "rose"
+    },
+    {
+      "id": "cat-g11-uz-204-sinchalak",
+      "title": "Sinchalak",
+      "author": "Abdulla Qahhor",
+      "grade": "11-sinf",
+      "gradeNum": 11,
+      "language": "uz",
+      "genre": "Badiiy",
+      "estimatedMinutes": 35,
+      "summary": "Katalog/Namuna: 11-sinf oʻquvchilari uchun «Sinchalak» (Abdulla Qahhor) — Badiiy yoʻnalishidagi katalog yozuvi. Toʻliq matnni oʻqish uchun .txt, .md yoki .json faylini 1 bosishda yuklang.",
+      "chapters": [
+        "1-bob: Sinchalak — kirish",
+        "2-bob: Asosiy voqea va gʻoya",
+        "3-bob: Qahramonlar va saboq"
+      ],
+      "excerpt": "Bu «Sinchalak» (Abdulla Qahhor) asarining katalogdagi boshlangʻich kartochkasi. Toʻliq matn ushbu paketga kiritilmagan — oʻzingizning .txt, .md yoki .json faylingizni biriktirib, qulay oʻqish rejimida (Kunduz / Sepia / Tun) davom ettirishingiz mumkin. Janr: Badiiy.",
+      "tags": [
+        "11-sinf",
+        "badiiy",
+        "uz",
+        "35 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "stone"
+    },
+    {
+      "id": "cat-g11-uz-205-o-zbek-adabiyoti-antologiyas",
+      "title": "Oʻzbek adabiyoti antologiyasi",
+      "author": "Adabiy katalog",
+      "grade": "11-sinf",
+      "gradeNum": 11,
+      "language": "uz",
+      "genre": "Badiiy",
+      "estimatedMinutes": 45,
+      "summary": "Katalog/Namuna: 11-sinf oʻquvchilari uchun «Oʻzbek adabiyoti antologiyasi» (Adabiy katalog) — Badiiy yoʻnalishidagi katalog yozuvi. Toʻliq matnni oʻqish uchun .txt, .md yoki .json faylini 1 bosishda yuklang.",
+      "chapters": [
+        "1-bob: Oʻzbek adabiyoti antologiyasi — kirish",
+        "2-bob: Asosiy voqea va gʻoya",
+        "3-bob: Qahramonlar va saboq"
+      ],
+      "excerpt": "Bu «Oʻzbek adabiyoti antologiyasi» (Adabiy katalog) asarining katalogdagi boshlangʻich kartochkasi. Toʻliq matn ushbu paketga kiritilmagan — oʻzingizning .txt, .md yoki .json faylingizni biriktirib, qulay oʻqish rejimida (Kunduz / Sepia / Tun) davom ettirishingiz mumkin. Janr: Badiiy.",
+      "tags": [
+        "11-sinf",
+        "badiiy",
+        "uz",
+        "45 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "cobalt"
+    },
+    {
+      "id": "cat-g11-uz-206-ma-lumotlar-bazasi-va-sql",
+      "title": "Maʼlumotlar bazasi va SQL",
+      "author": "Texnika katalogi",
+      "grade": "11-sinf",
+      "gradeNum": 11,
+      "language": "uz",
+      "genre": "Texnika",
+      "estimatedMinutes": 30,
+      "summary": "Katalog/Namuna: 11-sinf oʻquvchilari uchun «Maʼlumotlar bazasi va SQL» (Texnika katalogi) — Texnika yoʻnalishidagi katalog yozuvi. Toʻliq matnni oʻqish uchun .txt, .md yoki .json faylini 1 bosishda yuklang.",
+      "chapters": [
+        "1-bob: Maʼlumotlar bazasi va SQL — kirish",
+        "2-bob: Asosiy voqea va gʻoya",
+        "3-bob: Amaliy xulosalar"
+      ],
+      "excerpt": "Bu «Maʼlumotlar bazasi va SQL» (Texnika katalogi) asarining katalogdagi boshlangʻich kartochkasi. Toʻliq matn ushbu paketga kiritilmagan — oʻzingizning .txt, .md yoki .json faylingizni biriktirib, qulay oʻqish rejimida (Kunduz / Sepia / Tun) davom ettirishingiz mumkin. Janr: Texnika.",
+      "tags": [
+        "11-sinf",
+        "texnika",
+        "uz",
+        "30 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "emerald"
+    },
+    {
+      "id": "cat-g11-uz-207-kvant-olamiga-kirish",
+      "title": "Kvant olamiga kirish",
+      "author": "Ilmiy katalog",
+      "grade": "11-sinf",
+      "gradeNum": 11,
+      "language": "uz",
+      "genre": "Ilmiy-ommabop",
+      "estimatedMinutes": 30,
+      "summary": "Katalog/Namuna: 11-sinf oʻquvchilari uchun «Kvant olamiga kirish» (Ilmiy katalog) — Ilmiy-ommabop yoʻnalishidagi katalog yozuvi. Toʻliq matnni oʻqish uchun .txt, .md yoki .json faylini 1 bosishda yuklang.",
+      "chapters": [
+        "1-bob: Kvant olamiga kirish — kirish",
+        "2-bob: Asosiy voqea va gʻoya",
+        "3-bob: Amaliy xulosalar"
+      ],
+      "excerpt": "Bu «Kvant olamiga kirish» (Ilmiy katalog) asarining katalogdagi boshlangʻich kartochkasi. Toʻliq matn ushbu paketga kiritilmagan — oʻzingizning .txt, .md yoki .json faylingizni biriktirib, qulay oʻqish rejimida (Kunduz / Sepia / Tun) davom ettirishingiz mumkin. Janr: Ilmiy-ommabop.",
+      "tags": [
+        "11-sinf",
+        "ilmiy-ommabop",
+        "uz",
+        "30 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "amber"
+    },
+    {
+      "id": "cat-g11-uz-208-yangi-davr-jahon-tarixi",
+      "title": "Yangi davr jahon tarixi",
+      "author": "Tarix katalogi",
+      "grade": "11-sinf",
+      "gradeNum": 11,
+      "language": "uz",
+      "genre": "Tarix",
+      "estimatedMinutes": 35,
+      "summary": "Katalog/Namuna: 11-sinf oʻquvchilari uchun «Yangi davr jahon tarixi» (Tarix katalogi) — Tarix yoʻnalishidagi katalog yozuvi. Toʻliq matnni oʻqish uchun .txt, .md yoki .json faylini 1 bosishda yuklang.",
+      "chapters": [
+        "1-bob: Yangi davr jahon tarixi — kirish",
+        "2-bob: Asosiy voqea va gʻoya",
+        "3-bob: Qahramonlar va saboq"
+      ],
+      "excerpt": "Bu «Yangi davr jahon tarixi» (Tarix katalogi) asarining katalogdagi boshlangʻich kartochkasi. Toʻliq matn ushbu paketga kiritilmagan — oʻzingizning .txt, .md yoki .json faylingizni biriktirib, qulay oʻqish rejimida (Kunduz / Sepia / Tun) davom ettirishingiz mumkin. Janr: Tarix.",
+      "tags": [
+        "11-sinf",
+        "tarix",
+        "uz",
+        "35 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "indigo"
+    },
+    {
+      "id": "cat-g11-uz-209-tanqidiy-fikrlash-san-ati",
+      "title": "Tanqidiy fikrlash sanʼati",
+      "author": "Ilmiy katalog",
+      "grade": "11-sinf",
+      "gradeNum": 11,
+      "language": "uz",
+      "genre": "Ilmiy-ommabop",
+      "estimatedMinutes": 25,
+      "summary": "Katalog/Namuna: 11-sinf oʻquvchilari uchun «Tanqidiy fikrlash sanʼati» (Ilmiy katalog) — Ilmiy-ommabop yoʻnalishidagi katalog yozuvi. Toʻliq matnni oʻqish uchun .txt, .md yoki .json faylini 1 bosishda yuklang.",
+      "chapters": [
+        "1-bob: Tanqidiy fikrlash sanʼati — kirish",
+        "2-bob: Asosiy voqea va gʻoya",
+        "3-bob: Amaliy xulosalar"
+      ],
+      "excerpt": "Bu «Tanqidiy fikrlash sanʼati» (Ilmiy katalog) asarining katalogdagi boshlangʻich kartochkasi. Toʻliq matn ushbu paketga kiritilmagan — oʻzingizning .txt, .md yoki .json faylingizni biriktirib, qulay oʻqish rejimida (Kunduz / Sepia / Tun) davom ettirishingiz mumkin. Janr: Ilmiy-ommabop.",
+      "tags": [
+        "11-sinf",
+        "ilmiy-ommabop",
+        "uz",
+        "25 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "teal"
+    },
+    {
+      "id": "cat-g11-uz-210-kichik-esselar-to-plami",
+      "title": "Kichik esselar toʻplami",
+      "author": "Toʻplam",
+      "grade": "11-sinf",
+      "gradeNum": 11,
+      "language": "uz",
+      "genre": "Qisqa hikoyalar",
+      "estimatedMinutes": 20,
+      "summary": "Katalog/Namuna: 11-sinf oʻquvchilari uchun «Kichik esselar toʻplami» (Toʻplam) — Qisqa hikoyalar yoʻnalishidagi katalog yozuvi. Toʻliq matnni oʻqish uchun .txt, .md yoki .json faylini 1 bosishda yuklang.",
+      "chapters": [
+        "1-bob: Kichik esselar toʻplami — kirish",
+        "2-bob: Asosiy voqea va gʻoya",
+        "3-bob: Qahramonlar va saboq"
+      ],
+      "excerpt": "Bu «Kichik esselar toʻplami» (Toʻplam) asarining katalogdagi boshlangʻich kartochkasi. Toʻliq matn ushbu paketga kiritilmagan — oʻzingizning .txt, .md yoki .json faylingizni biriktirib, qulay oʻqish rejimida (Kunduz / Sepia / Tun) davom ettirishingiz mumkin. Janr: Qisqa hikoyalar.",
+      "tags": [
+        "11-sinf",
+        "qisqa hikoyalar",
+        "uz",
+        "20 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "slate"
+    },
+    {
+      "id": "cat-g11-en-211-the-great-gatsby-excerpts",
+      "title": "The Great Gatsby (Excerpts)",
+      "author": "F. Scott Fitzgerald",
+      "grade": "11-sinf",
+      "gradeNum": 11,
+      "language": "en",
+      "genre": "Badiiy",
+      "estimatedMinutes": 40,
+      "summary": "Katalog/Namuna: Grade 11 catalog entry for \"The Great Gatsby (Excerpts)\" (F. Scott Fitzgerald), Badiiy. Upload a .txt, .md, or .json file in 1 click to read full text.",
+      "chapters": [
+        "Chapter 1: The Great Gatsby (Excerpts) — Introduction",
+        "Chapter 2: Key Ideas",
+        "Chapter 3: Reflection"
+      ],
+      "excerpt": "This is the starter catalog entry for \"The Great Gatsby (Excerpts)\" (F. Scott Fitzgerald). Full text is not bundled here — attach your own .txt, .md, or .json file to open it in the distraction-free reader. Genre: Badiiy.",
+      "tags": [
+        "11-sinf",
+        "badiiy",
+        "en",
+        "40 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "rose"
+    },
+    {
+      "id": "cat-g11-en-212-great-expectations-excerpts",
+      "title": "Great Expectations (Excerpts)",
+      "author": "Charles Dickens",
+      "grade": "11-sinf",
+      "gradeNum": 11,
+      "language": "en",
+      "genre": "Badiiy",
+      "estimatedMinutes": 45,
+      "summary": "Katalog/Namuna: Grade 11 catalog entry for \"Great Expectations (Excerpts)\" (Charles Dickens), Badiiy. Upload a .txt, .md, or .json file in 1 click to read full text.",
+      "chapters": [
+        "Chapter 1: Great Expectations (Excerpts) — Introduction",
+        "Chapter 2: Key Ideas",
+        "Chapter 3: Reflection"
+      ],
+      "excerpt": "This is the starter catalog entry for \"Great Expectations (Excerpts)\" (Charles Dickens). Full text is not bundled here — attach your own .txt, .md, or .json file to open it in the distraction-free reader. Genre: Badiiy.",
+      "tags": [
+        "11-sinf",
+        "badiiy",
+        "en",
+        "45 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "stone"
+    },
+    {
+      "id": "cat-g11-en-213-the-story-of-an-hour",
+      "title": "The Story of an Hour",
+      "author": "Kate Chopin",
+      "grade": "11-sinf",
+      "gradeNum": 11,
+      "language": "en",
+      "genre": "Qisqa hikoyalar",
+      "estimatedMinutes": 15,
+      "summary": "Katalog/Namuna: Grade 11 catalog entry for \"The Story of an Hour\" (Kate Chopin), Qisqa hikoyalar. Upload a .txt, .md, or .json file in 1 click to read full text.",
+      "chapters": [
+        "Chapter 1: The Story of an Hour — Introduction",
+        "Chapter 2: Key Ideas",
+        "Chapter 3: Reflection"
+      ],
+      "excerpt": "This is the starter catalog entry for \"The Story of an Hour\" (Kate Chopin). Full text is not bundled here — attach your own .txt, .md, or .json file to open it in the distraction-free reader. Genre: Qisqa hikoyalar.",
+      "tags": [
+        "11-sinf",
+        "qisqa hikoyalar",
+        "en",
+        "15 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "cobalt"
+    },
+    {
+      "id": "cat-g11-en-214-modern-astronomy-telescopes",
+      "title": "Modern Astronomy & Telescopes",
+      "author": "Science Reader",
+      "grade": "11-sinf",
+      "gradeNum": 11,
+      "language": "en",
+      "genre": "Ilmiy-ommabop",
+      "estimatedMinutes": 30,
+      "summary": "Katalog/Namuna: Grade 11 catalog entry for \"Modern Astronomy & Telescopes\" (Science Reader), Ilmiy-ommabop. Upload a .txt, .md, or .json file in 1 click to read full text.",
+      "chapters": [
+        "Chapter 1: Modern Astronomy & Telescopes — Introduction",
+        "Chapter 2: Key Ideas",
+        "Chapter 3: Practical Takeaways"
+      ],
+      "excerpt": "This is the starter catalog entry for \"Modern Astronomy & Telescopes\" (Science Reader). Full text is not bundled here — attach your own .txt, .md, or .json file to open it in the distraction-free reader. Genre: Ilmiy-ommabop.",
+      "tags": [
+        "11-sinf",
+        "ilmiy-ommabop",
+        "en",
+        "30 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "emerald"
+    },
+    {
+      "id": "cat-g11-en-215-twentieth-century-milestones",
+      "title": "Twentieth Century Milestones",
+      "author": "History Reader",
+      "grade": "11-sinf",
+      "gradeNum": 11,
+      "language": "en",
+      "genre": "Tarix",
+      "estimatedMinutes": 35,
+      "summary": "Katalog/Namuna: Grade 11 catalog entry for \"Twentieth Century Milestones\" (History Reader), Tarix. Upload a .txt, .md, or .json file in 1 click to read full text.",
+      "chapters": [
+        "Chapter 1: Twentieth Century Milestones — Introduction",
+        "Chapter 2: Key Ideas",
+        "Chapter 3: Reflection"
+      ],
+      "excerpt": "This is the starter catalog entry for \"Twentieth Century Milestones\" (History Reader). Full text is not bundled here — attach your own .txt, .md, or .json file to open it in the distraction-free reader. Genre: Tarix.",
+      "tags": [
+        "11-sinf",
+        "tarix",
+        "en",
+        "35 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "amber"
+    },
+    {
+      "id": "cat-g11-en-216-systems-engineering-basics",
+      "title": "Systems Engineering Basics",
+      "author": "Tech Reader",
+      "grade": "11-sinf",
+      "gradeNum": 11,
+      "language": "en",
+      "genre": "Texnika",
+      "estimatedMinutes": 30,
+      "summary": "Katalog/Namuna: Grade 11 catalog entry for \"Systems Engineering Basics\" (Tech Reader), Texnika. Upload a .txt, .md, or .json file in 1 click to read full text.",
+      "chapters": [
+        "Chapter 1: Systems Engineering Basics — Introduction",
+        "Chapter 2: Key Ideas",
+        "Chapter 3: Practical Takeaways"
+      ],
+      "excerpt": "This is the starter catalog entry for \"Systems Engineering Basics\" (Tech Reader). Full text is not bundled here — attach your own .txt, .md, or .json file to open it in the distraction-free reader. Genre: Texnika.",
+      "tags": [
+        "11-sinf",
+        "texnika",
+        "en",
+        "30 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "indigo"
+    },
+    {
+      "id": "cat-g11-en-217-academic-writing-short-guide",
+      "title": "Academic Writing Short Guide",
+      "author": "Study Essays",
+      "grade": "11-sinf",
+      "gradeNum": 11,
+      "language": "en",
+      "genre": "Ilmiy-ommabop",
+      "estimatedMinutes": 25,
+      "summary": "Katalog/Namuna: Grade 11 catalog entry for \"Academic Writing Short Guide\" (Study Essays), Ilmiy-ommabop. Upload a .txt, .md, or .json file in 1 click to read full text.",
+      "chapters": [
+        "Chapter 1: Academic Writing Short Guide — Introduction",
+        "Chapter 2: Key Ideas",
+        "Chapter 3: Practical Takeaways"
+      ],
+      "excerpt": "This is the starter catalog entry for \"Academic Writing Short Guide\" (Study Essays). Full text is not bundled here — attach your own .txt, .md, or .json file to open it in the distraction-free reader. Genre: Ilmiy-ommabop.",
+      "tags": [
+        "11-sinf",
+        "ilmiy-ommabop",
+        "en",
+        "25 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "teal"
+    },
+    {
+      "id": "cat-g11-ru-218-мастер-и-маргарита-фрагмент",
+      "title": "Мастер и Маргарита (фрагмент)",
+      "author": "М. А. Булгаков",
+      "grade": "11-sinf",
+      "gradeNum": 11,
+      "language": "ru",
+      "genre": "Badiiy",
+      "estimatedMinutes": 45,
+      "summary": "Katalog/Namuna: Запись каталога для 11-sinf — «Мастер и Маргарита (фрагмент)» (М. А. Булгаков), жанр «Badiiy». Чтобы читать целиком, прикрепите файл .txt, .md или .json.",
+      "chapters": [
+        "Глава 1: Мастер и Маргарита (фрагмент) — введение",
+        "Глава 2: Основная тема",
+        "Глава 3: Итоги и размышления"
+      ],
+      "excerpt": "Это карточка каталога для книги «Мастер и Маргарита (фрагмент)» (М. А. Булгаков). Полный текст не встроен — прикрепите собственный файл .txt, .md или .json, чтобы открыть его в удобном режиме чтения. Жанр: Badiiy.",
+      "tags": [
+        "11-sinf",
+        "badiiy",
+        "ru",
+        "45 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "slate"
+    },
+    {
+      "id": "cat-g11-ru-219-гранатовый-браслет",
+      "title": "Гранатовый браслет",
+      "author": "А. И. Куприн",
+      "grade": "11-sinf",
+      "gradeNum": 11,
+      "language": "ru",
+      "genre": "Badiiy",
+      "estimatedMinutes": 35,
+      "summary": "Katalog/Namuna: Запись каталога для 11-sinf — «Гранатовый браслет» (А. И. Куприн), жанр «Badiiy». Чтобы читать целиком, прикрепите файл .txt, .md или .json.",
+      "chapters": [
+        "Глава 1: Гранатовый браслет — введение",
+        "Глава 2: Основная тема",
+        "Глава 3: Итоги и размышления"
+      ],
+      "excerpt": "Это карточка каталога для книги «Гранатовый браслет» (А. И. Куприн). Полный текст не встроен — прикрепите собственный файл .txt, .md или .json, чтобы открыть его в удобном режиме чтения. Жанр: Badiiy.",
+      "tags": [
+        "11-sinf",
+        "badiiy",
+        "ru",
+        "35 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "rose"
+    },
+    {
+      "id": "cat-g11-ru-220-господин-из-сан-франциско",
+      "title": "Господин из Сан-Франциско",
+      "author": "И. А. Бунин",
+      "grade": "11-sinf",
+      "gradeNum": 11,
+      "language": "ru",
+      "genre": "Qisqa hikoyalar",
+      "estimatedMinutes": 25,
+      "summary": "Katalog/Namuna: Запись каталога для 11-sinf — «Господин из Сан-Франциско» (И. А. Бунин), жанр «Qisqa hikoyalar». Чтобы читать целиком, прикрепите файл .txt, .md или .json.",
+      "chapters": [
+        "Глава 1: Господин из Сан-Франциско — введение",
+        "Глава 2: Основная тема",
+        "Глава 3: Итоги и размышления"
+      ],
+      "excerpt": "Это карточка каталога для книги «Господин из Сан-Франциско» (И. А. Бунин). Полный текст не встроен — прикрепите собственный файл .txt, .md или .json, чтобы открыть его в удобном режиме чтения. Жанр: Qisqa hikoyalar.",
+      "tags": [
+        "11-sinf",
+        "qisqa hikoyalar",
+        "ru",
+        "25 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "stone"
+    },
+    {
+      "id": "cat-g11-ru-221-современная-астрофизика",
+      "title": "Современная астрофизика",
+      "author": "Научный каталог",
+      "grade": "11-sinf",
+      "gradeNum": 11,
+      "language": "ru",
+      "genre": "Ilmiy-ommabop",
+      "estimatedMinutes": 30,
+      "summary": "Katalog/Namuna: Запись каталога для 11-sinf — «Современная астрофизика» (Научный каталог), жанр «Ilmiy-ommabop». Чтобы читать целиком, прикрепите файл .txt, .md или .json.",
+      "chapters": [
+        "Глава 1: Современная астрофизика — введение",
+        "Глава 2: Основная тема",
+        "Глава 3: Практические выводы"
+      ],
+      "excerpt": "Это карточка каталога для книги «Современная астрофизика» (Научный каталог). Полный текст не встроен — прикрепите собственный файл .txt, .md или .json, чтобы открыть его в удобном режиме чтения. Жанр: Ilmiy-ommabop.",
+      "tags": [
+        "11-sinf",
+        "ilmiy-ommabop",
+        "ru",
+        "30 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "cobalt"
+    },
+    {
+      "id": "cat-g11-ru-222-история-xx-века",
+      "title": "История XX века",
+      "author": "Исторический каталог",
+      "grade": "11-sinf",
+      "gradeNum": 11,
+      "language": "ru",
+      "genre": "Tarix",
+      "estimatedMinutes": 35,
+      "summary": "Katalog/Namuna: Запись каталога для 11-sinf — «История XX века» (Исторический каталог), жанр «Tarix». Чтобы читать целиком, прикрепите файл .txt, .md или .json.",
+      "chapters": [
+        "Глава 1: История XX века — введение",
+        "Глава 2: Основная тема",
+        "Глава 3: Итоги и размышления"
+      ],
+      "excerpt": "Это карточка каталога для книги «История XX века» (Исторический каталог). Полный текст не встроен — прикрепите собственный файл .txt, .md или .json, чтобы открыть его в удобном режиме чтения. Жанр: Tarix.",
+      "tags": [
+        "11-sinf",
+        "tarix",
+        "ru",
+        "35 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "emerald"
+    },
+    {
+      "id": "cat-g11-ru-223-архитектура-современных-сист",
+      "title": "Архитектура современных систем",
+      "author": "Технический каталог",
+      "grade": "11-sinf",
+      "gradeNum": 11,
+      "language": "ru",
+      "genre": "Texnika",
+      "estimatedMinutes": 30,
+      "summary": "Katalog/Namuna: Запись каталога для 11-sinf — «Архитектура современных систем» (Технический каталог), жанр «Texnika». Чтобы читать целиком, прикрепите файл .txt, .md или .json.",
+      "chapters": [
+        "Глава 1: Архитектура современных систем — введение",
+        "Глава 2: Основная тема",
+        "Глава 3: Практические выводы"
+      ],
+      "excerpt": "Это карточка каталога для книги «Архитектура современных систем» (Технический каталог). Полный текст не встроен — прикрепите собственный файл .txt, .md или .json, чтобы открыть его в удобном режиме чтения. Жанр: Texnika.",
+      "tags": [
+        "11-sinf",
+        "texnika",
+        "ru",
+        "30 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "amber"
+    },
+    {
+      "id": "cat-g11-ru-224-критическое-мышление",
+      "title": "Критическое мышление",
+      "author": "Учебные очерки",
+      "grade": "11-sinf",
+      "gradeNum": 11,
+      "language": "ru",
+      "genre": "Ilmiy-ommabop",
+      "estimatedMinutes": 25,
+      "summary": "Katalog/Namuna: Запись каталога для 11-sinf — «Критическое мышление» (Учебные очерки), жанр «Ilmiy-ommabop». Чтобы читать целиком, прикрепите файл .txt, .md или .json.",
+      "chapters": [
+        "Глава 1: Критическое мышление — введение",
+        "Глава 2: Основная тема",
+        "Глава 3: Практические выводы"
+      ],
+      "excerpt": "Это карточка каталога для книги «Критическое мышление» (Учебные очерки). Полный текст не встроен — прикрепите собственный файл .txt, .md или .json, чтобы открыть его в удобном режиме чтения. Жанр: Ilmiy-ommabop.",
+      "tags": [
+        "11-sinf",
+        "ilmiy-ommabop",
+        "ru",
+        "25 daq"
+      ],
+      "sourceType": "starter-catalog",
+      "coverTheme": "indigo"
+    }
+  ]
+}
